@@ -2,6 +2,7 @@
 require_once __DIR__ . '/inc/detail.php';
 require_once __DIR__ . '/inc/home.php';
 require_once __DIR__ . '/inc/pages2.php';
+require_once __DIR__ . '/inc/seo.php';
 require_once __DIR__ . '/inc/flickr.php';
 if (!defined('ABSPATH')) exit;
 
@@ -85,10 +86,7 @@ add_action('wp_head', function () {
   if ($desc) echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
   echo '<link rel="canonical" href="' . esc_url(is_front_page() ? home_url('/') : (reex_current_project() ? home_url('/projects/' . get_query_var('reex_project') . '/') : get_permalink())) . '">' . "\n";
   if (is_front_page()) {
-    $ld = ['@context' => 'https://schema.org', '@type' => 'GeneralContractor', 'name' => 'REEX Group', 'url' => home_url('/'),
-      'telephone' => '+44 20 3371 7685', 'email' => 'hello@reexgroup.com',
-      'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Unit 7a Victoria Business Park', 'addressLocality' => 'Southend-on-Sea', 'addressRegion' => 'Essex', 'postalCode' => 'SS2 5BY', 'addressCountry' => 'GB'],
-      'areaServed' => [['@type' => 'City', 'name' => 'London'], ['@type' => 'AdministrativeArea', 'name' => 'South East England'], ['@type' => 'Country', 'name' => 'United Kingdom']]];
+    $ld = ['@context' => 'https://schema.org'] + reex_org_ld();
     echo '<script type="application/ld+json">' . wp_json_encode($ld) . '</script>' . "\n";
   }
 }, 1);
