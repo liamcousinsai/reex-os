@@ -2214,8 +2214,8 @@
    "cat": "Fire, warranty and care",
    "qa": [
     [
-     "__firedoor__",
-     ""
+     "Can fire doors be resurfaced?",
+     "Often, yes, but we check first. A fire door is certified as a complete set. The film's fire rating covers how the film itself reacts to fire. It does not replace the door's own certificate. Before we start we ask for the door's certificate or data sheet, and for your fire door inspector or responsible person to approve the film. We keep labels, seals, hinges and gaps clear."
     ],
     [
      "Can I see fire information before I order?",
@@ -2249,6 +2249,63 @@
     [
      "What is in the handover?",
      "Before and after photos, the job sheet, care advice, warranty information and the film classification document where specified."
+    ]
+   ]
+  },
+  {
+   "cat": "About our work",
+   "qa": [
+    [
+     "What does REEX do?",
+     "We refurbish lift interiors, hotel and commercial spaces, doors, joinery and surfaces in situ, using architectural vinyl film, new finishes and flooring, as one accountable team."
+    ],
+    [
+     "What is architectural vinyl wrapping?",
+     "It is a high-performance film applied to existing surfaces such as doors, frames, walls, columns and joinery. It gives a new finish without removing or replacing what is already there."
+    ],
+    [
+     "Why refurbish instead of replace?",
+     "Refurbishing keeps the existing structure and renews the surface. It costs a fraction of full replacement, with less disruption and far less waste to landfill."
+    ],
+    [
+     "Which surfaces can be wrapped?",
+     "Most clean, sound surfaces including timber, metal, laminate, glass and painted finishes. We survey first and tell you honestly if a surface is not suitable."
+    ],
+    [
+     "Can you refurbish lift interiors?",
+     "Yes. We renew cabin walls, flooring, ceilings, mirrors, handrails and lighting in situ, and work alongside lift contractors and OEMs."
+    ],
+    [
+     "Do you work in occupied buildings?",
+     "Yes. Most of our projects are in live hotels, offices, retail and residential buildings. We plan around occupants and leave the site clean each day."
+    ],
+    [
+     "Do you carry out site surveys?",
+     "Yes. We survey on site, record the existing condition and agree what can be retained before we specify or confirm the programme."
+    ],
+    [
+     "What happens at handover?",
+     "We inspect the finished work with you, supply care and maintenance guidance and issue the warranty and any relevant documentation."
+    ],
+    [
+     "Do you supply the lift engineer?",
+     "Usually your lift company attends. We can supply one if needed."
+    ],
+    [
+     "Can you match an existing finish?",
+     "Yes. We offer exact colour matching, such as a specific bronze or RAL colour, from samples."
+    ],
+    [
+     "Wrap or spray?",
+     "Film for most surfaces. Spraying suits metalwork, powder coated off site where possible, because on-site spraying can chip."
+    ],
+    [
+     "Do you work with lift companies and main contractors?",
+     "Yes. We are a finishing partner to lift contractors and OEMs, main contractors, hotel groups and property managers. Ask about our partner programme."
+    ],
+    [
+     "Can I see examples of your work?",
+     "Yes. Browse our Projects page for case studies and our Gallery for photos by sector."
     ]
    ]
   }

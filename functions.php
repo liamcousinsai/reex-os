@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/inc/detail.php';
+require_once __DIR__ . '/inc/home.php';
+require_once __DIR__ . '/inc/pages2.php';
 if (!defined('ABSPATH')) exit;
 
 define('REEX_TO', 'hello@reexgroup.com');

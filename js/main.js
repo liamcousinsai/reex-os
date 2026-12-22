@@ -100,3 +100,11 @@
     }
   });
 })();
+/* service groups: accordion on small screens */
+(function(){var g=document.querySelectorAll('.reex-groups details');if(!g.length)return;var mq=window.matchMedia('(max-width:860px)');function set(){[].forEach.call(g,function(d){d.open=!mq.matches})}set();if(mq.addEventListener)mq.addEventListener('change',set);[].forEach.call(g,function(d){d.querySelector('summary').addEventListener('click',function(e){if(!mq.matches)e.preventDefault()})})})();
+/* FAQ search, print checklist */
+(function(){
+  var q=document.getElementById('reex-fq-q');
+  if(q){var none=document.querySelector('.reex-fq-none');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),any=false;[].forEach.call(document.querySelectorAll('.reex-fq'),function(s){var hit=0;[].forEach.call(s.querySelectorAll('details'),function(d){var m=!v||d.textContent.toLowerCase().indexOf(v)>-1;d.hidden=!m;if(m)hit++});s.hidden=!hit;if(hit)any=true});if(none)none.hidden=any})}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-print]');if(!b)return;document.body.classList.add('reex-printing');window.print();setTimeout(function(){document.body.classList.remove('reex-printing')},500)});
+})();
