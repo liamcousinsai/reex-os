@@ -174,7 +174,7 @@ function reex_project_card($p, $carousel = false) {
   if (!$carousel) echo '<p style="font-size:14px;line-height:1.55;color:#444;margin:0;">' . esc_html($p['summary']) . '</p>';
   echo '</a>';
 }
-function reex_projects_cards($carousel = false) { foreach (reex_projects() as $p) reex_project_card($p, $carousel); }
+function reex_projects_cards($carousel = false) { $all = reex_projects(); if ($carousel) $all = array_slice($all, 0, 10); foreach ($all as $p) reex_project_card($p, $carousel); }
 function reex_gallery_items() {
   $map = ['Lift Interiors' => 'Lifts', 'Hospitality' => 'Hotels', 'Residential' => 'Residential', 'Kitchens' => 'Kitchens'];
   foreach (reex_projects() as $p) foreach (array_unique($p['gallery']) as $img) {

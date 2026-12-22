@@ -6,7 +6,7 @@
     <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(6,6,6,0.82) 0%,rgba(8,8,8,0.5) 40%,rgba(8,8,8,0.12) 68%,rgba(8,8,8,0) 100%);"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,6,6,0.7) 0%,rgba(6,6,6,0) 45%);"></div>
     <div style="position:absolute;inset:0;box-shadow:inset 0 0 180px rgba(0,0,0,0.55);"></div>
-    <div style="position:absolute;inset:0;pointer-events:none;opacity:0.12;mix-blend-mode:overlay;background-image:url(assets/grain.png);background-size:256px 256px;"></div>
+    <div style="position:absolute;inset:0;pointer-events:none;opacity:0.12;mix-blend-mode:overlay;background-image:url(<?php echo esc_url(get_theme_file_uri('assets/grain.png')); ?>);background-size:256px 256px;"></div>
     <div style="position:absolute;left:0;right:0;bottom:0;height:4px;display:flex;gap:4px;padding:0 clamp(20px,5vw,60px);z-index:3;"></div>
     <div style="position:relative;max-width:1280px;min-height:max(700px,min(94svh,900px));margin:0 auto;padding:clamp(170px,19vw,200px) clamp(20px,5vw,60px) clamp(64px,10vw,96px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;">
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;animation:heroFadeUp .8s ease both;">
