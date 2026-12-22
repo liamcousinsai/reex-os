@@ -1,6 +1,6 @@
 
 <div role="main">
-  <div style="position:relative;overflow:hidden;background:#000000;padding:clamp(130px,18vw,170px) clamp(20px,5vw,60px) clamp(64px,9vw,108px);">
+  <div class="reex-frame" style="position:relative;overflow:hidden;background:#000000;padding:clamp(130px,18vw,170px) clamp(20px,5vw,60px) clamp(64px,9vw,108px);">
     <img src="<?php echo esc_url(get_theme_file_uri('assets/conf-1.jpg')); ?>" alt="REEX team at work on a refurbishment" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.5;filter:contrast(1.05) saturate(1.05);">
     <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,26,26,0.94) 0%,rgba(26,26,26,0.7) 55%,rgba(26,26,26,0.35) 100%);"></div>
     <div style="position:relative;max-width:1280px;margin:0 auto;">
@@ -163,7 +163,7 @@
   
 
   <div style="padding:clamp(50px,7vw,70px) clamp(20px,5vw,60px);">
-    <div style="max-width:1280px;margin:0 auto;background:#EA562F;border-radius:20px;padding:clamp(50px,8vw,70px) clamp(30px,5vw,50px);text-align:center;">
+    <div class="reex-cta" style="max-width:1280px;margin:0 auto;background:#EA562F;border-radius:20px;padding:clamp(50px,8vw,70px) clamp(30px,5vw,50px);text-align:center;">
       <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(26px,4.5vw,36px);line-height:1.1;letter-spacing:-1px;color:#fff;margin:0 0 14px;">Got a space that's ready for better?</h2>
       <p style="font-size:15px;line-height:1.6;color:rgba(255,255,255,0.92);margin:0 auto 30px;max-width:52ch;">Send us a photo. We'll tell you honestly what we can do, what it'll cost, and how fast we can turn it around. No hard sell — just the family craft that's been making old feel new since the 1980s.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">

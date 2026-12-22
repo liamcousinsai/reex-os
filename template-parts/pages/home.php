@@ -2,7 +2,7 @@
 <div role="main">
 
   <div id="reex-scrollbar" aria-hidden="true" style="position:fixed;left:0;top:0;height:3px;width:100%;background:#EA562F;transform-origin:left;transform:scaleX(0);z-index:9998;pointer-events:none;"></div>
-  <div style="position:relative;width:100%;min-height:max(620px,min(94svh,900px));overflow:hidden;background:#0a0a0a;touch-action:pan-y;">
+  <div class="reex-frame reex-hero" style="position:relative;width:100%;min-height:max(620px,min(94svh,900px));overflow:hidden;background:#0a0a0a;touch-action:pan-y;">
     <div id="reex-hero-slides" style="position:absolute;inset:-6% 0;"><img class="js-hero-slide" src="<?php echo esc_url(get_theme_file_uri('assets/puttshack-escalator.jpg')); ?>" fetchpriority="high" decoding="async" alt="Puttshack escalator wrap" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(1.1) brightness(1.03);opacity:1;transition:opacity 1.4s ease;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(6,6,6,0.82) 0%,rgba(8,8,8,0.5) 40%,rgba(8,8,8,0.12) 68%,rgba(8,8,8,0) 100%);"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,6,6,0.7) 0%,rgba(6,6,6,0) 45%);"></div>
@@ -14,7 +14,7 @@
         <span style="width:34px;height:2px;background:#EA562F;"></span>
         <span style="font-family:Poppins,Arial;font-weight:600;font-size:clamp(12px,1.4vw,13px);letter-spacing:4px;text-transform:uppercase;color:#EA562F;">London, South East &amp; UK-wide · Lift &amp; interior refurbishment</span>
       </div>
-      <h1 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(38px,7.5vw,72px);line-height:0.96;letter-spacing:-2.5px;color:#fff;margin:0;max-width:17ch;text-wrap:balance;animation:heroFadeUp .8s ease .1s both;">Bringing Together,<br><span style="color:#EA562F;">Re</span>furbishment <span style="color:#EA562F;">&amp; Ex</span>cellence<span style="color:#EA562F;font-weight:700;animation:chatBlink 0.8s step-end infinite;display:;">|</span></h1>
+      <h1 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(38px,7.5vw,72px);line-height:0.96;letter-spacing:-2.5px;color:#fff;margin:0;max-width:17ch;text-wrap:balance;animation:heroFadeUp .8s ease .1s both;">Bringing Together,<br><span style="color:#EA562F;">Re</span>furbishment <span style="color:#EA562F;">&amp; Ex</span>cellence</h1>
       <p style="font-family:Arial;font-size:clamp(15px,1.8vw,18px);line-height:1.65;color:rgba(255,255,255,0.88);max-width:54ch;margin:24px 0 0;animation:heroFadeUp .8s ease .2s both;">We renew lift interiors, hotels and commercial spaces in situ, so they look newly installed without the strip-out, the mess or the downtime. One accountable team, typically 50 to 70% less than replacement.</p>
       <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;animation:heroFadeUp .8s ease .3s both;">
         <a class="hv0" href="tel:02033717685" style="background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:17px 32px;border-radius:6px;box-shadow:0 12px 30px rgba(234,86,47,0.35);white-space:nowrap;">Call 020 3371 7685</a>

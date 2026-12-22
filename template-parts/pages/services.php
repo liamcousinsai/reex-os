@@ -1,6 +1,6 @@
 
 <div role="main">
-  <div style="background:#000000;padding:clamp(120px,18vw,150px) clamp(20px,5vw,60px) clamp(50px,8vw,80px);">
+  <div class="reex-phero" style="background:#000000;padding:clamp(120px,18vw,150px) clamp(20px,5vw,60px) clamp(50px,8vw,80px);">
     <div style="max-width:1280px;margin:0 auto;">
       <div style="font-family:Poppins,Arial;font-weight:600;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#EA562F;margin-bottom:12px;">Services</div>
       <h1 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(30px,6vw,46px);line-height:1;letter-spacing:-1.6px;margin:0 0 18px;color:#fff;max-width:16ch;">Every trade. One accountable team.</h1>
@@ -25,7 +25,7 @@
       <span>Fire Rated to BS EN 13501-1</span><span style="color:#EA562F;">·</span><span>CSCS Certified Teams</span><span style="color:#EA562F;">·</span><span>Asbestos Awareness &amp; Manual Handling Trained</span><span style="color:#EA562F;">·</span><span>Fire-rated products</span><span style="color:#EA562F;">·</span><span>£5M Public Liability</span><span style="color:#EA562F;">·</span><span>UK Nationwide</span>
     </div>
   </div>
-  <div style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">
+  <div class="reex-cta" style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">
     <div style="max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;">
       <div><h2 style="font-family:Poppins,Arial;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-0.8px;color:#fff;margin:0;">Have a programme in mind?</h2><p style="font-size:14px;color:rgba(255,255,255,0.95);margin:8px 0 0;">Request a sample pack, spec sheet or site assessment.</p></div>
       <a role="link" tabindex="0" data-open-quote="1" style="background:#fff;color:#EA562F;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;white-space:nowrap;cursor:pointer;">Get a Quote</a>

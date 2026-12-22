@@ -5,7 +5,7 @@ $lab = 'font-family:Poppins,Arial;font-weight:600;font-size:13px;letter-spacing:
 $h2 = 'font-family:Poppins,Arial;font-weight:700;font-size:clamp(22px,3vw,30px);letter-spacing:-0.8px;margin:0 0 12px;color:#000;';
 ?>
 <main id="main" role="main">
-<div style="background:#000;padding:clamp(130px,18vw,170px) clamp(20px,5vw,60px) clamp(40px,6vw,64px);">
+<div class="reex-phero" style="background:#000;padding:clamp(130px,18vw,170px) clamp(20px,5vw,60px) clamp(40px,6vw,64px);">
   <div style="max-width:1280px;margin:0 auto;">
     <a href="<?php echo esc_url(home_url('/projects/')); ?>" style="font-family:Poppins,Arial;font-weight:600;font-size:13px;color:#fff;border-bottom:2px solid #EA562F;padding-bottom:3px;">&larr; All projects</a>
     <div style="<?php echo $lab; ?>margin-top:28px;"><?php echo esc_html($p['category']); ?></div>
@@ -20,9 +20,9 @@ $h2 = 'font-family:Poppins,Arial;font-weight:700;font-size:clamp(22px,3vw,30px);
     <figure style="margin:0;position:relative;"><img src="<?php echo reex_img($p['after']); ?>" alt="After: <?php echo esc_attr($p['title']); ?>" style="width:100%;display:block;border-radius:6px;"><figcaption style="position:absolute;left:12px;top:12px;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;padding:6px 12px;border-radius:2px;">AFTER</figcaption></figure>
   </div>
 <?php endif; ?>
-  <div style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;">
+  <div class="single-gallery">
   <?php foreach (array_unique($p['gallery']) as $img) : if (!empty($p['hasCompare']) && ($img === $p['after'] || $img === $p['before'])) continue; ?>
-    <img src="<?php echo reex_img($img); ?>" alt="<?php echo esc_attr($p['title']); ?>" loading="lazy" style="flex:0 0 min(86vw,760px);width:min(86vw,760px);aspect-ratio:4/3;object-fit:cover;border-radius:6px;scroll-snap-align:start;">
+    <img src="<?php echo reex_img($img); ?>" alt="<?php echo esc_attr($p['title']); ?>" loading="lazy">
   <?php endforeach; ?>
   </div>
 </div>
