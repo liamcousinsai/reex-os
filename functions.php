@@ -107,7 +107,7 @@ function reex_a11y_html($html) {
 
 /* Accessibility: AA contrast for small brand-orange text and white-on-orange buttons */
 add_action('wp_head', function () {
-  echo '<style>[data-rx="bg"]{background-color:#EA562F!important;color:#000!important}[data-rx="txt"]{color:#B93A17!important}</style>' . "\n";
+  echo '<style>[data-rx="bg"]{background-color:#C8431F!important}[data-rx="txt"]{color:#B93A17!important}</style>' . "\n";
 }, 3);
 add_action('wp_footer', function () { ?>
 <script>

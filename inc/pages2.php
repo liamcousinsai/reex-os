@@ -35,7 +35,7 @@ function reex_faq_page() {
 }
 function reex_sectors_page() {
   $S = reex_d('sectors');
-  $img = ['Hotels' => ['whotels-doors-1.jpg', 'Hotel corridor doors after resurfacing', 'hotels'], 'Offices' => ['reception-1.jpg', 'Office reception desk wrapped in marble-effect film', ''], 'Retail and shopping centres' => ['dunelm-reline-1.jpg', 'Relined lift car in a retail store', ''], 'Residential blocks' => ['oxford-lift-1.jpg', 'Residential lift car with wood-effect walls', 'property-managers'], 'Student housing and build-to-rent' => ['liftwrap-1.jpg', 'Lift car wrapped in architectural film', 'kitchens'], 'Lift companies' => ['deltron-lift-1.jpg', 'Lift car refurbished for a lift company', 'lift-companies'], 'Main and fit-out contractors' => ['conf-1.jpg', 'Wrapped walls and columns in a conference venue', ''], 'Leisure and venues' => ['puttshack-escalator.jpg', 'Wrapped escalator surround in a leisure venue', ''], 'Healthcare' => ['wash-cubicles.jpg', 'Washroom cubicles with easy-clean panels', 'washrooms'], 'Education' => ['sheridan-door-1.jpg', 'Resurfaced grey door with metal-effect frame', 'doors'], 'Transport' => ['lift-mod-1.jpg', 'Refurbished lift car interior', 'lifts'], 'Restaurants and bars' => ['', '', 'furniture'], 'Marine' => ['', '', 'marine']];
+  $img = reex_sector_imgs();
   $id = function ($n) { return sanitize_title($n); };
   echo '<div role="main"><div class="reex-phero reex-nh"><div class="reex-nh-in"><nav class="reex-crumb" aria-label="Breadcrumb"><a href="' . esc_url(home_url('/')) . '">Home</a><span aria-hidden="true">/</span><span>Sectors</span></nav><h1>Every building has a different bad day. We plan around yours.</h1><p>Hotels, offices, shops, homes and lifts are all used differently. Pick your kind of building to see what we are asked for most and how we plan the work.</p><div class="reex-fq-tabs" role="group" aria-label="Sectors">';
   foreach ($S as $s) echo '<a href="#' . esc_attr($id($s['name'])) . '">' . esc_html($s['name']) . '</a>';
@@ -51,3 +51,20 @@ function reex_sectors_page() {
   echo '<nav class="reex-rel" aria-label="Related pages"><div class="reex-rel-in"><p>Related</p><ul><li><a href="' . esc_url(home_url('/who-we-work-with/')) . '">Who we work with</a></li><li><a href="' . esc_url(home_url('/projects/')) . '">Projects</a></li><li><a href="' . esc_url(home_url('/services/')) . '">All services</a></li></ul></div></nav>';
   reex_cta(); echo '</div>';
 }
+
+function reex_sector_sections() {
+  $S = reex_d('sectors'); $id = function ($n) { return 'sector-' . sanitize_title($n); };
+  $img = reex_sector_imgs();
+  echo '<section class="reex-dt" style="padding-bottom:0"><div class="reex-dt-in"><div class="reex-dt-body"><h2>Sector by sector: what we are asked for and how we plan it</h2><div class="reex-fq-tabs" role="group" aria-label="Sectors">';
+  foreach ($S as $s) echo '<a href="#' . esc_attr($id($s['name'])) . '">' . esc_html($s['name']) . '</a>';
+  echo '</div></div></div></section>';
+  foreach ($S as $s) {
+    $m = $img[$s['name']] ?? ['', '', ''];
+    echo '<section class="reex-sector' . ($m[0] ? '' : ' reex-sector-noimg') . '" id="' . esc_attr($id($s['name'])) . '"><div class="reex-sector-in">';
+    if ($m[0]) echo '<div class="reex-shot" style="--shot:url(\'' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '\')"><img src="' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '" alt="' . esc_attr($m[1]) . '" loading="lazy" decoding="async"></div>';
+    echo '<div><h2>' . esc_html($s['name']) . '</h2><p>' . esc_html($s['p']) . '</p><dl><dt>Most asked for</dt><dd>' . esc_html(ucfirst($s['asked'])) . '</dd><dt>We plan for</dt><dd>' . esc_html(ucfirst($s['plan'])) . '</dd><dt>Useful first step</dt><dd>' . esc_html(ucfirst($s['first'])) . '</dd></dl><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Send photos for a quote</a>';
+    if ($m[2]) echo '<a class="reex-tlink" href="' . esc_url(home_url('/' . $m[2] . '/')) . '">More for ' . esc_html(lcfirst($s['name'])) . '</a>';
+    echo '</div></div></div></section>';
+  }
+}
+function reex_sector_imgs() { return ['Hotels' => ['whotels-doors-1.jpg', 'Hotel corridor doors after resurfacing', 'hotels'], 'Offices' => ['reception-1.jpg', 'Office reception desk wrapped in marble-effect film', ''], 'Retail and shopping centres' => ['dunelm-reline-1.jpg', 'Relined lift car in a retail store', ''], 'Residential blocks' => ['oxford-lift-1.jpg', 'Residential lift car with wood-effect walls', 'property-managers'], 'Student housing and build-to-rent' => ['liftwrap-1.jpg', 'Lift car wrapped in architectural film', 'kitchens'], 'Lift companies' => ['deltron-lift-1.jpg', 'Lift car refurbished for a lift company', 'lift-companies'], 'Main and fit-out contractors' => ['conf-1.jpg', 'Wrapped walls and columns in a conference venue', ''], 'Leisure and venues' => ['puttshack-escalator.jpg', 'Wrapped escalator surround in a leisure venue', ''], 'Healthcare' => ['wash-cubicles.jpg', 'Washroom cubicles with easy-clean panels', 'washrooms'], 'Education' => ['sheridan-door-1.jpg', 'Resurfaced grey door with metal-effect frame', 'doors'], 'Transport' => ['lift-mod-1.jpg', 'Refurbished lift car interior', 'lifts'], 'Restaurants and bars' => ['', '', 'furniture'], 'Marine' => ['', '', 'marine']]; }
