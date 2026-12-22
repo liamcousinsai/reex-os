@@ -38,8 +38,7 @@
       <div style="border-left:3px solid #EA562F;padding:4px 0 4px 20px;margin:0 0 34px;max-width:46ch;"><p style="font-family:Poppins,Arial;font-weight:600;font-size:clamp(17px,2vw,20px);line-height:1.4;letter-spacing:-0.3px;margin:0;color:#000000;">Three generations of craft, one team that owns the job from first survey to final sign-off.</p></div>
       <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:center;"><a class="hv4" href="<?php echo esc_url(home_url('/about/')); ?>" style="background:#000000;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;padding:15px 26px;border-radius:2px;cursor:pointer;white-space:nowrap;">Our story</a><a class="hv2" href="<?php echo esc_url(home_url('/approach/')); ?>" style="font-family:Poppins,Arial;font-weight:600;font-size:14px;cursor:pointer;border-bottom:2px solid #EA562F;padding-bottom:3px;">How we work</a></div>
     </div>
-  </div><?php reex_home_tool(); ?>
-<div data-sec="services" style="background:#000000;padding:clamp(64px,9vw,108px) clamp(20px,5vw,60px);opacity:;transform:;transition:opacity .8s ease,transform .8s ease;">
+  </div><div data-sec="services" style="background:#000000;padding:clamp(64px,9vw,108px) clamp(20px,5vw,60px);opacity:;transform:;transition:opacity .8s ease,transform .8s ease;">
     <div style="max-width:1280px;margin:0 auto;">
       <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(36px,6vw,54px);">
         <div>
