@@ -16,8 +16,8 @@ $h2 = 'font-family:Poppins,Arial;font-weight:700;font-size:clamp(22px,3vw,30px);
 <div style="max-width:1280px;margin:0 auto;padding:clamp(32px,5vw,56px) clamp(20px,5vw,60px) 0;">
 <?php if (!empty($p['hasCompare'])) : ?>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-bottom:14px;">
-    <figure style="margin:0;position:relative;"><img src="<?php echo reex_img($p['before']); ?>" alt="Before: <?php echo esc_attr($p['title']); ?>" style="width:100%;display:block;border-radius:6px;"><figcaption style="position:absolute;left:12px;top:12px;background:#000;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;padding:6px 12px;border-radius:2px;">BEFORE</figcaption></figure>
-    <figure style="margin:0;position:relative;"><img src="<?php echo reex_img($p['after']); ?>" alt="After: <?php echo esc_attr($p['title']); ?>" style="width:100%;display:block;border-radius:6px;"><figcaption style="position:absolute;left:12px;top:12px;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;padding:6px 12px;border-radius:2px;">AFTER</figcaption></figure>
+    <figure style="margin:0;position:relative;"><img src="<?php echo reex_img($p['before']); ?>" alt="Before: <?php echo esc_attr($p['title']); ?>" style="width:100%;height:auto;display:block;border-radius:6px;"><figcaption style="position:absolute;left:12px;top:12px;background:#000;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;padding:6px 12px;border-radius:2px;">BEFORE</figcaption></figure>
+    <figure style="margin:0;position:relative;"><img src="<?php echo reex_img($p['after']); ?>" alt="After: <?php echo esc_attr($p['title']); ?>" style="width:100%;height:auto;display:block;border-radius:6px;"><figcaption style="position:absolute;left:12px;top:12px;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;padding:6px 12px;border-radius:2px;">AFTER</figcaption></figure>
   </div>
 <?php endif; ?>
   <div class="single-gallery">
