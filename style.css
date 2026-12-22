@@ -210,3 +210,18 @@ form.js-wp-form [name="website"]{position:absolute;left:-9999px;width:1px;height
   .reex-centre{width:100%}
   .reex-centre-link{display:table !important;width:auto;margin-left:auto !important;margin-right:auto !important}
 }
+/* ---- home rhythm ---- */
+.home [data-sec]:not([data-sec="conf"]){padding-top:96px !important;padding-bottom:96px !important}
+.home [data-sec] h2{font-size:clamp(28px,3.4vw,40px) !important;line-height:1.1 !important;letter-spacing:-1px !important}
+.home [data-sec="news"]{background:#171717 !important;padding-top:56px !important;padding-bottom:56px !important}
+@media (max-width:700px){
+  .home [data-sec]:not([data-sec="conf"]){padding-top:56px !important;padding-bottom:56px !important}
+  .home [data-sec] h2{font-size:28px !important}
+  .home [data-sec="news"]{padding-top:44px !important;padding-bottom:44px !important}
+  #reex-sectors-grid{grid-template-columns:1fr 1fr !important;grid-auto-rows:170px !important;gap:10px !important}
+  #reex-sectors-grid>div{grid-column:auto !important;grid-row:auto !important}
+  #reex-sectors-grid>div[data-sector-big]{grid-column:1/-1 !important}
+  [data-sec="sectors"] #reex-sectors-grid p{display:none}
+  [data-sec="how"] #reex-process-line+div{grid-template-columns:1fr 1fr !important;gap:28px 18px !important}
+  [data-sec="where"] a.hv9{min-height:230px !important}
+}
