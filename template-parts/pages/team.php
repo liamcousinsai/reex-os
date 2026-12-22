@@ -19,7 +19,7 @@
         <div>
           <div style="font-family:Poppins,Arial;font-weight:700;font-size:17px;color:#fff;">Emily Grey</div>
           <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#EA562F;margin:4px 0 8px;">Director</div>
-          <p style="font-size:12.5px;line-height:1.5;color:#a5a5a5;margin:0;">Construction projects and compliance — keeping complex work safe and on-spec.</p>
+          <p style="font-size:12.5px;line-height:1.5;color:#a5a5a5;margin:0;">Construction projects and compliance, keeping complex work safe and on-spec.</p>
         </div>
       </div>
       <div style="background:#242424;border-radius:14px;padding:28px 24px;display:flex;gap:18px;align-items:center;border-top:3px solid #EA562F;">
@@ -27,7 +27,7 @@
         <div>
           <div style="font-family:Poppins,Arial;font-weight:700;font-size:17px;color:#fff;">Thomas Duke</div>
           <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#EA562F;margin:4px 0 8px;">Director</div>
-          <p style="font-size:12.5px;line-height:1.5;color:#a5a5a5;margin:0;">Accounts, projects and sales — seeing the whole picture on every job.</p>
+          <p style="font-size:12.5px;line-height:1.5;color:#a5a5a5;margin:0;">Accounts, projects and sales, seeing the whole picture on every job.</p>
         </div>
       </div>
     </div>
@@ -56,7 +56,7 @@
       </div>
     </div>
     <p style="font-size:14px;line-height:1.6;color:#a5a5a5;margin:32px 0 0;">Between them, the leadership at REEX has covered the accounts, the site, the sales floor and the compliance file. There's no part of a project they haven't lived.</p>
-    <p style="font-size:14px;line-height:1.6;color:#a5a5a5;margin:14px 0 0;">And behind every director is a wider team who show up on-site, in the office and on the phone every day — the engineers, coordinators and support staff who actually deliver the finish clients see. It's their hands-on knowledge, not just leadership, that keeps every job on spec and on time.</p>
+    <p style="font-size:14px;line-height:1.6;color:#a5a5a5;margin:14px 0 0;">And behind every director is a wider team who show up on-site, in the office and on the phone every day, the engineers, coordinators and support staff who actually deliver the finish clients see. It's their hands-on knowledge, not just leadership, that keeps every job on spec and on time.</p>
   </div>
   </div>
 
