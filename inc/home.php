@@ -22,7 +22,7 @@ function reex_home_proof() {
 }
 function reex_home_routes() {
   $c = [['I run a lift company', 'Your customer, your relationship. We just make you look good.', 'lift-companies', 'deltron-lift-1.jpg', 'Refurbished lift car with wood-effect and steel panels'], ['I run a hotel', 'Doors, corridors, lifts and bathrooms renewed around your guests.', 'hotels', 'whotels-doors-1.jpg', 'Hotel corridor doors after resurfacing'], ['I manage a building', 'Turn tired lifts and lobbies around without a full replacement.', 'property-managers', 'oxford-lift-1.jpg', 'Lift car interior in a managed building']];
-  echo '<section class="reex-routes" aria-label="Choose your route"><div class="reex-routes-in">';
+  echo '<section class="reex-routes" aria-label="Choose your route"><h2 class="reex-routes-h">' . reex_re(' you.') . '</h2><div class="reex-routes-in">';
   foreach ($c as $x) echo '<a href="' . esc_url(home_url('/' . $x[2] . '/')) . '"><img src="' . esc_url(get_theme_file_uri('assets/' . $x[3])) . '" alt="' . esc_attr($x[4]) . '" loading="lazy" decoding="async"><span><strong>' . esc_html($x[0]) . '</strong><em>' . esc_html($x[1]) . '</em></span></a>';
   echo '</div></section>';
 }
@@ -43,4 +43,22 @@ function reex_promise() {
 function reex_approach_steps() {
   $s = ['Send photos, sizes and the address', 'We quote, usually within 24 hours, or arrange a survey', 'You choose a finish from real samples', 'You confirm the order and finish code in writing', 'We order materials and agree dates', 'You receive RAMS, insurance and names at least 48 hours ahead', 'We do the work and send photos', 'You check it with us and receive the handover pack'];
   echo '<section class="reex-why"><div class="reex-why-in"><h2>How a job works, in eight steps</h2><ol class="reex-steps">'; foreach ($s as $x) echo '<li>' . esc_html($x) . '</li>'; echo '</ol></div></section>';
+}
+function reex_re($rest) { return '<span class="reex-re">RE:</span>' . esc_html($rest); }
+function reex_home_tool() { ?>
+<section class="reex-tool" id="wrap-reline-replace"><div class="reex-tool-in">
+  <div class="reex-tool-head"><h2>Wrap it, reline it or <span class="reex-re">RE:</span>place it?</h2><p>Three questions. If wrapping is the wrong answer, we will say so.</p><a class="reex-tlink" href="<?php echo esc_url(home_url('/resurface-or-replace/')); ?>">Read the full guide</a></div>
+  <div><form id="reex-tool" onsubmit="return false">
+    <fieldset><legend>Press the wall. Is it solid?</legend><div><label><input type="radio" name="a" value="y"><span>Solid</span></label><label><input type="radio" name="a" value="n"><span>It moves</span></label></div></fieldset>
+    <fieldset><legend>What is the damage?</legend><div><label><input type="radio" name="b" value="s"><span>Scratches and scuffs</span></label><label><input type="radio" name="b" value="d"><span>Deep dents</span></label><label><input type="radio" name="b" value="w"><span>Damp or rust</span></label></div></fieldset>
+    <fieldset><legend>Has your lift company said it is unsafe or must be changed?</legend><div><label><input type="radio" name="c" value="n"><span>No</span></label><label><input type="radio" name="c" value="y"><span>Yes</span></label></div></fieldset>
+  </form>
+  <div class="reex-tool-res" id="reex-tool-res" role="status"><strong>Go on, then.</strong><p>Answer all three and we will tell you where we would start.</p></div></div>
+</div></section>
+<?php }
+function reex_home_thread() {
+  $m = [['You', 'My lift looks awful.', 'Six photos attached. Yes, including the ceiling.', 0], ['REEX', 'My lift looks awful.', 'We have seen worse. Here is one clear price and what is included. Samples can follow in the post.', 1], ['You', 'RE: My lift looks awful.', 'The oak. Can you do it without shutting the building?', 1], ['REEX', 'RE: RE: My lift looks great.', 'Risk assessments and names reach you 48 hours before we do. Then the work, a clean-up and a 12-month workmanship warranty.', 1]];
+  echo '<section class="reex-thread" id="how-it-goes"><div class="reex-thread-in"><h2>' . reex_re(' how it goes.') . '</h2>';
+  foreach ($m as $x) echo '<div class="reex-mail' . ($x[0] === 'REEX' ? ' reex-mail-us' : '') . '"><span>' . esc_html($x[0]) . '</span><strong>' . ($x[3] ? '<span class="reex-re">RE:</span> ' : '') . esc_html($x[1]) . '</strong><p>' . esc_html($x[2]) . '</p></div>';
+  echo '<div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Get a quote</a><a class="reex-tlink" href="' . esc_url(home_url('/approach/')) . '">How a job works, step by step</a></div></div></section>';
 }
