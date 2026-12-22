@@ -32,7 +32,7 @@ function reex_add_img_dims($html) {
 }
 add_action('template_redirect', function () {
   if (is_admin() || is_feed() || wp_doing_ajax() || is_robots()) return;
-  ob_start(function ($h) { return reex_a11y_html(reex_add_img_dims($h)); });
+  ob_start(function ($h) { return reex_links_html(reex_a11y_html(reex_add_img_dims($h))); });
 }, 0);
 
 add_action('after_setup_theme', function () {
@@ -42,8 +42,7 @@ add_action('after_setup_theme', function () {
 });
 
 add_action('wp_enqueue_scripts', function () {
-  wp_enqueue_style('reex-fonts', 'https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap', [], null);
-  wp_enqueue_style('reex', get_stylesheet_uri(), ['reex-fonts'], (string) filemtime(get_stylesheet_directory() . '/style.css'));
+  wp_enqueue_style('reex', get_stylesheet_uri(), [], (string) filemtime(get_stylesheet_directory() . '/style.css'));
   wp_enqueue_script('reex', get_theme_file_uri('js/main.js'), [], (string) filemtime(get_theme_file_path('js/main.js')), true);
   wp_localize_script('reex', 'reexWP', ['ajax' => admin_url('admin-ajax.php')]);
 });
@@ -78,6 +77,7 @@ add_action('wp_head', function () {
   $desc = '';
   if ($p = reex_current_project()) $desc = reex_project_desc($p);
   else { $m = reex_data('meta'); $k = reex_page_key(); if ($k && isset($m[$k][1])) $desc = $m[$k][1]; }
+  if ($desc && strlen($desc) > 158) $desc = rtrim(preg_replace('/\s+\S*$/', '', substr($desc, 0, 156)), ' ,;:—-') . '…';
   if ($desc) echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
   echo '<link rel="canonical" href="' . esc_url(is_front_page() ? home_url('/') : (reex_current_project() ? home_url('/projects/' . get_query_var('reex_project') . '/') : get_permalink())) . '">' . "\n";
   if (is_front_page()) {
@@ -246,3 +246,21 @@ add_action('init', function () {
 
 /* SEO: the theme prints its own canonical tag */
 remove_action('wp_head', 'rel_canonical');
+
+/* 2.2: self-hosted Poppins (no third-party font request), British English, real hrefs on script-driven links */
+add_action('wp_head', function () {
+  foreach (['400', '700'] as $w) echo '<link rel="preload" as="font" type="font/woff2" crossorigin href="' . esc_url(get_theme_file_uri('assets/fonts/poppins-latin-' . $w . '-normal.woff2')) . '">' . "\n";
+}, 1);
+add_filter('language_attributes', function ($out) { return preg_replace('/lang="[^"]*"/', 'lang="en-GB"', $out); });
+function reex_links_html($html) {
+  $contact = esc_url(home_url('/contact/'));
+  $html = preg_replace_callback('/<a\b(?![^>]*\bhref=)[^>]*>/i', function ($m) use ($contact) {
+    $t = $m[0];
+    if (strpos($t, 'data-open-quote') !== false) $h = $contact;
+    elseif (preg_match('/data-jump="([^"]+)"/', $t, $j)) $h = '#' . $j[1];
+    elseif (strpos($t, 'data-back-top') !== false) $h = '#main';
+    else return $t;
+    return '<a href="' . $h . '"' . substr($t, 2);
+  }, $html);
+  return preg_replace('/<button data-toggle-menu="1"(?![^>]*aria-label)/', '<button data-toggle-menu="1" aria-label="Menu"', $html);
+}

@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<main id="main">
+<div id="main">
 <?php
 $slug = is_page() ? get_post_field('post_name', get_the_ID()) : '';
 if ($slug && locate_template('template-parts/pages/' . $slug . '.php')) {
@@ -12,5 +12,5 @@ if ($slug && locate_template('template-parts/pages/' . $slug . '.php')) {
   echo '<div style="max-width:880px;margin:0 auto;padding:180px 24px 100px"><h1 style="font-family:Poppins,Arial;letter-spacing:-1px">Page not found</h1><p><a href="' . esc_url(home_url('/')) . '">Back to the homepage</a></p></div>';
 }
 ?>
-</main>
+</div>
 <?php get_footer(); ?>

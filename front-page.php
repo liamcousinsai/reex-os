@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<main id="main">
+<div id="main">
 <?php get_template_part('template-parts/pages/home'); ?>
-</main>
+</div>
 <?php get_footer(); ?>

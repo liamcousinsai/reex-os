@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<main id="main">
+<div id="main">
 <div style="max-width:880px;margin:0 auto;padding:160px 24px 80px;font-family:Arial,sans-serif;line-height:1.7">
 <?php
 if (have_posts()) {
@@ -12,5 +12,5 @@ if (have_posts()) {
 }
 ?>
 </div>
-</main>
+</div>
 <?php get_footer(); ?>
