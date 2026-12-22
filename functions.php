@@ -242,3 +242,6 @@ add_action('init', function () {
     public function get_max_num_pages($object_subtype = '') { return 1; }
   });
 });
+
+/* SEO: the theme prints its own canonical tag */
+remove_action('wp_head', 'rel_canonical');
