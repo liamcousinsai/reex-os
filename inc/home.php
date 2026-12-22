@@ -21,7 +21,7 @@ function reex_home_proof() {
   echo '</dl></section>';
 }
 function reex_home_routes() {
-  $c = [['I run a lift company', 'Your customer, your relationship. We just make you look good.', 'lift-companies', 'murray-3day-1.jpg', 'Refurbished lift car with wood-effect walls'], ['I run a hotel', 'Doors, corridors, lifts and bathrooms renewed around your guests.', 'hotels', 'whotels-doors-1.jpg', 'Hotel corridor doors after resurfacing'], ['I manage a building', 'Turn tired lifts and lobbies around without a full replacement.', 'property-managers', 'oxford-lift-1.jpg', 'Lift car interior in a managed building']];
+  $c = [['I run a lift company', 'Your customer, your relationship. We just make you look good.', 'lift-companies', 'deltron-lift-1.jpg', 'Refurbished lift car with wood-effect and steel panels'], ['I run a hotel', 'Doors, corridors, lifts and bathrooms renewed around your guests.', 'hotels', 'whotels-doors-1.jpg', 'Hotel corridor doors after resurfacing'], ['I manage a building', 'Turn tired lifts and lobbies around without a full replacement.', 'property-managers', 'oxford-lift-1.jpg', 'Lift car interior in a managed building']];
   echo '<section class="reex-routes" aria-label="Choose your route"><div class="reex-routes-in">';
   foreach ($c as $x) echo '<a href="' . esc_url(home_url('/' . $x[2] . '/')) . '"><img src="' . esc_url(get_theme_file_uri('assets/' . $x[3])) . '" alt="' . esc_attr($x[4]) . '" loading="lazy" decoding="async"><span><strong>' . esc_html($x[0]) . '</strong><em>' . esc_html($x[1]) . '</em></span></a>';
   echo '</div></section>';

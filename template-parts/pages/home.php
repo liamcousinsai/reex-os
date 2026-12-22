@@ -2,7 +2,7 @@
 <div role="main">
 
   <div id="reex-scrollbar" aria-hidden="true" style="position:fixed;left:0;top:0;height:3px;width:100%;background:#EA562F;transform-origin:left;transform:scaleX(0);z-index:9998;pointer-events:none;"></div><div class="reex-frame reex-hero" style="position:relative;width:100%;min-height:max(620px,min(94svh,900px));overflow:hidden;background:#0a0a0a;touch-action:pan-y;">
-    <div id="reex-hero-slides" style="position:absolute;inset:-6% 0;"><img class="js-hero-slide" src="<?php echo esc_url(get_theme_file_uri('assets/murray-bronze-1.jpg')); ?>" fetchpriority="high" decoding="async" alt="Finished lift car with bronze-effect walls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(1.1) brightness(1.03);opacity:1;transition:opacity 1.4s ease;"></div>
+    <div id="reex-hero-slides" style="position:absolute;inset:-6% 0;"><img class="js-hero-slide" src="<?php echo esc_url(get_theme_file_uri('assets/murray-lift-bronze-2.jpg')); ?>" fetchpriority="high" decoding="async" alt="Finished lift car with bronze-effect walls and tiled floor" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(1.1) brightness(1.03);opacity:1;transition:opacity 1.4s ease;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(6,6,6,0.82) 0%,rgba(8,8,8,0.5) 40%,rgba(8,8,8,0.12) 68%,rgba(8,8,8,0) 100%);"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,6,6,0.7) 0%,rgba(6,6,6,0) 45%);"></div>
     <div style="position:absolute;inset:0;box-shadow:inset 0 0 180px rgba(0,0,0,0.55);"></div>

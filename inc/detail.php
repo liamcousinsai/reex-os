@@ -42,7 +42,7 @@ function reex_detail($slug, $with_intro_p = false) {
   $secs = $p['secs']; $first = array_shift($secs); $lead = $first['items'];
   if (!$with_intro_p && $lead && isset($lead[0]['p'])) array_shift($lead);
   echo '<section class="reex-dt" aria-label="In detail"><div class="reex-dt-in">';
-  if (count($secs) > 2) { echo '<nav class="reex-dt-nav" aria-label="On this page"><p>On this page</p><ul>'; foreach ($secs as $i => $s) echo '<li><a href="#' . esc_attr($slug . '-s' . ($i + 1)) . '">' . esc_html($s['h']) . '</a></li>'; echo '<li><a href="#' . esc_attr($slug) . '-faq">Questions and answers</a></li></ul></nav>'; }
+  if (count($secs) > 2) { echo '<nav class="reex-dt-nav" aria-label="On this page"><p>On this page</p><ul>'; foreach ($secs as $i => $s) echo '<li><a href="#' . esc_attr($slug . '-s' . ($i + 1)) . '">' . esc_html($s['h']) . '</a></li>'; if (!empty($p['faq']) || !empty($p['oldfaq'])) echo '<li><a href="#' . esc_attr($slug) . '-faq">Questions and answers</a></li>'; echo '</ul></nav>'; }
   echo '<div class="reex-dt-body">';
   if ($lead) { echo '<div class="reex-dt-lead">'; reex_items($lead, $slug); echo '</div>'; }
   foreach ($secs as $i => $s) { echo '<div class="reex-dt-sec" id="' . esc_attr($slug . '-s' . ($i + 1)) . '"><h2>' . esc_html($s['h']) . '</h2>'; reex_items($s['items'], $slug); echo '</div>'; }
