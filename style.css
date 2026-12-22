@@ -193,3 +193,15 @@ form.js-wp-form [name="website"]{position:absolute;left:-9999px;width:1px;height
 @media (max-width:700px){
   [role="main"] span[style*="letter-spacing:4px"],[role="main"] div[style*="letter-spacing:4px"]{letter-spacing:2px !important}
 }
+@media (max-width:700px){
+  .reex-centre{text-align:center}
+  .reex-centre p,.reex-centre h1,.reex-centre h2{margin-left:auto !important;margin-right:auto !important}
+  .reex-centre div,.reex-centre a[data-open-quote],.reex-centre a[href^="tel"]{justify-content:center !important}
+  .reex-centre>a{display:table;margin-left:auto;margin-right:auto}
+  #reex-footer-band,#reex-footer-band-cta{text-align:center;justify-content:center !important;align-items:center !important}
+}
+@media (max-width:700px){
+  .reex-centre span[style*="width:34px"],.reex-centre span[style*="width:36px"],.reex-centre span[style*="width:28px"]{display:none !important}
+  .reex-eyebrow{justify-content:center !important}
+  .reex-centre-link{display:block !important;width:100%;text-align:center}
+}

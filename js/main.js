@@ -62,3 +62,6 @@
 
 /* Homepage header: solid once scrolled so white links stay readable */
 (function(){var n=document.querySelector('#reex-header > [role="banner"]');if(!n)return;var f=function(){n.style.background=window.scrollY>60?'rgba(10,10,10,0.94)':''};window.addEventListener('scroll',f,{passive:true});f()})();
+
+/* Phones: mark short heading blocks so they can be centred */
+(function(){Array.prototype.forEach.call(document.querySelectorAll('[role="main"] h1,[role="main"] h2,#reex-footer-band>div'),function(h){var b=h.matches('h1,h2')?h.parentElement:h;if(!b)return;if(b.textContent.trim().length>520||b.querySelector('form,input,ul,ol,article')){if(h.matches('h2')){h.classList.add('reex-centre');var e=h.previousElementSibling;if(e&&e.textContent.trim().length<60)e.classList.add('reex-centre','reex-eyebrow')}return}b.classList.add('reex-centre');var n=b.nextElementSibling;if(n&&n.tagName==='A')n.classList.add('reex-centre-link')})})();
