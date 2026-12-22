@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/inc/detail.php';
 if (!defined('ABSPATH')) exit;
 
 define('REEX_TO', 'hello@reexgroup.com');
@@ -264,3 +265,14 @@ function reex_links_html($html) {
   }, $html);
   return preg_replace('/<button data-toggle-menu="1"(?![^>]*aria-label)/', '<button data-toggle-menu="1" aria-label="Menu"', $html);
 }
+
+/* 2.4: create pages added by the content update, once */
+add_action('init', function () {
+  if (get_option('reex_pages_v') === '2.4.0') return;
+  foreach (['lift-companies' => 'Lift companies', 'property-managers' => 'Property and building managers', 'handrails-mirrors' => 'Handrails, mirrors and skirtings', 'ceilings-lighting' => 'Lift ceilings and lighting', 'resurface-or-replace' => 'Resurface or replace?', 'london' => 'London', 'who-we-work-with' => 'Who we work with'] as $s => $t) {
+    if (!get_page_by_path($s)) wp_insert_post(['post_type' => 'page', 'post_status' => 'publish', 'post_title' => $t, 'post_name' => $s, 'post_content' => '']);
+  }
+  $hw = get_page_by_path('hello-world', OBJECT, 'post'); if ($hw) wp_trash_post($hw->ID);
+  flush_rewrite_rules(); update_option('reex_pages_v', '2.4.0');
+}, 99);
+add_filter('wp_sitemaps_add_provider', function ($p, $n) { return $n === 'users' ? false : $p; }, 10, 2);

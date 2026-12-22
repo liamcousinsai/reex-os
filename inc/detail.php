@@ -1,0 +1,75 @@
+<?php
+/* Detailed page content rendered from data/detail.json (owner's content document). */
+function reex_d($k = null) { static $d; if ($d === null) $d = json_decode(file_get_contents(get_theme_file_path('data/detail.json')), true); return $k ? ($d[$k] ?? []) : $d; }
+function reex_firedoor() { return ['Can fire doors be resurfaced?', 'Often, yes, but we check first. A fire door is certified as a complete set. The film\'s fire rating covers how the film itself reacts to fire. It does not replace the door\'s own certificate. Before we start we ask for the door\'s certificate or data sheet, and for your fire door inspector or responsible person to approve the film. We keep labels, seals, hinges and gaps clear.']; }
+function reex_linkmap() { return [
+  'entrances' => ['entrances', 'Lift door resurfacing'], 'ceilings and lighting' => ['ceilings-lighting', 'Lift ceilings and lighting'], 'handrails and mirrors' => ['handrails-mirrors', 'Lift handrails and mirrors'],
+  'flooring' => ['flooring', 'Lift and commercial flooring'], 'lift companies' => ['lift-companies', 'For lift companies'], 'resurface or replace' => ['resurface-or-replace', 'Resurface or replace guide'],
+  'lift interiors' => ['lifts', 'Lift interior refurbishment'], 'property managers' => ['property-managers', 'For property managers'], 'stainless steel' => ['stainless', 'Stainless steel panels and trims'],
+  'branding' => ['branding', 'Branded lifts and wayfinding'], 'repairs' => ['repairs', 'Lift interior repairs'], 'fabrications' => ['fabrications', 'Metal fabrications'], 'doors' => ['doors', 'Door and wall resurfacing'],
+  'furniture' => ['furniture', 'Furniture resurfacing'], 'finishes' => ['finishes', 'Film and flooring finishes'], 'architects and specifiers' => ['specifiers', 'For architects and specifiers'], 'hotels' => ['hotels', 'Hotel refurbishment'],
+  'wrapping' => ['wrapping', 'Architectural vinyl wrapping'], 'washrooms' => ['washrooms', 'Washroom refurbishment'], 'retail projects' => ['projects', 'Retail projects'], 'tiling' => ['tiling', 'Commercial tiling'],
+  'offices' => ['sectors', 'Offices'], 'retail' => ['sectors', 'Retail'], 'student housing and build-to-rent' => ['sectors', 'Student housing and build-to-rent'], 'carpentry' => ['carpentry', 'Carpentry and joinery'],
+  'decorating' => ['decorating', 'Commercial decorating'], 'kitchens' => ['kitchens', 'Kitchen resurfacing'], 'spraying' => ['spraying', 'Spraying and powder coating'], 'modernisation' => ['modernisation', 'Lift modernisation'],
+  'partner programme' => ['partners', 'Partner programme'], 'contact' => ['contact', 'Contact the team'],
+]; }
+function reex_table($key) {
+  $t = reex_d('tables')[$key] ?? null; if (!$t) return;
+  echo '<div class="reex-tbl-wrap"><table class="reex-tbl"><thead><tr>';
+  foreach ($t['head'] as $h) echo $h === '' ? '<td></td>' : '<th scope="col">' . esc_html($h) . '</th>';
+  echo '</tr></thead><tbody>';
+  foreach ($t['rows'] as $r) { echo '<tr>'; foreach ($r as $i => $c) echo $i === 0 ? '<th scope="row">' . esc_html($c) . '</th>' : '<td data-h="' . esc_attr($t['head'][$i]) . '">' . esc_html($c) . '</td>'; echo '</tr>'; }
+  echo '</tbody></table></div>';
+}
+function reex_items($items, $slug) {
+  foreach ($items as $it) {
+    if (isset($it['p'])) { $p = esc_html($it['p']); $p = preg_replace('/^(Works on|Not right for|What we need to quote|What we do for you|Good for):/', '<strong>$1:</strong>', $p); echo '<p>' . $p . '</p>'; }
+    elseif (isset($it['label'])) echo '<p class="reex-dt-label">' . esc_html($it['label']) . '</p>';
+    elseif (isset($it['ul'])) { echo '<ul>'; foreach ($it['ul'] as $li) echo '<li>' . esc_html($li) . '</li>'; echo '</ul>'; }
+    elseif (isset($it['ol'])) { echo '<ol>'; foreach ($it['ol'] as $li) echo '<li>' . esc_html($li) . '</li>'; echo '</ol>'; }
+    elseif (isset($it['table'])) reex_table($it['table']);
+    elseif (($it['special'] ?? '') === 'marine') echo '<p>We source films with the marine fire approvals your vessel needs, and confirm the paperwork for the exact product before you order.</p>';
+    elseif (($it['special'] ?? '') === 'firedoor') { $f = reex_firedoor(); echo '<p><strong>' . esc_html($f[0]) . '</strong> ' . esc_html($f[1]) . '</p>'; }
+    elseif (($it['special'] ?? '') === 'londonprojects') {
+      echo '<ul class="reex-dt-links">';
+      foreach (['london-bridge-mirrors' => 'Lift mirrors at London Bridge', 'fulham-broadway-target' => 'Shopping centre lift at Fulham Broadway', 'o2-chequerplate' => 'Two lifts at The O2', 'whotels-door-wrapping' => 'Hotel doors at W Hotels London'] as $s => $l) echo '<li><a href="' . esc_url(home_url('/projects/' . $s . '/')) . '">' . esc_html($l) . '</a></li>';
+      echo '</ul>';
+    }
+  }
+}
+function reex_detail($slug, $with_intro_p = false) {
+  $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
+  $secs = $p['secs']; $first = array_shift($secs); $lead = $first['items'];
+  if (!$with_intro_p && $lead && isset($lead[0]['p'])) array_shift($lead);
+  echo '<section class="reex-dt" aria-label="In detail"><div class="reex-dt-in">';
+  if (count($secs) > 2) { echo '<nav class="reex-dt-nav" aria-label="On this page"><p>On this page</p><ul>'; foreach ($secs as $i => $s) echo '<li><a href="#' . esc_attr($slug . '-s' . ($i + 1)) . '">' . esc_html($s['h']) . '</a></li>'; echo '<li><a href="#' . esc_attr($slug) . '-faq">Questions and answers</a></li></ul></nav>'; }
+  echo '<div class="reex-dt-body">';
+  if ($lead) { echo '<div class="reex-dt-lead">'; reex_items($lead, $slug); echo '</div>'; }
+  foreach ($secs as $i => $s) { echo '<div class="reex-dt-sec" id="' . esc_attr($slug . '-s' . ($i + 1)) . '"><h2>' . esc_html($s['h']) . '</h2>'; reex_items($s['items'], $slug); echo '</div>'; }
+  echo '</div></div></section>';
+}
+function reex_faq($slug, $heading = 'Questions and answers') {
+  $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
+  $qa = array_merge($p['faq'], $p['oldfaq'] ?? []); if (!$qa) return;
+  echo '<section class="reex-qa" id="' . esc_attr($slug) . '-faq"><div class="reex-qa-in"><h2>' . esc_html($heading) . '</h2><div>';
+  $ld = [];
+  foreach ($qa as $x) { echo '<details><summary>' . esc_html($x[0]) . '</summary><p>' . esc_html($x[1]) . '</p></details>'; $ld[] = ['@type' => 'Question', 'name' => $x[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $x[1]]]; }
+  echo '</div></div></section><script type="application/ld+json">' . wp_json_encode(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $ld]) . '</script>';
+}
+function reex_related($slug) {
+  $p = reex_d('pages')[$slug] ?? null; if (!$p || empty($p['links'])) return; $m = reex_linkmap();
+  echo '<nav class="reex-rel" aria-label="Related pages"><div class="reex-rel-in"><p>Related</p><ul>';
+  foreach (array_map('trim', explode(',', $p['links'])) as $l) if (isset($m[$l])) echo '<li><a href="' . esc_url(home_url('/' . $m[$l][0] . '/')) . '">' . esc_html($m[$l][1]) . '</a></li>';
+  echo '</ul></div></nav>';
+}
+function reex_cta($h = 'Send us a photo. We will tell you straight.', $t = 'What we can do, what it will cost and how long it will take. If resurfacing is the wrong answer, we will say so.') {
+  echo '<section class="reex-end"><div class="reex-end-in"><div><h2>' . esc_html($h) . '</h2><p>' . esc_html($t) . '</p></div><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Send photos for a quote</a><a class="reex-btn reex-btn-q" href="tel:02033717685">Call 020 3371 7685</a></div></div></section>';
+}
+function reex_head($crumb, $h1, $intro, $btn = 'Send photos for a quote') {
+  echo '<div class="reex-phero reex-nh"><div class="reex-nh-in"><nav class="reex-crumb" aria-label="Breadcrumb"><a href="' . esc_url(home_url('/')) . '">Home</a><span aria-hidden="true">/</span><span>' . esc_html($crumb) . '</span></nav><h1>' . esc_html($h1) . '</h1><p>' . esc_html($intro) . '</p><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">' . esc_html($btn) . '</a><a class="reex-btn reex-btn-q" href="tel:02033717685">Call 020 3371 7685</a></div></div></div>';
+}
+function reex_page($slug, $btn = 'Send photos for a quote') {
+  $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
+  $intro = $p['secs'][0]['items'][0]['p'] ?? '';
+  echo '<div role="main">'; reex_head($p['name'], $p['h1'], $intro, $btn); reex_detail($slug); reex_faq($slug); reex_related($slug); reex_cta(); echo '</div>';
+}
