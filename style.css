@@ -1,0 +1,163 @@
+/*
+Theme Name: REEX Group
+Theme URI: https://reex.co
+Author: REEX Group
+Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
+Version: 1.1.4
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: reex
+*/
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:#EA562F;text-decoration:none}a:hover{color:#000}
+img{max-width:100%}
+@keyframes kenBurns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.js-hero-slide{transition:opacity 1.4s ease}.js-hero-slide.on{animation:kenBurns 9s ease-out both}
+#reex-mobile{position:fixed;inset:0;z-index:9999;overflow:auto}
+#reex-quote{position:fixed;inset:0;z-index:10000;overflow:auto}
+/* Gallery filter buttons: inline background/colour were left empty */
+[data-filter]{border:1px solid rgba(0,0,0,.25);background:#fff;color:#000}
+[data-filter="all"]{border-color:#EA562F;background:#EA562F;color:#fff}
+#reex-bar.is-scrolled{background:#000 !important;box-shadow:0 8px 24px rgba(0,0,0,0.35) !important}
+@media (min-width:1101px){#reex-header [data-toggle-menu]{display:none !important}}
+@media (max-width:1100px){#reex-header [role="navigation"][aria-label="Main"]{display:none !important}}
+.reex-ok{padding:28px;background:#fff;border-top:4px solid #EA562F;border-radius:4px;font-family:Poppins,Arial,sans-serif}
+.reex-ok h3{margin:0 0 8px;font-size:24px;letter-spacing:-.6px}
+.reex-err{color:#b83a14;font-size:14px;margin-top:10px}
+form.js-wp-form [name="website"]{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.screen-reader-text{position:absolute;left:-9999px}
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-kerning:normal}
+  h1,h2,h3{text-wrap:balance;font-feature-settings:"kern","liga"}
+  p,li{text-wrap:pretty}
+  p{hanging-punctuation:first}
+  .reex-dd{position:relative}
+  .reex-dd-menu{position:absolute;top:100%;left:-18px;min-width:260px;background:#000000;border-radius:4px;padding:8px 0;box-shadow:0 18px 40px rgba(0,0,0,0.28);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease,visibility .25s;z-index:120}
+  .reex-dd:hover .reex-dd-menu,.reex-dd:focus-within .reex-dd-menu{opacity:1;visibility:visible;transform:translateY(0)}
+  body{margin:0;background:#F9F9F9}
+  a{color:#EA562F;text-decoration:none}
+  a:hover{color:#c8431f}
+  ::selection{background:#EA562F;color:#fff}
+  #reex-bento [data-bento="a"]{grid-column:span 7;grid-row:span 2;}
+  #reex-bento [data-bento="b"],#reex-bento [data-bento="c"]{grid-column:span 5;}
+  #reex-bento [data-bento="d"],#reex-bento [data-bento="e"],#reex-bento [data-bento="f"]{grid-column:span 4;}
+  #reex-bento [data-bento]{min-height:200px !important}
+  #reex-bento [data-bento="a"]{min-height:400px !important}
+  @media (max-width:900px){#reex-bento{display:flex !important;gap:12px !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:calc(clamp(20px,5vw,60px) * -1);padding-inline:clamp(20px,5vw,60px);scroll-padding-inline:clamp(20px,5vw,60px)}#reex-bento::-webkit-scrollbar{display:none}#reex-bento [data-bento]{flex:0 0 min(78vw,340px);height:380px;min-height:380px !important;scroll-snap-align:start}}
+  @media (max-width:850px){#reex-process-line{display:none !important;}}
+  @media (max-width:560px){[data-svc-desc]{display:none !important;}}
+  body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+  a,button{transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+  a[href^="tel"]:hover,a[onclick]:hover{transform:translateY(-2px)}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #EA562F;outline-offset:3px;border-radius:4px}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-kerning:normal}
+  h1,h2,h3{text-wrap:balance;font-feature-settings:"kern","liga"}
+  p,li{text-wrap:pretty}
+  p{hanging-punctuation:first}
+  details[open] .reex-plus{transform:rotate(45deg)}
+  details>summary::-webkit-details-marker{display:none}
+  .reex-skip{position:fixed;left:16px;top:-80px;z-index:9999;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:14px;padding:12px 18px;border-radius:2px}
+  .reex-skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}}
+  :root{color-scheme:light;accent-color:#EA562F}
+  #reex-cf-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  @media (max-width:900px){#reex-cf-grid{grid-template-columns:1fr !important}}
+  #reex-hero-card button[aria-label$="project"]{display:none !important}
+  #reex-terms-grid{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+  @media (max-width:900px){#reex-terms-grid{grid-template-columns:1fr !important}#reex-terms-toc{position:static !important}}
+  @keyframes reexSpin{to{transform:rotate(360deg)}}
+  button[disabled]{opacity:.7;cursor:progress !important}
+  #reex-footer-grid a[href^="#"]{display:inline-block;padding:3px 0}
+  #reex-footer-bottom{gap:14px 24px}
+  @media (max-width:520px){#reex-footer-social{justify-content:center;margin-inline:auto;width:max-content}}
+  @media (max-width:600px){#reex-footer-band{text-align:center !important;justify-content:center !important}#reex-footer-band > div{margin-inline:auto}#reex-footer-band-cta{width:100%;flex-direction:column}#reex-footer-band-cta a{text-align:center;width:100%;box-sizing:border-box}#reex-footer-bottom{flex-direction:column;align-items:center}}
+  a[role="link"]:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid #EA562F;outline-offset:3px;border-radius:4px}
+  h1,h2,h3{text-wrap:balance}
+  p,li{text-wrap:pretty}
+  button,input[type=submit]{min-height:44px;cursor:pointer}
+  @media (pointer:coarse){a[role="link"],summary{min-height:44px;display:inline-flex;align-items:center}}
+  @media (forced-colors:active){a,button{forced-color-adjust:auto;border:1px solid LinkText}}
+  @media print{[role="complementary"],#reex-scrollbar,#reex-hero-mcap,#reex-hero-scroll,nav{display:none !important}body{background:#fff !important}*{animation:none !important;transition:none !important;opacity:1 !important}a[href]:after{content:" (" attr(href) ")";font-size:11px;color:#555}}
+  body{font-family:Arial,Helvetica,sans-serif;color:#000000}
+  h1,h2,h3,h4,summary,button,label{font-family:Poppins,Arial,sans-serif}
+  input,textarea,select{font-family:Arial,Helvetica,sans-serif}
+  html{scroll-padding-top:84px;overscroll-behavior-y:none}
+  ::selection{background:#EA562F;color:#fff}
+  @keyframes reexParallax{from{transform:translateY(-4%) scale(1.04)}to{transform:translateY(8%) scale(1.04)}}
+  @keyframes reexBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes reexRise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+  @supports (animation-timeline:view()){
+    #reex-hero-slides{animation:reexParallax linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+    #reex-who-grid>*,#reex-sectors-grid>*{animation:reexRise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  }
+  @supports (animation-timeline:scroll()){
+    #reex-scrollbar{animation:reexBar linear both;animation-timeline:scroll(root)}
+  }
+  @media (hover:none){a[onclick]:hover,a[href^="tel"]:hover{transform:none}}
+  @media (prefers-contrast:more){:root{--c:1}a,button{outline-offset:3px} p{color:#111 !important}}
+  @media (max-width:1100px){#reex-hero-mcap{display:flex !important}#reex-hero-scroll{display:none !important}}
+  @media (max-width:760px){#reex-mbar{display:flex !important}body{padding-bottom:72px}}
+  @media (max-width:760px){a[href*="wa.me"][style*="position:fixed"]{display:none !important}}
+  @keyframes bounceDown{0%,100%{transform:translate(-50%,0);}50%{transform:translate(-50%,10px);}}
+  @keyframes kenBurns{0%{transform:scale(1.0);}100%{transform:scale(1.1);}}
+  @keyframes heroProgress{0%{transform:scaleX(0);}100%{transform:scaleX(1);}}
+  @keyframes heroFadeUp{0%{opacity:0;transform:translateY(22px);}100%{opacity:1;transform:translateY(0);}}
+  @media (max-width:1000px){#reex-footer-grid{grid-template-columns:1fr 1fr 1fr !important;}#reex-footer-logo,#reex-footer-contact{grid-column:1/-1;}} @media (max-width:800px){#reex-footer-grid{grid-template-columns:1fr 1fr !important;}#reex-footer-explore{grid-column:auto;}}
+  @media (max-width:520px){
+    #reex-footer-grid{grid-template-columns:1fr 1fr !important;grid-template-areas:"logo logo" "services company" "explore contact" !important;text-align:center;}
+    #reex-footer-logo{grid-area:logo;display:flex;flex-direction:column;align-items:center;}
+    #reex-footer-company{grid-area:company;} #reex-footer-explore{grid-area:explore;}
+    #reex-footer-services{grid-area:services;}
+    #reex-footer-contact{grid-area:contact;}
+    #reex-footer-logo p{margin-left:auto;margin-right:auto;}
+    #reex-footer-social{justify-content:center;}
+    #reex-footer-company > div:last-child, #reex-footer-explore > div:last-child, #reex-footer-services > div:last-child, #reex-footer-contact > div:last-child{align-items:center;}
+  }
+  @media (max-width:600px){#reex-footer-bottom{justify-content:center !important;text-align:center;}}
+  @media (max-width:900px){#reex-why-choose-grid{grid-template-columns:repeat(3,1fr) !important;}}
+  @media (max-width:560px){#reex-why-choose-grid{grid-template-columns:repeat(2,1fr) !important;}}
+  @media (max-width:380px){#reex-why-choose-grid{grid-template-columns:1fr !important;}}
+  @media (max-width:850px){#reex-timeline-line{display:none !important;}}
+  @media (max-width:900px){#reex-sectors-grid{grid-template-columns:repeat(2,1fr) !important;}[data-sector-big]{grid-column:span 2 !important;grid-row:span 1 !important;}}
+  @media (max-width:480px){#reex-sectors-grid{grid-template-columns:1fr !important;}[data-sector-big]{grid-column:span 1 !important;}}
+  @media (max-width:1100px){#reex-hero-card{display:none !important;}}
+  @media (max-width:760px){#reex-who-grid{grid-template-columns:repeat(2,1fr) !important;}}
+  @media (max-width:440px){#reex-who-grid{grid-template-columns:1fr !important;}}
+  @media (prefers-reduced-motion:reduce){.reex-bar-track{animation:none !important;}}
+  .reex-logo-track{scrollbar-width:none;} .reex-logo-track::-webkit-scrollbar{display:none;}
+  @keyframes tickerScroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+  @keyframes chatBlink{0%,100%{opacity:1;}50%{opacity:0;}}
+
+.hv0:hover{background:#c8431f !important}
+.hv1:hover{background:rgba(255,255,255,0.16) !important}
+.hv2:hover{color:#EA562F !important}
+.hv3:hover{background:#EA562F !important;border-color:#EA562F !important}
+.hv4:hover{background:#EA562F !important}
+.hv5:hover{transform:scale(1.07) !important}
+.hv6:hover{transform:scale(1.06) !important}
+.hv7:hover{background:#EA562F !important;border-color:#EA562F !important;color:#fff !important}
+.hv8:hover{transform:translateY(-3px) !important;box-shadow:0 10px 22px rgba(0,0,0,0.08) !important}
+.hv9:hover{transform:translateY(-4px) !important;box-shadow:0 20px 44px rgba(0,0,0,0.2) !important}
+.hv10:hover{border-color:#EA562F !important;color:#EA562F !important}
+.hv11:hover{background:#fff !important;color:#000 !important}
+.hv12:hover{background:#000000 !important;color:#fff !important}
+.hv13:hover{background:rgba(255,255,255,0.15) !important}
+.hv14:hover{transform:translateY(-3px) !important}
+.hv15:hover{transform:scale(1.05) !important}
+.hv16:hover{background:rgba(255,255,255,0.1) !important}
+.hv17:hover{background:#fff !important;color:#000000 !important}
+.hv18:hover{background:#fff !important;color:#EA562F !important}
+.hv19:hover{transform:translateY(-4px) !important;box-shadow:0 18px 40px rgba(26,26,26,0.12) !important}
+.hv20:hover{background:#d94a25 !important}
+.hv21:hover{box-shadow:0 14px 34px rgba(0,0,0,0.12) !important;transform:translateY(-3px) !important}
+.hv22:hover{background:#000 !important}
+.hv23:hover{opacity:0.65 !important}
+.hv24:hover{animation-play-state:paused !important}
+.hv25:hover{text-decoration:underline !important}
+.hv26:hover{background:#EA562F !important;border-color:#EA562F !important;transform:translateY(-3px) !important}
+.hv27:hover{fill:#fff !important}
+@media (max-width:760px){.reex-nav-actions{display:none !important}}

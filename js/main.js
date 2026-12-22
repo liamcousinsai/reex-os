@@ -1,0 +1,50 @@
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var mob=$('#reex-mobile'),quote=$('#reex-quote');
+  function toggleMenu(open){if(!mob)return;var o=typeof open==='boolean'?open:mob.style.display==='none';mob.style.display=o?'block':'none';document.body.style.overflow=o?'hidden':''}
+  function toggleQuote(open){if(!quote)return;quote.style.display=open?'block':'none';document.body.style.overflow=open?'hidden':''}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-toggle-menu],[data-open-quote],[data-close-quote],[data-back-top],[data-jump],[data-filter],[data-carousel-prev],[data-carousel-next],#reex-mobile a[href]');if(!t)return;
+    if(t.hasAttribute('data-toggle-menu')){e.preventDefault();toggleMenu()}
+    else if(t.hasAttribute('data-open-quote')){e.preventDefault();toggleMenu(false);toggleQuote(true)}
+    else if(t.hasAttribute('data-close-quote')){e.preventDefault();toggleQuote(false)}
+    else if(t.hasAttribute('data-back-top')){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}
+    else if(t.hasAttribute('data-jump')){e.preventDefault();var el=document.getElementById(t.getAttribute('data-jump'));if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-150,behavior:'smooth'})}
+    else if(t.hasAttribute('data-filter')){e.preventDefault();var f=t.getAttribute('data-filter');$$('[data-sector]').forEach(function(i){i.style.display=(f==='all'||i.getAttribute('data-sector')===f)?'':'none'});$$('[data-filter]').forEach(function(b){var on=b===t;b.style.background=on?'#EA562F':'#fff';b.style.color=on?'#fff':'#000';b.style.borderColor=on?'#EA562F':'rgba(0,0,0,.25)'})}
+    else if(t.hasAttribute('data-carousel-prev')||t.hasAttribute('data-carousel-next')){e.preventDefault();var c=$('[data-carousel]');if(c)c.scrollBy({left:(t.hasAttribute('data-carousel-next')?1:-1)*Math.max(280,c.clientWidth*0.8),behavior:'smooth'})}
+    else if(mob&&mob.contains(t)){toggleMenu(false)}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){toggleMenu(false);toggleQuote(false)}
+    if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('a[role="link"]:not([href])')){e.preventDefault();e.target.click()}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.matches&&e.target.matches('a[data-jump]')){e.preventDefault();e.target.click()}});
+  var bar=$('#reex-bar');
+  if(bar){var onScroll=function(){bar.classList.toggle('is-scrolled',window.scrollY>10)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  var slides=$$('.js-hero-slide');
+  if(slides.length>1&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    var i=0;slides[0].classList.add('on');
+    setInterval(function(){if(document.hidden)return;slides[i].style.opacity='0';slides[i].classList.remove('on');i=(i+1)%slides.length;slides[i].style.opacity='1';slides[i].classList.add('on')},5500);
+  }
+  $$('form.js-wp-form').forEach(function(form){
+    var hp=document.createElement('input');hp.type='text';hp.name='website';hp.tabIndex=-1;hp.autocomplete='off';hp.setAttribute('aria-label','Leave this field empty');hp.id='reex-hp-'+Math.random().toString(36).slice(2,8);var hl=document.createElement('label');hl.className='screen-reader-text';hl.htmlFor=hp.id;hl.textContent='Leave this field empty';form.appendChild(hl);form.appendChild(hp);
+    var btn=form.querySelector('[type=submit],button:not([type])');
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var bad=false;$$('[required]',form).forEach(function(f){if(!f.value.trim()){bad=true;f.style.borderColor='#b83a14'}});
+      var em=form.querySelector('[type=email]');if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim())){bad=true;em.style.borderColor='#b83a14'}
+      var cb=form.querySelector('[type=checkbox]');if(cb&&!cb.checked)bad=true;
+      var old=$('.reex-err',form);if(old)old.remove();
+      if(bad){var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent='Please complete your name, a valid email, the details and the tick box.';form.appendChild(m);return}
+      var fd=new FormData(form);fd.append('action','reex_enquiry');if(btn){btn.disabled=true;btn.dataset.t=btn.textContent;btn.textContent='Sending…'}
+      fetch(reexWP.ajax,{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){
+        if(j&&j.success){var d=document.createElement('div');d.className='reex-ok';d.setAttribute('role','status');d.innerHTML='<h3>Thanks. It is with the team.</h3><p>We have your enquiry and will come back to you personally. If it is urgent, call 020 3371 7685.</p>'+(j.data&&j.data.ref?'<p><strong>Reference '+j.data.ref+'</strong></p>':'');form.replaceWith(d)}
+        else throw new Error((j&&j.data&&j.data.message)||'Failed')
+      }).catch(function(er){if(btn){btn.disabled=false;btn.textContent=btn.dataset.t}var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent=(er.message||'That did not send.')+' Please try again, or call 020 3371 7685.';form.appendChild(m)});
+    });
+  });
+})();
+
+
+/* Homepage header: solid once scrolled so white links stay readable */
+(function(){var n=document.querySelector('#reex-header > [role="banner"]');if(!n)return;var f=function(){n.style.background=window.scrollY>60?'rgba(10,10,10,0.94)':''};window.addEventListener('scroll',f,{passive:true});f()})();
