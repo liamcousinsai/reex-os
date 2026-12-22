@@ -83,7 +83,7 @@ add_action('wp_head', function () {
   if (is_front_page()) {
     $ld = ['@context' => 'https://schema.org', '@type' => 'GeneralContractor', 'name' => 'REEX Group', 'url' => home_url('/'),
       'telephone' => '+44 20 3371 7685', 'email' => 'hello@reexgroup.com',
-      'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Unit 7a Victoria Business Park', 'addressLocality' => 'Southend-On-Sea', 'addressRegion' => 'Essex', 'postalCode' => 'SS2 5BY', 'addressCountry' => 'GB'],
+      'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Unit 7a Victoria Business Park', 'addressLocality' => 'Southend-on-Sea', 'addressRegion' => 'Essex', 'postalCode' => 'SS2 5BY', 'addressCountry' => 'GB'],
       'areaServed' => [['@type' => 'City', 'name' => 'London'], ['@type' => 'AdministrativeArea', 'name' => 'South East England'], ['@type' => 'Country', 'name' => 'United Kingdom']]];
     echo '<script type="application/ld+json">' . wp_json_encode($ld) . '</script>' . "\n";
   }
