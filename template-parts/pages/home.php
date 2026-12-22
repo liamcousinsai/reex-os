@@ -53,9 +53,8 @@
   </div>
 
   <div style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(40px,7vw,96px);align-items:center;">
-    <div style="position:relative;padding:0 clamp(0px,6vw,64px) clamp(40px,6vw,64px) 0;">
+    <div style="position:relative;">
       <div style="position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:4px;background:#e8e6e2;"><img src="<?php echo esc_url(get_theme_file_uri('assets/lift-mod-1.jpg')); ?>" alt="Finished lift interior" decoding="async" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-      <div style="position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1;overflow:hidden;border-radius:4px;border:6px solid #F1F0EE;box-shadow:0 18px 40px rgba(0,0,0,0.2);background:#e8e6e2;"><img src="<?php echo esc_url(get_theme_file_uri('assets/liftwrap-2.jpg')); ?>" alt="REEX installer wrapping a surface" decoding="async" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div style="position:absolute;left:0;top:clamp(16px,3vw,28px);background:#EA562F;color:#fff;padding:14px 20px;border-radius:0 4px 4px 0;"><div style="font-family:Poppins,Arial;font-weight:700;font-size:28px;letter-spacing:-1.2px;line-height:1;">40+</div><div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-top:4px;">Years in the trade</div></div>
     </div>
     <div>
