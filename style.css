@@ -225,3 +225,6 @@ form.js-wp-form [name="website"]{position:absolute;left:-9999px;width:1px;height
   [data-sec="how"] #reex-process-line+div{grid-template-columns:1fr 1fr !important;gap:28px 18px !important}
   [data-sec="where"] a.hv9{min-height:230px !important}
 }
+.reex-years{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:16px;padding:18px 16px;background:#C8431F;color:#fff;font-family:Poppins,Arial,sans-serif;border-radius:0 0 4px 4px}
+.reex-years strong{font-size:40px;font-weight:700;line-height:1;letter-spacing:-1.5px}
+.reex-years span{font-size:13px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;padding-left:16px;border-left:1px solid rgba(255,255,255,.5);line-height:1.4}

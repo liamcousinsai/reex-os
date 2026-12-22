@@ -29,7 +29,7 @@
 <div data-sec="about" style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(40px,7vw,96px);align-items:center;">
     <div style="position:relative;">
       <div style="position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:4px;background:#e8e6e2;"><img src="<?php echo esc_url(get_theme_file_uri('assets/lift-mod-1.jpg')); ?>" alt="Finished lift interior" decoding="async" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-      <div style="position:absolute;left:0;top:clamp(16px,3vw,28px);background:#EA562F;color:#fff;padding:14px 20px;border-radius:0 4px 4px 0;"><div style="font-family:Poppins,Arial;font-weight:700;font-size:28px;letter-spacing:-1.2px;line-height:1;">40+</div><div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-top:4px;">Years in the trade</div></div>
+      <div class="reex-years"><strong>40+</strong><span>Years in the trade</span></div>
     </div>
     <div>
       <div style="font-family:Poppins,Arial;font-weight:600;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#EA562F;margin-bottom:16px;display:flex;align-items:center;gap:14px;"><span aria-hidden="true" style="width:36px;height:2px;background:#EA562F;display:block;flex:0 0 auto;"></span>About REEX</div>
