@@ -158,7 +158,7 @@
       <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(26px,4.5vw,36px);line-height:1.1;letter-spacing:-1px;color:#fff;margin:0 0 14px;">Got a space that's ready for better?</h2>
       <p style="font-size:15px;line-height:1.6;color:rgba(255,255,255,0.92);margin:0 auto 30px;max-width:52ch;">Send us a photo. We'll tell you honestly what we can do, what it'll cost, and how fast we can turn it around. No hard sell, just the family craft that's been making old feel new since the 1980s.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
-        <a role="link" tabindex="0" data-open-quote="1" style="background:#fff;color:#EA562F;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;cursor:pointer;white-space:nowrap;">Start Your Project →</a>
+        <a role="link" tabindex="0" data-open-quote="1" style="background:#fff;color:#EA562F;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;cursor:pointer;white-space:nowrap;">Send photos for a quote</a>
         <a href="<?php echo esc_url(home_url('/projects/')); ?>" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.6);font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;cursor:pointer;white-space:nowrap;">See Our Work</a>
       </div>
     </div>

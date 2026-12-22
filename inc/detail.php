@@ -31,9 +31,10 @@ function reex_items($items, $slug) {
     elseif (($it['special'] ?? '') === 'marine') echo '<p>We source films with the marine fire approvals your vessel needs, and confirm the paperwork for the exact product before you order.</p>';
     elseif (($it['special'] ?? '') === 'firedoor') { $f = reex_firedoor(); echo '<p><strong>' . esc_html($f[0]) . '</strong> ' . esc_html($f[1]) . '</p>'; }
     elseif (($it['special'] ?? '') === 'londonprojects') {
-      echo '<ul class="reex-dt-links">';
-      foreach (['london-bridge-mirrors' => 'Lift mirrors at London Bridge', 'fulham-broadway-target' => 'Shopping centre lift at Fulham Broadway', 'o2-chequerplate' => 'Two lifts at The O2', 'whotels-door-wrapping' => 'Hotel doors at W Hotels London'] as $s => $l) echo '<li><a href="' . esc_url(home_url('/projects/' . $s . '/')) . '">' . esc_html($l) . '</a></li>';
-      echo '</ul>';
+      echo '<div class="reex-lp">';
+      $want = ['london-bridge-mirrors', 'fulham-broadway-target', 'o2-chequerplate', 'whotels-door-wrapping'];
+      foreach (reex_projects() as $pr) if (in_array($pr['id'], $want, true)) echo '<a href="' . esc_url(home_url('/projects/' . $pr['id'] . '/')) . '"><span class="reex-shot" style="--shot:url(\'' . esc_url(get_theme_file_uri($pr['image'])) . '\')"><img src="' . esc_url(get_theme_file_uri($pr['image'])) . '" alt="' . esc_attr($pr['title']) . '" loading="lazy" decoding="async"></span><strong>' . esc_html($pr['title']) . '</strong><em>' . esc_html($pr['summary']) . '</em></a>';
+      echo '</div>';
     }
   }
 }
