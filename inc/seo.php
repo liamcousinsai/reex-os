@@ -18,7 +18,7 @@ add_action('wp_head', function () {
     echo '<script type="application/ld+json">' . wp_json_encode($ld) . '</script>' . "\n";
   }
 }, 2);
-add_action('template_redirect', function () {
+add_action('init', function () {
   $path = trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
   if ($path !== 'llms.txt') return;
   $m = reex_data('meta'); $line = function ($s) use ($m) { if (!isset($m[$s])) return ''; return '- [' . trim(explode('|', $m[$s][0])[0]) . '](' . home_url($s === 'home' ? '/' : '/' . $s . '/') . '): ' . $m[$s][1] . "\n"; };
@@ -30,5 +30,5 @@ add_action('template_redirect', function () {
   $o .= "\n## Who it is for\n"; foreach (['lift-companies', 'property-managers', 'sectors', 'who-we-work-with', 'london'] as $s) $o .= $line($s);
   $o .= "\n## Guides and answers\n"; foreach (['resurface-or-replace', 'faq', 'approach', 'warranty', 'technical', 'finishes'] as $s) $o .= $line($s);
   $o .= "\n## Company\n"; foreach (['about', 'projects', 'contact'] as $s) $o .= $line($s);
-  status_header(200); header('Content-Type: text/plain; charset=utf-8'); echo $o; exit;
-}, 0);
+  status_header(200); header('Content-Type: text/plain; charset=utf-8'); header('X-Robots-Tag: noindex'); echo $o; exit;
+}, -1000);
