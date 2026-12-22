@@ -206,3 +206,7 @@ form.js-wp-form [name="website"]{position:absolute;left:-9999px;width:1px;height
   .reex-centre-link{display:block !important;width:100%;text-align:center}
 }
 @media (max-width:700px){h2.reex-centre{margin-left:auto !important;margin-right:auto !important}}
+@media (max-width:700px){
+  .reex-centre{width:100%}
+  .reex-centre-link{display:table !important;width:auto;margin-left:auto !important;margin-right:auto !important}
+}
