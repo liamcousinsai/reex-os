@@ -72,7 +72,7 @@ function reex_current_project() {
   return null;
 }
 add_filter('pre_get_document_title', function ($title) {
-  if ($p = reex_current_project()) return $p['title'] . ' | REEX Group';
+  if ($p = reex_current_project()) return !empty($p['seo_title']) ? $p['seo_title'] : $p['title'] . ' | REEX Group';
   $m = reex_data('meta'); $k = reex_page_key();
   return ($k && isset($m[$k][0])) ? $m[$k][0] : $title;
 });
@@ -107,7 +107,7 @@ function reex_a11y_html($html) {
 
 /* Accessibility: AA contrast for small brand-orange text and white-on-orange buttons */
 add_action('wp_head', function () {
-  echo '<style>[data-rx="bg"]{background-color:#C8431F!important}[data-rx="txt"]{color:#B93A17!important}</style>' . "\n";
+  echo '<style>[data-rx="bg"]{background-color:#EA562F!important;color:#000!important}[data-rx="txt"]{color:#B93A17!important}</style>' . "\n";
 }, 3);
 add_action('wp_footer', function () { ?>
 <script>
@@ -202,7 +202,7 @@ function reex_enquiry() {
   if (!$name || !is_email($email)) wp_send_json_error(['message' => 'Please give your name and a valid email address.']);
   $att = [];
   if (!empty($_FILES['photos']['name'][0])) {
-    $n = min(6, count($_FILES['photos']['name']));
+    $n = min(10, count($_FILES['photos']['name']));
     for ($i = 0; $i < $n; $i++) {
       if ($_FILES['photos']['error'][$i] !== UPLOAD_ERR_OK || $_FILES['photos']['size'][$i] > 12 * MB_IN_BYTES) continue;
       $f = ['name' => $_FILES['photos']['name'][$i], 'type' => $_FILES['photos']['type'][$i], 'tmp_name' => $_FILES['photos']['tmp_name'][$i], 'error' => 0, 'size' => $_FILES['photos']['size'][$i]];

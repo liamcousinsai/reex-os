@@ -38,7 +38,7 @@
       if(bad){var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent=form.id==='reex-nl'?'Please enter a valid email address.':'Please complete your name, a valid email, the details and the tick box.';form.appendChild(m);return}
       var fd=new FormData(form);fd.append('action','reex_enquiry');if(btn){btn.disabled=true;btn.dataset.t=btn.textContent;btn.textContent='Sending…'}
       fetch(reexWP.ajax,{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){
-        if(j&&j.success){var d=document.createElement('div');d.className='reex-ok';d.setAttribute('role','status');d.innerHTML=form.id==='reex-nl'?'<h3>Thanks. You are on the list.</h3>':'<h3>Thanks. It is with the team.</h3><p>We have your enquiry and will come back to you personally. If it is urgent, call 020 3371 7685.</p>'+(j.data&&j.data.ref?'<p><strong>Reference '+j.data.ref+'</strong></p>':'');form.replaceWith(d)}
+        if(j&&j.success){var d=document.createElement('div');d.className='reex-ok';d.setAttribute('role','status');d.innerHTML=form.id==='reex-nl'?'<h3>Thanks. You are on the list.</h3>':'<h3>Thank you.</h3><p>We have your details and will usually reply within one working day. If it is urgent, call 020 3371 7685.</p>'+(j.data&&j.data.ref?'<p><strong>Reference '+j.data.ref+'</strong></p>':'');form.replaceWith(d)}
         else throw new Error((j&&j.data&&j.data.message)||'Failed')
       }).catch(function(er){if(btn){btn.disabled=false;btn.textContent=btn.dataset.t}var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent=(er.message||'That did not send.')+' Please try again, or call 020 3371 7685.';form.appendChild(m)});
     });

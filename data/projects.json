@@ -77,32 +77,6 @@
   "after": ""
  },
  {
-  "id": "washroom-cubicles",
-  "image": "assets/washroom-cubicles-1.jpg",
-  "gallery": [
-   "assets/washroom-cubicles-1.jpg",
-   "assets/washroom-cubicles-2.jpg",
-   "assets/washroom-cubicles-3.jpg",
-   "assets/washroom-cubicles-4.jpg"
-  ],
-  "category": "Washrooms · Cubicles",
-  "title": "Washroom cubicle installation",
-  "summary": "New cubicle panels, pilasters and headrail. Installation in progress.",
-  "sector": "Commercial",
-  "duration": "",
-  "scope": [
-   "Cubicle panels and pilasters",
-   "Headrail and adjustable legs",
-   "Wall linings"
-  ],
-  "challenge": "A washroom cubicle installation.",
-  "approach": "Panels, pilasters and headrail are set out and fixed before the doors are hung.",
-  "result": "In progress. Finished photos to follow.",
-  "hasCompare": false,
-  "before": "",
-  "after": ""
- },
- {
   "id": "cabin-refit",
   "image": "assets/lift-mod-1.jpg",
   "gallery": [
@@ -120,12 +94,13 @@
    "Marble-effect flooring",
    "Feature ceiling lighting"
   ],
-  "challenge": "A managing agent needed six lift cabins brought up to a premium standard without pulling lifts out of service during the day.",
-  "approach": "REEX worked out-of-hours shifts, delivering wall panels, flooring and feature lighting cabin by cabin so at least five of six lifts stayed live at any time.",
-  "result": "All six cabins completed on programme with zero weekday downtime reported to residents.",
+  "challenge": "A managing agent needed six lifts renewed without losing them in the daytime. We worked out of hours, one car at a time, with new wall panels, marble-effect floors and feature lighting.",
+  "approach": "",
+  "result": "At least five of the six lifts stayed available. Each car took three days.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Six Lift Cars Refurbished Out of Hours | REEX Group"
  },
  {
   "id": "service-disabled-lift",
@@ -170,12 +145,13 @@
    "Subfloor preparation",
    "Edge trims & finishing"
   ],
-  "challenge": "The Vermont Hotel needed a durable, stylish lift floor upgrade with minimal disruption to guests.",
-  "approach": "Working with Classic Lifts, REEX installed a commercial-grade LVT floor over a single weekend for a durable, stylish finish.",
-  "result": "A durable, stylish new floor delivered with minimal disruption to hotel operations.",
+  "challenge": "Guests still needed the hotel to run. Working with Classic Lifts, we prepared the base and fitted commercial LVT over one weekend.",
+  "approach": "",
+  "result": "A new hotel lift floor with little disruption to guests.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Vermont Hotel Lift Flooring | REEX Group"
  },
  {
   "id": "cambridge-lift-refresh",
@@ -227,12 +203,13 @@
    "Stainless steel handrails",
    "Commercial-grade Formica panels"
   ],
-  "challenge": "A Dunelm store lift needed a complete interior transformation to a durable, retail-grade standard.",
-  "approach": "REEX carried out a full strip-out, fitting off-site fabricated panels, a new ceiling, safety mirror, stainless steel handrails and commercial-grade Formica panelling throughout.",
-  "result": "A fully relined, durable retail-grade lift interior built to handle daily footfall.",
+  "challenge": "This lift needed more than a new surface. We stripped it out and fitted factory-made panels, Formica finishes, a new ceiling, safety mirror and stainless steel handrails.",
+  "approach": "",
+  "result": "A hard-wearing interior for daily store use.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Dunelm Lift Reline | REEX Group"
  },
  {
   "id": "shaft-lighting-pit-switch",
@@ -275,12 +252,13 @@
    "Chequer plate floor installation",
    "Edge trims & finishing"
   ],
-  "challenge": "A Marks & Spencer lift floor needed to withstand the toughest daily retail traffic without compromising performance.",
-  "approach": "Working in partnership with Pace Group, REEX installed a durable chequer plate floor built for heavy daily use and long-term performance.",
-  "result": "A hard-wearing floor finish built to handle the toughest daily retail environment.",
+  "challenge": "Heavy store traffic called for a tougher floor. Working with Pace Group, we removed the old one and fitted chequer plate with finished edge trims.",
+  "approach": "",
+  "result": "A practical floor built for constant use.",
   "hasCompare": true,
   "before": "assets/mands-chequerplate-1.jpg",
-  "after": "assets/mands-chequerplate-3.jpg"
+  "after": "assets/mands-chequerplate-3.jpg",
+  "seo_title": "Marks & Spencer Lift Floor Replacement | REEX Group"
  },
  {
   "id": "london-bridge-mirrors",
@@ -298,12 +276,13 @@
    "Bespoke sandblasted-border mirror supply",
    "Installation & sealing"
   ],
-  "challenge": "Two lift mirrors at a London Bridge building had corroded badly and needed replacing without a downgrade in style.",
-  "approach": "Working alongside Pace Group, REEX replaced both mirrors with bespoke units featuring a sandblasted border finish, adding a refined, modern touch.",
-  "result": "Two mirrors replaced with a refined, durable finish that lifts the whole cabin's look.",
+  "challenge": "Two old mirrors had corroded. Working with Pace Group, we removed them and fitted new mirrors with a sandblasted border.",
+  "approach": "",
+  "result": "A small change that lifted the whole car.",
   "hasCompare": true,
   "before": "assets/london-bridge-mirror-2.jpg",
-  "after": "assets/london-bridge-mirror-1.jpg"
+  "after": "assets/london-bridge-mirror-1.jpg",
+  "seo_title": "Bespoke Lift Mirrors, London Bridge | REEX Group"
  },
  {
   "id": "fulham-broadway-target",
@@ -325,12 +304,13 @@
    "Handrail & mirror",
    "6-spot LED ceiling unit"
   ],
-  "challenge": "An old, tired Perspex reline at Fulham Broadway shopping centre needed a full luxury rebuild able to withstand high footfall.",
-  "approach": "Working with Target Lifts Ltd, REEX stripped the old reline out completely and installed white back-painted glass, LVT flooring, stainless steel skirting and mid bump rail, a handrail, mirror and 6-spot LED ceiling unit.",
-  "result": "A premium, durable finish built to last in one of the centre's highest-traffic lifts.",
+  "challenge": "An old Perspex lining had reached the end. Working with Target Lifts, we stripped it out and fitted white back-painted glass, LVT flooring, a mirror, handrail, stainless steel skirting, mid bump rail and a six-spot LED ceiling.",
+  "approach": "",
+  "result": "A brighter lift made for heavy shopping centre use.",
   "hasCompare": true,
   "before": "assets/fulham-broadway-before.jpg",
-  "after": "assets/fulham-broadway-1.jpg"
+  "after": "assets/fulham-broadway-1.jpg",
+  "seo_title": "Fulham Broadway Lift Refurbishment | REEX Group"
  },
  {
   "id": "whotels-door-wrapping",
@@ -351,12 +331,13 @@
    "Frame wrapping",
    "Fitting & finishing"
   ],
-  "challenge": "W Hotels London needed its guest room doors and frames refreshed without the cost or waste of full replacement.",
-  "approach": "REEX professionally wrapped every door and frame in situ, giving them a fresh new finish and avoiding the cost of full replacement.",
-  "result": "A refreshed hotel corridor finish, another refurbishment saved from landfill.",
+  "challenge": "The doors and frames needed a fresh look, not a skip. We wrapped them in place on the guest floors.",
+  "approach": "",
+  "result": "A refreshed corridor while keeping the existing doors.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "W Hotels London Door Wrapping | REEX Group"
  },
  {
   "id": "guestroom-doors",
@@ -375,12 +356,13 @@
    "Frame & architrave refresh",
    "Ironmongery reinstated"
   ],
-  "challenge": "A hotel wanted every guestroom door refreshed ahead of a rebrand, without closing rooms or disturbing guests.",
-  "approach": "REEX wrapped doors floor by floor overnight, always leaving a full complement of rooms available for the next day's guests.",
-  "result": "Every guestroom door refreshed to the new brand finish with no rooms taken out of inventory.",
+  "challenge": "A hotel wanted new-look doors before its rebrand. We worked overnight, floor by floor, resurfacing doors, frames and architraves.",
+  "approach": "",
+  "result": "Finished in two weeks with no rooms taken out of use for the work.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Hotel Guest Room Door Resurfacing | REEX Group"
  },
  {
   "id": "hotel-bathroom",
@@ -446,12 +428,13 @@
    "Door set refresh",
    "Signage-ready finish"
   ],
-  "challenge": "A major London conference venue needed a full refresh across walls, columns and doors, without pausing its live events calendar.",
-  "approach": "REEX phased the 2,000+ m² wrap around the venue's booking schedule, working space by space between events.",
-  "result": "The venue's largest refurbishment to date completed with no event cancelled or disrupted.",
+  "challenge": "Walls, columns and double doors across more than 2,000 square metres needed one clean finish. We split the work around live events.",
+  "approach": "",
+  "result": "Completed over six weeks with no event cancelled.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "2,000 m² Conference Venue Wrap | REEX Group"
  },
  {
   "id": "lift-wrapping",
@@ -470,12 +453,13 @@
    "Door wrapping",
    "Handrail refresh"
   ],
-  "challenge": "A residential block's lift cabins had scuffed laminate walls well before the lifts themselves needed replacing.",
-  "approach": "REEX wrapped cabin walls and doors in architectural film, refreshing the whole interior without touching the lift mechanics.",
-  "result": "A modern cabin finish delivered at a fraction of a full interior replacement, with each lift back in service within two days.",
+  "challenge": "The lifts still worked, but the laminate walls were badly scuffed. We wrapped the walls and doors and refreshed the handrails without touching the lift mechanics.",
+  "approach": "",
+  "result": "Each lift was back in service within two days.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Residential Lift Wrapping in 2 Days | REEX Group"
  },
  {
   "id": "washroom",
@@ -493,12 +477,13 @@
    "IPS wall panelling",
    "Vanity & sanitaryware"
   ],
-  "challenge": "Office washrooms across multiple floors needed modernising without shutting facilities building-wide.",
-  "approach": "REEX refurbished one floor's washrooms at a time, keeping WCs open on every other floor throughout.",
-  "result": "All floors modernised in sequence with washroom access maintained throughout the building at all times.",
+  "challenge": "We renewed one floor at a time with new cubicles, panels, vanities and sanitaryware.",
+  "approach": "",
+  "result": "Other washrooms stayed open. Each floor took one week.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Office Washroom Refurbishment by Phase | REEX Group"
  },
  {
   "id": "o2-chequerplate",
@@ -717,12 +702,13 @@
    "Surface protection",
    "Detailing around sensors & glass"
   ],
-  "challenge": "Faithdean PLC's reception security barriers looked dated against a striking modern lobby.",
-  "approach": "REEX wrapped the barriers in a sleek matt black finish, protecting the existing surfaces from daily wear while lifting the look of the entrance.",
-  "result": "A modern, professional barrier finish that matches the quality of the surrounding lobby.",
+  "challenge": "The building had a smart lobby and dated barriers. We wrapped them in matt black, working carefully around the glass and sensors.",
+  "approach": "",
+  "result": "The barriers now belong in the room.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Reception Barrier Wrapping | REEX Group"
  },
  {
   "id": "murray-bronze-refresh",
@@ -745,12 +731,13 @@
    "Mirror installation",
    "Bronze-effect wall wrap"
   ],
-  "challenge": "Working with Murray Lift Group, two lift interiors needed a premium transformation without extended downtime.",
-  "approach": "REEX delivered both cabins side by side, new skirtings, handrails and ceilings, an LED lighting upgrade, a mirror installation and a bronze-effect wall wrap, for a premium, cohesive finish.",
-  "result": "Two fully transformed cabins delivered with a premium finish and minimal downtime.",
+  "challenge": "Two matching cars were renewed side by side with bronze-effect walls, LED lighting, new ceilings, handrails, skirtings and a mirror.",
+  "approach": "",
+  "result": "One warm, consistent finish across both lifts.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Bronze-Effect Lift Refurbishment | REEX Group"
  },
  {
   "id": "murray-3day-transform",
@@ -772,12 +759,13 @@
    "New skirtings",
    "Wood-effect wall finish"
   ],
-  "challenge": "Murray Lift Group needed two lift interiors completely transformed on a tight three-day turnaround.",
-  "approach": "REEX delivered both cabins in just three days, new ceilings, mirrors, handrails, skirtings and a fresh wood-effect wall finish throughout.",
-  "result": "Two fully modernised cabins completed in just three days.",
+  "challenge": "Two cars. Three days. We fitted new ceilings, mirrors, handrails, skirtings and wood-effect walls for Murray Lift Group.",
+  "approach": "",
+  "result": "Both cars finished in the agreed three-day turnaround.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Two Lift Interiors Refurbished in 3 Days | REEX Group"
  },
  {
   "id": "oxford-lift-refurb",

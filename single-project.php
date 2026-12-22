@@ -28,8 +28,8 @@ $h2 = 'font-family:Poppins,Arial;font-weight:700;font-size:clamp(22px,3vw,30px);
 </div>
 <div style="max-width:1280px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(20px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(32px,5vw,64px);">
   <div>
-    <div style="<?php echo $lab; ?>">The brief</div><h2 style="<?php echo $h2; ?>">The challenge</h2><p style="font-size:16px;line-height:1.7;color:#2b2b2b;margin:0 0 28px;"><?php echo esc_html($p['challenge']); ?></p>
-    <h2 style="<?php echo $h2; ?>">What we did</h2><p style="font-size:16px;line-height:1.7;color:#2b2b2b;margin:0 0 28px;"><?php echo esc_html($p['approach']); ?></p>
+    <div style="<?php echo $lab; ?>">The brief</div><h2 style="<?php echo $h2; ?>"><?php echo empty($p['approach']) ? 'The job' : 'The challenge'; ?></h2><p style="font-size:16px;line-height:1.7;color:#2b2b2b;margin:0 0 28px;"><?php echo esc_html($p['challenge']); ?></p>
+    <?php if (!empty($p['approach'])) : ?><h2 style="<?php echo $h2; ?>">What we did</h2><p style="font-size:16px;line-height:1.7;color:#2b2b2b;margin:0 0 28px;"><?php echo esc_html($p['approach']); ?></p><?php endif; ?>
     <h2 style="<?php echo $h2; ?>">The result</h2><p style="font-size:16px;line-height:1.7;color:#2b2b2b;margin:0;"><?php echo esc_html($p['result']); ?></p>
   </div>
   <div style="background:#F1F0EE;border-top:4px solid #EA562F;border-radius:4px;padding:clamp(24px,3.5vw,36px);align-self:start;">
@@ -38,7 +38,7 @@ $h2 = 'font-family:Poppins,Arial;font-weight:700;font-size:clamp(22px,3vw,30px);
     <?php if (!empty($p['duration'])) : ?><p style="margin:0 0 6px;font-family:Poppins,Arial;font-weight:600;font-size:13px;">Programme</p><p style="margin:0 0 18px;font-size:15px;"><?php echo esc_html($p['duration']); ?></p><?php endif; ?>
     <p style="margin:0 0 10px;font-family:Poppins,Arial;font-weight:600;font-size:13px;">Scope</p>
     <ul style="margin:0 0 24px;padding-left:18px;font-size:15px;line-height:1.7;"><?php foreach ((array)$p['scope'] as $s) echo '<li>' . esc_html($s) . '</li>'; ?></ul>
-    <a data-open-quote="1" role="link" tabindex="0" style="display:inline-block;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;padding:16px 28px;border-radius:2px;cursor:pointer;">Discuss a project like this</a>
+    <a data-open-quote="1" role="link" tabindex="0" style="display:inline-block;background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;padding:16px 28px;border-radius:2px;cursor:pointer;">Got something similar? Send photos</a>
   </div>
 </div>
 <?php $rel = array_values(array_filter(reex_projects(), function ($x) use ($p) { return $x['sector'] === $p['sector'] && $x['id'] !== $p['id']; })); $rel = array_slice($rel, 0, 3); if ($rel) : ?>

@@ -36,3 +36,11 @@ function reex_home_groups() {
   foreach ($g as $name => $links) { echo '<details open><summary>' . esc_html($name) . '</summary><ul>'; foreach ($links as $s => $l) echo '<li><a href="' . esc_url(home_url('/' . $s . '/')) . '">' . esc_html($l) . '</a></li>'; echo '</ul></details>'; }
   echo '</div>';
 }
+function reex_promise() {
+  $p = ['You will know the price before we start. If something changes, we agree it with you first.', 'You will know who is coming and when.', 'We protect the area, clean up every shift and take our waste away.', 'We tell you early if something goes wrong, and we fix our own mistakes free.'];
+  echo '<section class="reex-dt"><div class="reex-dt-in"><div class="reex-dt-body"><h2>Our promise</h2><ul class="reex-ticks">'; foreach ($p as $x) echo '<li>' . esc_html($x) . '</li>'; echo '</ul></div></div></section>';
+}
+function reex_approach_steps() {
+  $s = ['Send photos, sizes and the address', 'We quote, usually within 24 hours, or arrange a survey', 'You choose a finish from real samples', 'You confirm the order and finish code in writing', 'We order materials and agree dates', 'You receive RAMS, insurance and names at least 48 hours ahead', 'We do the work and send photos', 'You check it with us and receive the handover pack'];
+  echo '<section class="reex-why"><div class="reex-why-in"><h2>How a job works, in eight steps</h2><ol class="reex-steps">'; foreach ($s as $x) echo '<li>' . esc_html($x) . '</li>'; echo '</ol></div></section>';
+}
