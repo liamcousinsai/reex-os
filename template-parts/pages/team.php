@@ -7,7 +7,7 @@
     <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#EA562F;margin-bottom:20px;">Leadership</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(20px,3vw,28px);">
       <div style="background:#242424;border-radius:14px;padding:28px 24px;display:flex;gap:18px;align-items:center;border-top:3px solid #EA562F;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">LC</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">LC</span></div>
         <div>
           <div style="font-family:Poppins,Arial;font-weight:700;font-size:17px;color:#fff;">Liam Cousins</div>
           <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#EA562F;margin:4px 0 8px;">Director</div>
@@ -15,7 +15,7 @@
         </div>
       </div>
       <div style="background:#242424;border-radius:14px;padding:28px 24px;display:flex;gap:18px;align-items:center;border-top:3px solid #EA562F;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">EG</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">EG</span></div>
         <div>
           <div style="font-family:Poppins,Arial;font-weight:700;font-size:17px;color:#fff;">Emily Grey</div>
           <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#EA562F;margin:4px 0 8px;">Director</div>
@@ -23,7 +23,7 @@
         </div>
       </div>
       <div style="background:#242424;border-radius:14px;padding:28px 24px;display:flex;gap:18px;align-items:center;border-top:3px solid #EA562F;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">TD</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:76px;flex-shrink:0;box-shadow:0 0 0 3px #000000, 0 0 0 4px rgba(234,86,47,0.4);"><span class="reex-ini" aria-hidden="true">TD</span></div>
         <div>
           <div style="font-family:Poppins,Arial;font-weight:700;font-size:17px;color:#fff;">Thomas Duke</div>
           <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#EA562F;margin:4px 0 8px;">Director</div>
@@ -35,23 +35,23 @@
     <div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#EA562F;margin:44px 0 20px;">The Wider Team</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;">
       <div style="background:#242424;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">MW</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">MW</span></div>
         <div><div style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;color:#fff;">Megan White</div><div style="font-size:12px;color:#EA562F;margin-top:2px;">Sector Manager</div></div>
       </div>
       <div style="background:#242424;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">SV</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">SV</span></div>
         <div><div style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;color:#fff;">Scott Valentine</div><div style="font-size:12px;color:#EA562F;margin-top:2px;">Project Manager</div></div>
       </div>
       <div style="background:#242424;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">AK</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">AK</span></div>
         <div><div style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;color:#fff;">Allen Keates</div><div style="font-size:12px;color:#EA562F;margin-top:2px;">Project Support</div></div>
       </div>
       <div style="background:#242424;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">EM</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">EM</span></div>
         <div><div style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;color:#fff;">Emma Moore</div><div style="font-size:12px;color:#EA562F;margin-top:2px;">Office &amp; Admin</div></div>
       </div>
       <div style="background:#242424;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px;">
-        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">MA</span><rect width='200' height='200' fill='%23EA562F'/><circle cx='100' cy='78' r='36' fill='%231A1A1A'/><circle cx='86' cy='74' r='5' fill='%23fff'/><circle cx='114' cy='74' r='5' fill='%23fff'/><path d='M82 92 Q100 106 118 92' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38 196c0-46 28-84 62-84s62 38 62 84' fill='%231A1A1A'/></svg>"></image-slot></div>
+        <div style="border-radius:50%;overflow:hidden;aspect-ratio:1;width:48px;flex-shrink:0;"><span class="reex-ini" aria-hidden="true">MA</span></div>
         <div><div style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;color:#fff;">Mohammad Ali</div><div style="font-size:12px;color:#EA562F;margin-top:2px;">Marketing Manager</div></div>
       </div>
     </div>

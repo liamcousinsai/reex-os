@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.0.0
+Version: 2.1.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -342,3 +342,13 @@ html body [role="main"] [style*="letter-spacing:4px"],html body [role="contentin
   .reex-hero a[data-open-quote],.reex-hero a[href^="tel"]{padding-top:13px !important;padding-bottom:13px !important}
   .reex-hero div[style*="margin-top:36px"]{margin-top:18px !important}}
 @media (max-width:420px) and (max-height:700px){.reex-hero h1{font-size:30px !important}.reex-hero p{font-size:13px !important}.reex-hero span[style*="text-transform"]{display:none}}
+
+/* 2.1: text that sat white-on-light inside the light page heads */
+.reex-phero h3,.reex-phero h2,.reex-phero span[style*="color:#fff"],.reex-phero div[style*="color:#fff"]:not([style*="background"]){color:var(--ink) !important}
+.reex-phero div[style*="color:#d0d0d0"],.reex-phero div[style*="color:#bdbdbd"],.reex-phero div[style*="color:rgba(255,255,255"]{color:#4a4a4a !important}
+/* 2.1 phones: facts two-up, long terms left-aligned */
+@media (max-width:600px){
+  .reex-frame+div div[style*="minmax(min(100%,200px),1fr)"]{grid-template-columns:1fr 1fr !important}
+  section[id^="terms-"],section[id^="terms-"] *{text-align:left !important}
+  section[id^="terms-"]>div{grid-template-columns:32px 1fr !important}
+}
