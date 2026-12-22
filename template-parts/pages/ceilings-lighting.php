@@ -1,1 +1,1 @@
-<?php reex_page('ceilings-lighting', 'Send photos for a quote');
+<?php reex_page('ceilings-lighting', 'Get a quote');

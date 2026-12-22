@@ -23,7 +23,7 @@
   <div class="reex-cta" style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">
     <div style="max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;">
       <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-0.8px;color:#fff;margin:0;">Like what you see?</h2>
-      <a role="link" tabindex="0" data-open-quote="1" style="background:#fff;color:#EA562F;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;white-space:nowrap;cursor:pointer;">Send photos for a quote</a>
+      <a role="link" tabindex="0" data-open-quote="1" style="background:#fff;color:#EA562F;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:16px 30px;border-radius:6px;white-space:nowrap;cursor:pointer;">Get a quote</a>
     </div>
   </div>
 </div>

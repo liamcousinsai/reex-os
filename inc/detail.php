@@ -63,13 +63,13 @@ function reex_related($slug) {
   foreach (array_map('trim', explode(',', $p['links'])) as $l) if (isset($m[$l])) echo '<li><a href="' . esc_url(home_url('/' . $m[$l][0] . '/')) . '">' . esc_html($m[$l][1]) . '</a></li>';
   echo '</ul></div></nav>';
 }
-function reex_cta($h = 'Send us a photo. We will tell you straight.', $t = 'What we can do, what it will cost and how long it will take. If resurfacing is the wrong answer, we will say so.') {
-  echo '<section class="reex-end"><div class="reex-end-in"><div><h2>' . esc_html($h) . '</h2><p>' . esc_html($t) . '</p></div><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Send photos for a quote</a><a class="reex-btn reex-btn-q" href="tel:02033717685">Call 020 3371 7685</a></div></div></section>';
+function reex_cta($h = 'Tell us about it. We will tell you straight.', $t = 'Send photos, call or email. We will say what we can do, what it will cost and how long it will take. If resurfacing is the wrong answer, we will say so.') {
+  echo '<section class="reex-end"><div class="reex-end-in"><div><h2>' . esc_html($h) . '</h2><p>' . esc_html($t) . '</p></div><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Get a quote</a><a class="reex-btn reex-btn-q" href="tel:02033717685">Call 020 3371 7685</a></div><p class="reex-ways">Prefer to talk? Call <a href="tel:02033717685">020 3371 7685</a>, email <a href="mailto:hello@reexgroup.com">hello@reexgroup.com</a> or message us on <a href="https://wa.me/447777187561" target="_blank" rel="noopener">WhatsApp</a>.</p></div></section>';
 }
-function reex_head($crumb, $h1, $intro, $btn = 'Send photos for a quote') {
+function reex_head($crumb, $h1, $intro, $btn = 'Get a quote') {
   echo '<div class="reex-phero reex-nh"><div class="reex-nh-in"><nav class="reex-crumb" aria-label="Breadcrumb"><a href="' . esc_url(home_url('/')) . '">Home</a><span aria-hidden="true">/</span><span>' . esc_html($crumb) . '</span></nav><h1>' . esc_html($h1) . '</h1><p>' . esc_html($intro) . '</p><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">' . esc_html($btn) . '</a><a class="reex-btn reex-btn-q" href="tel:02033717685">Call 020 3371 7685</a></div></div></div>';
 }
-function reex_page($slug, $btn = 'Send photos for a quote') {
+function reex_page($slug, $btn = 'Get a quote') {
   $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
   $intro = $p['secs'][0]['items'][0]['p'] ?? '';
   echo '<div role="main">'; reex_head($p['name'], $p['h1'], $intro, $btn); reex_detail($slug); reex_faq($slug); reex_related($slug); reex_cta(); echo '</div>';

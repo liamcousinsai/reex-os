@@ -12,6 +12,7 @@
     
 
     
+    <div class="reex-qopts"><p>Rather talk it through?</p><div><a href="tel:02033717685">Call 020 3371 7685</a><a href="mailto:hello@reexgroup.com">Email us</a><a href="https://wa.me/447777187561" target="_blank" rel="noopener">WhatsApp</a></div><p class="reex-qopts-or">Or send the details here. Photos help but are optional.</p></div>
     <form class="js-wp-form" novalidate style="padding:26px 28px 30px;display:flex;flex-direction:column;gap:16px;">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;">
         <label style="display:flex;flex-direction:column;gap:6px;">
@@ -42,7 +43,7 @@
         <textarea name="description" rows="4" style="border:1px solid rgba(26,26,26,0.15);border-radius:8px;padding:11px 12px;font-family:Arial;font-size:14px;outline:none;resize:vertical;"></textarea>
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;">
-        <span style="font-family:Poppins,Arial;font-weight:600;font-size:12px;color:#000000;">Upload Photos</span>
+        <span style="font-family:Poppins,Arial;font-weight:600;font-size:12px;color:#000000;">Upload photos (optional)</span>
         <input type="file" name="photos[]" multiple accept="image/*" style="font-family:Arial;font-size:13px;">
         <span style="font-size:12px;color:#6b6b6b;"></span>
       </label>

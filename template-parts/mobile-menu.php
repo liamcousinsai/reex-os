@@ -13,7 +13,7 @@
     <a href="<?php echo esc_url(home_url('/contact/')); ?>" style="font-family:Poppins,Arial;font-weight:600;font-size:clamp(24px,7vw,30px);color:#fff;cursor:pointer;">Contact</a>
   </div>
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:14px;padding-top:32px;border-top:1px solid rgba(255,255,255,0.15);">
-    <a role="link" tabindex="0" data-open-quote="1" style="background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:14px;border-radius:6px;text-align:center;cursor:pointer;">Send photos for a quote</a>
+    <a role="link" tabindex="0" data-open-quote="1" style="background:#EA562F;color:#fff;font-family:Poppins,Arial;font-weight:600;font-size:15px;padding:14px;border-radius:6px;text-align:center;cursor:pointer;">Get a quote</a>
     <a href="tel:02033717685" style="font-family:Poppins,Arial;font-weight:600;font-size:18px;color:#fff;">020 3371 7685</a>
     <a href="mailto:hello@reexgroup.com" style="font-family:Poppins,Arial;font-weight:600;font-size:18px;color:#EA562F;">hello@reexgroup.com</a>
   </div>

@@ -1,1 +1,1 @@
-<?php reex_page('handrails-mirrors', 'Send photos for a quote');
+<?php reex_page('handrails-mirrors', 'Get a quote');

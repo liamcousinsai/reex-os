@@ -1,1 +1,1 @@
-<?php reex_page('resurface-or-replace', 'Send photos for a quote');
+<?php reex_page('resurface-or-replace', 'Get a quote');

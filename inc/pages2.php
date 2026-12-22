@@ -44,7 +44,7 @@ function reex_sectors_page() {
     $m = $img[$s['name']] ?? ['', '', ''];
     echo '<section class="reex-sector' . ($m[0] ? '' : ' reex-sector-noimg') . '" id="' . esc_attr($id($s['name'])) . '"><div class="reex-sector-in">';
     if ($m[0]) echo '<div class="reex-shot" style="--shot:url(\'' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '\')"><img src="' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '" alt="' . esc_attr($m[1]) . '" loading="lazy" decoding="async"></div>';
-    echo '<div><h2>' . esc_html($s['name']) . '</h2><p>' . esc_html($s['p']) . '</p><dl><dt>Most asked for</dt><dd>' . esc_html(ucfirst($s['asked'])) . '</dd><dt>We plan for</dt><dd>' . esc_html(ucfirst($s['plan'])) . '</dd><dt>Useful first step</dt><dd>' . esc_html(ucfirst($s['first'])) . '</dd></dl><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Send photos for a quote</a>';
+    echo '<div><h2>' . esc_html($s['name']) . '</h2><p>' . esc_html($s['p']) . '</p><dl><dt>Most asked for</dt><dd>' . esc_html(ucfirst($s['asked'])) . '</dd><dt>We plan for</dt><dd>' . esc_html(ucfirst($s['plan'])) . '</dd><dt>Useful first step</dt><dd>' . esc_html(ucfirst($s['first'])) . '</dd></dl><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Get a quote</a>';
     if ($m[2]) echo '<a class="reex-tlink" href="' . esc_url(home_url('/' . $m[2] . '/')) . '">More for ' . esc_html(lcfirst($s['name'])) . '</a>';
     echo '</div></div></div></section>';
   }
@@ -62,7 +62,7 @@ function reex_sector_sections() {
     $m = $img[$s['name']] ?? ['', '', ''];
     echo '<section class="reex-sector' . ($m[0] ? '' : ' reex-sector-noimg') . '" id="' . esc_attr($id($s['name'])) . '"><div class="reex-sector-in">';
     if ($m[0]) echo '<div class="reex-shot" style="--shot:url(\'' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '\')"><img src="' . esc_url(get_theme_file_uri('assets/' . $m[0])) . '" alt="' . esc_attr($m[1]) . '" loading="lazy" decoding="async"></div>';
-    echo '<div><h2>' . esc_html($s['name']) . '</h2><p>' . esc_html($s['p']) . '</p><dl><dt>Most asked for</dt><dd>' . esc_html(ucfirst($s['asked'])) . '</dd><dt>We plan for</dt><dd>' . esc_html(ucfirst($s['plan'])) . '</dd><dt>Useful first step</dt><dd>' . esc_html(ucfirst($s['first'])) . '</dd></dl><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Send photos for a quote</a>';
+    echo '<div><h2>' . esc_html($s['name']) . '</h2><p>' . esc_html($s['p']) . '</p><dl><dt>Most asked for</dt><dd>' . esc_html(ucfirst($s['asked'])) . '</dd><dt>We plan for</dt><dd>' . esc_html(ucfirst($s['plan'])) . '</dd><dt>Useful first step</dt><dd>' . esc_html(ucfirst($s['first'])) . '</dd></dl><div class="reex-end-btns"><a class="reex-btn" href="' . esc_url(home_url('/contact/')) . '" data-open-quote="1">Get a quote</a>';
     if ($m[2]) echo '<a class="reex-tlink" href="' . esc_url(home_url('/' . $m[2] . '/')) . '">More for ' . esc_html(lcfirst($s['name'])) . '</a>';
     echo '</div></div></div></section>';
   }

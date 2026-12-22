@@ -1,1 +1,1 @@
-<?php reex_page('london', 'Send photos for a quote');
+<?php reex_page('london', 'Get a quote');
