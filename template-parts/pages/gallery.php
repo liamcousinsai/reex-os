@@ -17,7 +17,7 @@
       <button data-filter="Kitchens" style="font-family:Poppins,Arial;font-weight:600;font-size:13.5px;padding:11px 20px;border-radius:30px;border:1px solid ;background:;color:;cursor:pointer;">Kitchens</button>
     </div>
   </div>
-  <div style="max-width:1280px;margin:0 auto;padding:clamp(30px,5vw,40px) clamp(20px,5vw,60px) clamp(60px,10vw,90px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;">
+  <div class="reex-grid reex-gallery" style="max-width:1280px;margin:0 auto;padding:clamp(30px,5vw,40px) clamp(20px,5vw,60px) clamp(60px,10vw,90px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;">
     <?php reex_gallery_items(); ?>
   </div>
   <div style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">

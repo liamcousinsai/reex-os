@@ -7,7 +7,12 @@
       <p style="font-size:15px;line-height:1.6;color:#bdbdbd;margin:0;max-width:60ch;">A selection of recent REEX installations across lifts, hospitality, reception and washroom refurbishment.</p>
     </div>
   </div>
-  <div style="max-width:1280px;margin:0 auto;padding:clamp(60px,10vw,90px) clamp(20px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;">
+  <div class="reex-filters" role="group" aria-label="Filter projects by sector">
+    <?php $secs = array_count_values(array_column(reex_projects(), 'sector'));
+    echo '<button type="button" data-filter="all" aria-pressed="true">All (' . array_sum($secs) . ')</button>';
+    foreach ($secs as $s => $n) echo '<button type="button" data-filter="' . esc_attr($s) . '" aria-pressed="false">' . esc_html($s) . ' (' . (int) $n . ')</button>'; ?>
+  </div>
+  <div class="reex-grid" style="max-width:1280px;margin:0 auto;padding:clamp(60px,10vw,90px) clamp(20px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;">
     <?php reex_projects_cards(false); ?>
   </div>
   <div style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">

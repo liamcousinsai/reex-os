@@ -10,7 +10,7 @@
     else if(t.hasAttribute('data-close-quote')){e.preventDefault();toggleQuote(false)}
     else if(t.hasAttribute('data-back-top')){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}
     else if(t.hasAttribute('data-jump')){e.preventDefault();var el=document.getElementById(t.getAttribute('data-jump'));if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-150,behavior:'smooth'})}
-    else if(t.hasAttribute('data-filter')){e.preventDefault();var f=t.getAttribute('data-filter');$$('[data-sector]').forEach(function(i){i.style.display=(f==='all'||i.getAttribute('data-sector')===f)?'':'none'});$$('[data-filter]').forEach(function(b){var on=b===t;b.style.background=on?'#EA562F':'#fff';b.style.color=on?'#fff':'#000';b.style.borderColor=on?'#EA562F':'rgba(0,0,0,.25)'})}
+    else if(t.hasAttribute('data-filter')){e.preventDefault();var f=t.getAttribute('data-filter');$$('[data-sector]').forEach(function(i){i.style.display=(f==='all'||i.getAttribute('data-sector')===f)?'':'none'});$$('[data-filter]').forEach(function(b){var on=b===t;b.setAttribute('aria-pressed',on);b.style.background=on?'#EA562F':'#fff';b.style.color=on?'#fff':'#000';b.style.borderColor=on?'#EA562F':'rgba(0,0,0,.25)'})}
     else if(t.hasAttribute('data-carousel-prev')||t.hasAttribute('data-carousel-next')){e.preventDefault();var c=$('[data-carousel]');if(c)c.scrollBy({left:(t.hasAttribute('data-carousel-next')?1:-1)*Math.max(280,c.clientWidth*0.8),behavior:'smooth'})}
     else if(mob&&mob.contains(t)){toggleMenu(false)}
   });
@@ -35,16 +35,30 @@
       var em=form.querySelector('[type=email]');if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim())){bad=true;em.style.borderColor='#b83a14'}
       var cb=form.querySelector('[type=checkbox]');if(cb&&!cb.checked)bad=true;
       var old=$('.reex-err',form);if(old)old.remove();
-      if(bad){var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent='Please complete your name, a valid email, the details and the tick box.';form.appendChild(m);return}
+      if(bad){var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent=form.id==='reex-nl'?'Please enter a valid email address.':'Please complete your name, a valid email, the details and the tick box.';form.appendChild(m);return}
       var fd=new FormData(form);fd.append('action','reex_enquiry');if(btn){btn.disabled=true;btn.dataset.t=btn.textContent;btn.textContent='Sending…'}
       fetch(reexWP.ajax,{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){
-        if(j&&j.success){var d=document.createElement('div');d.className='reex-ok';d.setAttribute('role','status');d.innerHTML='<h3>Thanks. It is with the team.</h3><p>We have your enquiry and will come back to you personally. If it is urgent, call 020 3371 7685.</p>'+(j.data&&j.data.ref?'<p><strong>Reference '+j.data.ref+'</strong></p>':'');form.replaceWith(d)}
+        if(j&&j.success){var d=document.createElement('div');d.className='reex-ok';d.setAttribute('role','status');d.innerHTML=form.id==='reex-nl'?'<h3>Thanks. You are on the list.</h3>':'<h3>Thanks. It is with the team.</h3><p>We have your enquiry and will come back to you personally. If it is urgent, call 020 3371 7685.</p>'+(j.data&&j.data.ref?'<p><strong>Reference '+j.data.ref+'</strong></p>':'');form.replaceWith(d)}
         else throw new Error((j&&j.data&&j.data.message)||'Failed')
       }).catch(function(er){if(btn){btn.disabled=false;btn.textContent=btn.dataset.t}var m=document.createElement('p');m.className='reex-err';m.setAttribute('role','alert');m.textContent=(er.message||'That did not send.')+' Please try again, or call 020 3371 7685.';form.appendChild(m)});
     });
   });
 })();
 
+
+/* Gallery: show in batches */
+(function(){var g=document.querySelector('.reex-gallery');if(!g)return;var step=18,max=step,f='all',btn=document.createElement('button');btn.type='button';btn.className='reex-more';btn.textContent='Show more';
+  function draw(){var n=0,total=0;Array.prototype.forEach.call(g.children,function(i){var ok=f==='all'||i.getAttribute('data-sector')===f;if(ok)total++;i.style.display=ok&&n++<max?'':'none'});btn.hidden=total<=max}
+  g.parentNode.insertBefore(btn,g.nextSibling);btn.addEventListener('click',function(){max+=step;draw()});
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-filter]');if(b){f=b.getAttribute('data-filter');max=step;draw()}});draw()})();
+
+/* Phones: fold the footer link lists, and drop the ticker once scrolling */
+(function(){var mq=window.matchMedia('(max-width:700px)');
+  ['services','company','explore'].forEach(function(k){var box=document.getElementById('reex-footer-'+k);if(!box||box.children.length<2)return;var h=box.children[0];h.className='reex-fold';h.setAttribute('role','button');
+    function sync(){if(mq.matches){h.tabIndex=0;h.setAttribute('aria-expanded',box.classList.contains('open'))}else{h.removeAttribute('tabindex');h.removeAttribute('aria-expanded')}}
+    function flip(){if(!mq.matches)return;box.classList.toggle('open');sync()}
+    h.addEventListener('click',flip);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});mq.addEventListener('change',sync);sync()});
+  var on=function(){document.body.classList.toggle('reex-scrolled',window.scrollY>80)};window.addEventListener('scroll',on,{passive:true});on()})();
 
 /* Homepage header: solid once scrolled so white links stay readable */
 (function(){var n=document.querySelector('#reex-header > [role="banner"]');if(!n)return;var f=function(){n.style.background=window.scrollY>60?'rgba(10,10,10,0.94)':''};window.addEventListener('scroll',f,{passive:true});f()})();

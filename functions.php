@@ -164,7 +164,7 @@ add_action('after_switch_theme', function () {
 /* Project + gallery rendering */
 function reex_project_card($p, $carousel = false) {
   $w = $carousel ? 'flex:0 0 min(78vw,340px);scroll-snap-align:start;' : '';
-  echo '<a href="' . esc_url(home_url('/projects/' . $p['id'] . '/')) . '" style="display:block;color:inherit;' . $w . '"><div style="position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#F1F0EE;margin-bottom:12px;"><img src="' . reex_img($p['image']) . '" alt="' . esc_attr($p['title']) . '" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>';
+  echo '<a class="reex-card" data-sector="' . esc_attr($p['sector']) . '" href="' . esc_url(home_url('/projects/' . $p['id'] . '/')) . '" style="display:block;color:inherit;' . $w . '"><div style="position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#F1F0EE;margin-bottom:12px;"><img src="' . reex_img($p['image']) . '" alt="' . esc_attr($p['title']) . '" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>';
   echo '<div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:#EA562F;margin-bottom:6px;">' . esc_html($p['sector']) . '</div>';
   echo '<h3 style="font-family:Poppins,Arial;font-weight:700;font-size:17px;letter-spacing:-0.3px;margin:0 0 6px;color:#000;">' . esc_html($p['title']) . '</h3>';
   if (!$carousel) echo '<p style="font-size:14px;line-height:1.55;color:#444;margin:0;">' . esc_html($p['summary']) . '</p>';
@@ -195,6 +195,7 @@ function reex_enquiry() {
     if (stripos($k, 'email') !== false && !$email) $email = sanitize_email($v);
     if (stripos($k, 'phone') !== false && !$phone) $phone = $v;
   }
+  if (!$name && !empty($_POST['nl_email'])) $name = 'Newsletter sign-up';
   if (!$name || !is_email($email)) wp_send_json_error(['message' => 'Please give your name and a valid email address.']);
   $att = [];
   if (!empty($_FILES['photos']['name'][0])) {
