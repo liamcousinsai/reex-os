@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.2.0
+Version: 2.3.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -361,3 +361,27 @@ html body [role="main"] [style*="letter-spacing:4px"],html body [role="contentin
 
 /* 2.2: comfortable tap targets in the footer */
 @media (pointer:coarse){[role="contentinfo"] a{padding-block:6px;display:inline-block}}
+
+/* 2.3: guided brief builder */
+.reex-bb{padding:clamp(28px,5vw,64px) clamp(12px,5vw,60px) 0;background:#fff}
+.reex-bb-in{max-width:1280px;margin:0 auto;background:var(--mist);border-radius:var(--r,28px);padding:clamp(22px,4vw,48px);display:grid;gap:clamp(20px,3vw,36px)}
+.reex-bb h2{font:700 clamp(26px,4vw,40px)/1.05 Poppins,Arial,sans-serif;letter-spacing:-.03em;margin:0 0 10px;color:var(--ink)}
+.reex-bb-head p{margin:0;max-width:56ch;color:#4a4a4a;font-size:15.5px;line-height:1.6}
+.reex-bb-steps{display:grid;gap:18px}
+.reex-bb fieldset{border:0;margin:0;padding:0;min-width:0}
+.reex-bb legend{font:600 15px Poppins,Arial,sans-serif;color:var(--ink);padding:0;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.reex-bb legend span{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.reex-bb-opts{display:flex;flex-wrap:wrap;gap:8px}
+.reex-bb-opts button{font:500 14px Poppins,Arial,sans-serif;color:var(--ink);background:#fff;border:1px solid rgba(0,0,0,.16);border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.reex-bb-opts button:hover{border-color:var(--ink)}
+.reex-bb-opts button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.reex-bb button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.reex-bb-out{background:var(--ink);color:#fff;border-radius:20px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:center}
+.reex-bb-sum{margin:0;font:600 16px/1.4 Poppins,Arial,sans-serif;color:#fff !important}
+.reex-bb-tip{margin:0;grid-column:1;font-size:14px;line-height:1.55;color:#cfcfcf !important}
+.reex-bb-go{grid-column:2;grid-row:1/span 2;font:600 15px Poppins,Arial,sans-serif;background:var(--or-d);color:#fff;border:0;border-radius:999px;padding:15px 26px;min-height:48px;cursor:pointer}
+.reex-bb-go:disabled{background:#3a3a3a;color:#9a9a9a;cursor:not-allowed}
+@media (max-width:700px){.reex-bb-out{grid-template-columns:1fr}.reex-bb-go{grid-column:1;grid-row:auto;margin-top:10px;width:100%}.reex-bb *{text-align:left !important}}
+/* 2.3: use the room on very wide screens */
+@media (min-width:1900px){div[style*="max-width:1280px"],.reex-bb-in{max-width:1560px !important}}
+div[style*="word-break:break-word"]{font-size:clamp(15px,1.4vw,19px) !important;word-break:normal !important;overflow-wrap:anywhere}

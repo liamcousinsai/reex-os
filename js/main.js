@@ -65,3 +65,38 @@
 
 /* Phones: mark short heading blocks so they can be centred */
 (function(){Array.prototype.forEach.call(document.querySelectorAll('[role="main"] h1,[role="main"] h2,#reex-footer-band>div'),function(h){var b=h.matches('h1,h2')?h.parentElement:h;if(!b)return;if(b.textContent.trim().length>520||b.querySelector('form,input,ul,ol,article')){if(h.matches('h2')){h.classList.add('reex-centre');var e=h.previousElementSibling;if(e&&e.textContent.trim().length<60)e.classList.add('reex-centre','reex-eyebrow')}return}b.classList.add('reex-centre');var n=b.nextElementSibling;if(n&&n.tagName==='A')n.classList.add('reex-centre-link')})})();
+
+/* Guided brief builder (contact page) */
+(function(){
+  var bb=document.getElementById('reex-bb');if(!bb)return;
+  var form=document.getElementById('reex-cf'),sum=bb.querySelector('.reex-bb-sum'),tip=bb.querySelector('.reex-bb-tip'),go=bb.querySelector('.reex-bb-go'),pick={};
+  var tips={
+    'Lift interior':'A full lift car is usually 1 to 2 days on site. Standard materials take about 7 working days from order.',
+    'Lift entrances and landing doors':'Landing doors take hours, not days. One engineer day covers about three entrances.',
+    'Doors and walls':'Most doors are resurfaced on site in under an hour, with no removal.',
+    'Washrooms':'We phase washrooms in blocks so some facilities stay open throughout.',
+    'Flooring':'Many lift and corridor floors can be completed over a single weekend.',
+    'Reception or joinery':'Reception desks and joinery are usually resurfaced on site, often overnight.',
+    'Something else':'Tell us what you have in mind and we will advise honestly on what can be renewed in situ.'
+  };
+  var sets=[].slice.call(bb.querySelectorAll('fieldset'));
+  function render(){
+    var done=sets.every(function(f){return pick[f.getAttribute('data-bb')]});
+    if(pick.what){tip.textContent=tips[pick.what]||'';tip.hidden=false}
+    sum.textContent=done?pick.what+' · '+pick.qty+' · '+pick.bld+' · '+pick.when:'Pick an option from each row.';
+    go.disabled=!done;
+  }
+  bb.addEventListener('click',function(e){
+    var b=e.target.closest('.reex-bb-opts button');
+    if(b){var f=b.closest('fieldset');[].forEach.call(f.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});pick[f.getAttribute('data-bb')]=b.textContent;render();return}
+    if(e.target===go&&form){
+      var ta=form.querySelector('textarea[name=message]'),head='Brief: ',line=head+'What: '+pick.what+'. How many: '+pick.qty+'. Building: '+pick.bld+'. Timing: '+pick.when+'.';
+      var rest=ta.value.split('\n').filter(function(l){return l.indexOf(head)!==0}).join('\n').replace(/^\n+/,'');
+      ta.value=line+'\n\n'+rest;
+      var sel=form.querySelector('select[name=type]');if(sel)sel.value='Request a quote';
+      go.textContent='Added. Finish your details below';
+      var y=form.getBoundingClientRect().top+window.scrollY-140;window.scrollTo({top:y,behavior:(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?'auto':'smooth'});
+      var nm=form.querySelector('input[name=name]');if(nm)setTimeout(function(){nm.focus({preventScroll:true})},500);
+    }
+  });
+})();
