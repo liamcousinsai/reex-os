@@ -306,7 +306,28 @@ add_action('template_redirect', function () {
   $p = trim((string) parse_url(isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH), '/');
   $map = ['contact-us' => '/contact/', 'terms-conditions' => '/terms/', 'home' => '/', 'blog' => '/news/', 'sample-page' => '/'];
   if (isset($map[$p])) { wp_safe_redirect(home_url($map[$p]), 301); exit; }
+  $to = reex_old_service_target($p);
+  if ($to) { wp_safe_redirect(home_url($to), 301); exit; }
 }, 0);
+/* Old /service/... addresses go to the closest page on the new site */
+function reex_old_service_target($p) {
+  if ($p === 'service' || $p === 'about-us') return $p === 'service' ? '/services/' : '/about/';
+  if (strpos($p, 'service/') !== 0) return '';
+  $s = substr($p, 8);
+  $rules = [
+    'lift-entrance' => '/entrances/', 'lift-modernisation' => '/modernisation/', 'lift-repair' => '/repairs/', 'lift' => '/lifts/',
+    'cruise' => '/marine/', 'marine' => '/marine/', 'ship' => '/marine/',
+    'furniture' => '/furniture/', 'joinery' => '/carpentry/', 'hotel' => '/hotels/', 'hospitality' => '/hotels/',
+    'door' => '/doors/', 'wash' => '/washrooms/', 'bathroom' => '/washrooms/', 'toilet' => '/washrooms/', 'kitchen' => '/kitchens/',
+    'office' => '/commercial/', 'commercial' => '/commercial/', 'floor' => '/flooring/',
+    'residential' => '/sectors/#sector-residential-blocks', 'student' => '/sectors/#sector-student-housing-and-build-to-rent',
+    'education' => '/sectors/#sector-education', 'school' => '/sectors/#sector-education', 'healthcare' => '/sectors/#sector-healthcare',
+    'retail' => '/sectors/#sector-retail-and-shopping-centres', 'leisure' => '/sectors/#sector-leisure-and-venues',
+    'wrap' => '/wrapping/', 'vinyl' => '/wrapping/', 'resurfac' => '/wrapping/', 'film' => '/wrapping/',
+  ];
+  foreach ($rules as $k => $v) if (strpos($s, $k) !== false) return $v;
+  return '/services/';
+}
 function reex_guides() {
   $q = get_posts(['post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 12]);
   if (!$q) return;
