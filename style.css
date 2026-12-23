@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.0
+Version: 3.9.1
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -793,3 +793,15 @@ body.home .reex-proof2 div:nth-child(odd) dt,body.home .reex-proof2 div:nth-chil
 a[style*="border-radius:6px"][style*="padding"],a[style*="border-radius:2px"][style*="padding"],button[type="submit"],.reex-btn,.reex-bb-go,.reex-qopts a,.reex-qs-nav button,#reex-cookie button,#reex-hello a,#reex-mobile a[data-open-quote],.reex-more,.reex-tool label span,.reex-fq-search input{border-radius:14px !important}
 .reex-filters button,.reex-bb-opts button,.reex-fq-tabs a,#reex-footer-accred span,.reex-ba em{border-radius:10px !important}
 @media (max-width:860px){.reex-groups details{border-radius:12px}}
+/* 3.9.1 detail pass: one card radius, one content edge, centred phone text */
+body.home [role="main"] [style*="border-radius:4px"]{border-radius:20px !important}
+body.home .reex-proof2 div,body.home .reex-proof2 div:first-child,body.home .reex-proof2 div:nth-child(odd){border-radius:20px}
+body.home .reex-why-grid>div,body.home .reex-pcard,.reex-guides-grid a,.reex-mw-grid figure,.reex-ba{border-radius:20px}
+body.home [data-sec="projects"]>div,body.home [data-sec="clients"]{max-width:calc(1280px + 2*clamp(20px,5vw,60px)) !important}
+@media (max-width:760px){
+  body.home [data-sec="about"] p,body.home #reex-where-block>div>p{text-align:center !important;margin-left:auto !important;margin-right:auto !important}
+  body.home [data-sec="about"] [style*="display:flex;gap:22px"]{justify-content:center}
+  body.home #partners-block [style*="letter-spacing:4px"]{justify-content:center}
+  body.home #partners-block [style*="letter-spacing:4px"]>span{display:none !important}
+  body.home [data-sec="projects"] [style*="justify-content:space-between"]>div:last-child>div{display:none !important}
+}
