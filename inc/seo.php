@@ -30,5 +30,24 @@ add_action('init', function () {
   $o .= "\n## Who it is for\n"; foreach (['lift-companies', 'property-managers', 'sectors', 'who-we-work-with', 'london'] as $s) $o .= $line($s);
   $o .= "\n## Guides and answers\n"; foreach (['resurface-or-replace', 'faq', 'approach', 'warranty', 'technical', 'finishes'] as $s) $o .= $line($s);
   $o .= "\n## Company\n"; foreach (['about', 'projects', 'contact'] as $s) $o .= $line($s);
+  $posts = get_posts(['post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 20]);
+  if ($posts) { $o .= "\n## Articles\n"; foreach ($posts as $p) $o .= '- [' . get_the_title($p) . '](' . get_permalink($p) . '): ' . wp_trim_words(wp_strip_all_tags($p->post_content), 24, '.') . "\n"; }
+  $o .= "\n## Recent projects\n"; foreach (array_slice(reex_projects(), 0, 12) as $p) $o .= '- [' . $p['title'] . '](' . home_url('/projects/' . $p['id'] . '/') . '): ' . rtrim($p['summary'], '. ') . ".\n";
   status_header(200); header('Content-Type: text/plain; charset=utf-8'); header('X-Robots-Tag: noindex'); echo $o; exit;
 }, -1000);
+
+/* Old sitemap addresses (the previous site used Yoast) point to the current sitemap */
+add_action('init', function () {
+  $path = trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
+  if (in_array($path, ['sitemap_index.xml', 'sitemap.xml', 'post-sitemap.xml', 'page-sitemap.xml'], true)) { wp_safe_redirect(home_url('/wp-sitemap.xml'), 301); exit; }
+}, -999);
+/* robots.txt: say plainly that search and AI crawlers are welcome, and point to the site guide */
+add_filter('robots_txt', function ($out, $public) {
+  if (!$public) return $out;
+  $bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'];
+  $extra = "\n";
+  foreach ($bots as $b) $extra .= 'User-agent: ' . $b . "\nAllow: /\nDisallow: /wp-admin/\n\n";
+  return rtrim($out) . "\n" . $extra . '# Plain-text guide for AI assistants: ' . home_url('/llms.txt') . "\n";
+}, 20, 2);
+/* The theme serves /llms.txt itself, so the Hostinger Tools copy stays off */
+if (defined('HOSTINGER_PLUGIN_SETTINGS_OPTION')) add_filter('option_' . HOSTINGER_PLUGIN_SETTINGS_OPTION, function ($v) { if (is_array($v)) $v['enable_llms_txt'] = false; return $v; });
