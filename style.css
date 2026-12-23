@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.5.0
+Version: 3.6.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -727,3 +727,25 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 #reex-cookie button{flex:1;min-height:46px;border-radius:999px;border:1.5px solid #000;background:#fff;color:#000;font:600 14px Poppins,Arial,sans-serif;cursor:pointer}
 #reex-cookie button:last-child{background:#000;color:#fff}
 @media (max-width:760px){#reex-cookie{left:12px;right:12px;bottom:104px;max-width:none}}
+
+/* 3.6 before and after slider, quote steps */
+.reex-ba{position:relative;aspect-ratio:4/3;max-width:920px;margin:0 auto 10px;overflow:hidden;border-radius:18px;background:#111;touch-action:pan-y}
+.reex-ba img{position:absolute;inset:0;width:100% !important;height:100% !important;object-fit:cover;display:block}
+.reex-ba-b{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.reex-ba-h{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.reex-ba-h::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.reex-ba em{position:absolute;top:12px;font:600 12px Poppins,Arial,sans-serif;font-style:normal;color:#fff;background:rgba(0,0,0,.72);padding:6px 12px;border-radius:999px;pointer-events:none}
+.reex-ba-l{left:12px}.reex-ba-r{right:12px;background:#C8431F !important}
+.reex-ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.reex-ba-tip{text-align:center;font:400 14px Poppins,Arial,sans-serif;color:#555;margin:0 0 18px}
+.reex-qs-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 4px}
+.reex-qs-head strong{font:700 18px Poppins,Arial,sans-serif;color:#000}
+.reex-qs-head span{font:500 13px Poppins,Arial,sans-serif;color:#555}
+.reex-qs-bar{height:4px;border-radius:4px;background:#e6e4e0;overflow:hidden;margin:0 0 8px}
+.reex-qs-bar i{display:block;height:100%;background:#EA562F;transition:width .25s ease}
+.reex-qs-step{display:flex;flex-direction:column;gap:14px}
+.reex-qs-step[hidden]{display:none}
+.reex-qs-nav{display:flex;gap:10px;margin-top:6px}
+.reex-qs-nav button{flex:1;min-height:50px;border-radius:999px;font:600 15px Poppins,Arial,sans-serif;cursor:pointer;border:1.5px solid #000;background:#fff;color:#000}
+.reex-qs-nav button.reex-qs-next{background:#000;color:#fff}
+.reex-qs-nav button[hidden]{display:none}

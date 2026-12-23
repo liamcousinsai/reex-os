@@ -1,10 +1,10 @@
 [
  {
   "id": "ansa-lift-interior",
-  "image": "assets/ansa-lift-1.jpg",
+  "image": "assets/ansa-lift-2.jpg",
   "gallery": [
-   "assets/ansa-lift-1.jpg",
-   "assets/ansa-lift-2.jpg"
+   "assets/ansa-lift-2.jpg",
+   "assets/ansa-lift-1.jpg"
   ],
   "category": "Lift Interiors · Refurbishment",
   "title": "Lift interior for ANSA",
@@ -189,10 +189,10 @@
  },
  {
   "id": "dunelm-reline",
-  "image": "assets/dunelm-reline-4.jpg",
+  "image": "assets/dunelm-reline-5.jpg",
   "gallery": [
-   "assets/dunelm-reline-4.jpg",
    "assets/dunelm-reline-5.jpg",
+   "assets/dunelm-reline-4.jpg",
    "assets/dunelm-reline-1.jpg",
    "assets/dunelm-reline-2.jpg",
    "assets/dunelm-reline-3.jpg"
@@ -220,10 +220,10 @@
  },
  {
   "id": "shaft-lighting-pit-switch",
-  "image": "assets/shaft-lighting-2.jpg",
+  "image": "assets/shaft-lighting-1.jpg",
   "gallery": [
-   "assets/shaft-lighting-2.jpg",
    "assets/shaft-lighting-1.jpg",
+   "assets/shaft-lighting-2.jpg",
    "assets/shaft-lighting-3.jpg"
   ],
   "category": "Lift Interiors · Safety",
@@ -246,8 +246,9 @@
  },
  {
   "id": "mands-chequerplate",
-  "image": "assets/mands-chequerplate-1.jpg",
+  "image": "assets/mands-chequerplate-3.jpg",
   "gallery": [
+   "assets/mands-chequerplate-3.jpg",
    "assets/mands-chequerplate-1.jpg"
   ],
   "category": "Retail",
@@ -323,12 +324,12 @@
  },
  {
   "id": "whotels-door-wrapping",
-  "image": "assets/whotels-doors-1.jpg",
+  "image": "assets/whotels-doors-4.jpg",
   "gallery": [
+   "assets/whotels-doors-4.jpg",
    "assets/whotels-doors-1.jpg",
    "assets/whotels-doors-3.jpg",
-   "assets/whotels-doors-2.jpg",
-   "assets/whotels-doors-4.jpg"
+   "assets/whotels-doors-2.jpg"
   ],
   "category": "Hospitality · Architectural Wrapping",
   "title": "W Hotels London, door & frame wrapping",
@@ -577,10 +578,10 @@
  },
  {
   "id": "weekend-flooring",
-  "image": "assets/flooring-weekend-1.jpg",
+  "image": "assets/flooring-weekend-2.jpg",
   "gallery": [
-   "assets/flooring-weekend-1.jpg",
-   "assets/flooring-weekend-2.jpg"
+   "assets/flooring-weekend-2.jpg",
+   "assets/flooring-weekend-1.jpg"
   ],
   "category": "Lift Interiors · Flooring",
   "title": "Weekend lift flooring project",
@@ -681,10 +682,10 @@
  },
  {
   "id": "rubber-stud-flooring",
-  "image": "assets/rubber-stud-floor-1.jpg",
+  "image": "assets/rubber-stud-floor-2.jpg",
   "gallery": [
-   "assets/rubber-stud-floor-1.jpg",
    "assets/rubber-stud-floor-2.jpg",
+   "assets/rubber-stud-floor-1.jpg",
    "assets/rubber-stud-floor-3.jpg"
   ],
   "category": "Lift Interiors · Flooring",
@@ -763,11 +764,11 @@
  },
  {
   "id": "murray-3day-transform",
-  "image": "assets/murray-3day-1.jpg",
+  "image": "assets/murray-3day-2.jpg",
   "gallery": [
+   "assets/murray-3day-2.jpg",
    "assets/murray-3day-1.jpg",
-   "assets/murray-3day-3.jpg",
-   "assets/murray-3day-2.jpg"
+   "assets/murray-3day-3.jpg"
   ],
   "category": "Lift Interiors · Modernisation",
   "title": "Murray Lift Group, 3-day twin transformation",
@@ -792,10 +793,10 @@
  },
  {
   "id": "oxford-lift-refurb",
-  "image": "assets/oxford-lift-1.jpg",
+  "image": "assets/oxford-lift-2.jpg",
   "gallery": [
-   "assets/oxford-lift-1.jpg",
    "assets/oxford-lift-2.jpg",
+   "assets/oxford-lift-1.jpg",
    "assets/oxford-lift-3.jpg",
    "assets/oxford-lift-4.jpg"
   ],

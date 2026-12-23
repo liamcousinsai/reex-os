@@ -38,7 +38,7 @@ function reex_add_img_dims($html) {
 }
 add_action('template_redirect', function () {
   if (is_admin() || is_feed() || wp_doing_ajax() || is_robots()) return;
-  ob_start(function ($h) { return reex_links_html(reex_a11y_html(reex_add_img_dims($h))); });
+  ob_start(function ($h) { return reex_webp_html(reex_links_html(reex_a11y_html(reex_add_img_dims($h)))); });
 }, 0);
 
 add_action('after_setup_theme', function () {
@@ -317,3 +317,29 @@ function reex_guides() {
 
 /* Sitemap: no category or tag archives (they are empty) */
 add_filter('wp_sitemaps_add_provider', function ($p, $n) { return $n === 'taxonomies' ? false : $p; }, 10, 2);
+
+/* Lighter photos: theme JPEGs are converted to WebP a few at a time, then served in place of the JPEG */
+function reex_webp_paths() { $u = wp_get_upload_dir(); return [trailingslashit($u['basedir']) . 'reex-webp/', trailingslashit($u['baseurl']) . 'reex-webp/']; }
+function reex_webp_html($html) {
+  static $have = null; list($dir, $url) = reex_webp_paths();
+  if ($have === null) { $have = []; foreach ((glob($dir . '*.webp') ?: []) as $f) $have[basename($f, '.webp')] = 1; }
+  if (!$have) return $html;
+  $base = preg_quote(get_theme_file_uri('assets/'), '#');
+  return preg_replace_callback('#(<img\\b[^>]*?\\bsrc=")' . $base . '([A-Za-z0-9._-]+)\\.jpe?g(")#', function ($m) use ($have, $url) { return isset($have[$m[2]]) ? $m[1] . esc_url($url . $m[2] . '.webp') . $m[3] : $m[0]; }, $html);
+}
+add_action('shutdown', function () {
+  if (is_admin() || wp_doing_ajax() || !function_exists('imagewebp') || get_option('reex_webp_done') === '1' || get_transient('reex_webp_lock')) return;
+  set_transient('reex_webp_lock', 1, 60);
+  list($dir) = reex_webp_paths(); if (!is_dir($dir)) wp_mkdir_p($dir);
+  $n = 0; $left = 0;
+  foreach ((glob(get_theme_file_path('assets/') . '*.jpg') ?: []) as $jpg) {
+    $name = basename($jpg, '.jpg'); if (file_exists($dir . $name . '.webp') || file_exists($dir . $name . '.skip')) continue;
+    if ($n >= 5) { $left++; continue; }
+    $im = @imagecreatefromjpeg($jpg); if (!$im) { @touch($dir . $name . '.skip'); continue; }
+    $tmp = $dir . $name . '.tmp'; @imagewebp($im, $tmp, 78); imagedestroy($im);
+    if (file_exists($tmp) && filesize($tmp) > 0 && filesize($tmp) < filesize($jpg)) rename($tmp, $dir . $name . '.webp'); else { @unlink($tmp); @touch($dir . $name . '.skip'); }
+    $n++;
+  }
+  if (!$left) { update_option('reex_webp_done', '1', false); do_action('litespeed_purge_all'); }
+  delete_transient('reex_webp_lock');
+});

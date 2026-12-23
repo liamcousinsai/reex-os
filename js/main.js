@@ -116,3 +116,18 @@ r.innerHTML='';var s=document.createElement('strong');s.textContent=x[0];var p=d
 var ta=document.querySelector('#reex-quote textarea');if(ta&&ta.value.indexOf('The website guide said')===-1)ta.value='The website guide said: '+x[0]+'\n'+ta.value;else if(ta)ta.value=ta.value.replace(/The website guide said: [^\n]*/,'The website guide said: '+x[0])})})();
 /* links inside decorative duplicates should not take keyboard focus */
 (function(){[].forEach.call(document.querySelectorAll('[aria-hidden="true"] a,[aria-hidden="true"] button'),function(e){e.setAttribute('tabindex','-1')})})();
+
+/* Quote pop-up in three short steps: the job, the site, your details */
+(function(){try{var f=document.querySelector('#reex-quote form.js-wp-form');if(!f||f.getAttribute('data-steps'))return;
+function lab(n){var i=f.querySelector('[name="'+n+'"]');return i?i.closest('label'):null}
+var plan=[['The job',['description','photos[]']],['The site',['company','address']],['Your details',['name','email','phone']]];
+var sub=f.querySelector('button[type=submit]');if(!sub)return;var steps=[];
+for(var s=0;s<plan.length;s++){var d=document.createElement('div');d.className='reex-qs-step';for(var k=0;k<plan[s][1].length;k++){var l=lab(plan[s][1][k]);if(!l)return;d.appendChild(l)}steps.push(d)}
+var head=document.createElement('div');head.className='reex-qs-head';var ht=document.createElement('strong'),hn=document.createElement('span');head.appendChild(ht);head.appendChild(hn);
+var bar=document.createElement('div');bar.className='reex-qs-bar';var fill=document.createElement('i');bar.appendChild(fill);
+var nav=document.createElement('div');nav.className='reex-qs-nav';var back=document.createElement('button');back.type='button';back.textContent='Back';var next=document.createElement('button');next.type='button';next.className='reex-qs-next';next.textContent='Next';nav.appendChild(back);nav.appendChild(next);
+[].slice.call(f.children).forEach(function(c){if(c.tagName==='DIV'&&!c.querySelector('input,textarea,select'))c.remove()});
+f.insertBefore(bar,f.firstChild);f.insertBefore(head,f.firstChild);steps.forEach(function(d){f.insertBefore(d,sub)});f.insertBefore(nav,sub);
+var cur=0;function show(n){cur=n;steps.forEach(function(d,i){d.hidden=i!==n});ht.textContent=plan[n][0];hn.textContent='Step '+(n+1)+' of '+plan.length;fill.style.width=((n+1)/plan.length*100)+'%';back.hidden=n===0;next.hidden=n===plan.length-1;sub.style.display=n===plan.length-1?'':'none';var first=steps[n].querySelector('input:not([type=file]),textarea');if(first&&document.activeElement&&f.contains(document.activeElement))first.focus()}
+next.addEventListener('click',function(){show(Math.min(cur+1,plan.length-1))});back.addEventListener('click',function(){show(Math.max(cur-1,0))});
+f.setAttribute('data-steps','1');show(0)}catch(e){}})();
