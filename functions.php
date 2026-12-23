@@ -307,3 +307,6 @@ function reex_guides() {
   foreach ($q as $p) echo '<a href="' . esc_url(get_permalink($p)) . '"><strong>' . esc_html(get_the_title($p)) . '</strong><span>' . esc_html(wp_trim_words(wp_strip_all_tags($p->post_content), 22, '.')) . '</span><em>Read the guide</em></a>';
   echo '</div></div></section>';
 }
+
+/* Sitemap: no category or tag archives (they are empty) */
+add_filter('wp_sitemaps_add_provider', function ($p, $n) { return $n === 'taxonomies' ? false : $p; }, 10, 2);
