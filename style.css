@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.8.0
+Version: 3.8.1
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -777,3 +777,15 @@ body.home .reex-proof2 dd{margin:10px 0 0;font:500 clamp(13px,1.15vw,16px)/1.4 P
 body.home .reex-proof2 div:first-child dt,body.home .reex-proof2 div:first-child dd{color:#000}
 @media (max-width:760px){body.home .reex-proof2 dl{grid-template-columns:1fr 1fr}body.home .reex-proof2 div,body.home .reex-proof2 div:first-child,body.home .reex-proof2 div:nth-child(odd){border-radius:20px;min-height:148px;align-items:flex-start}body.home .reex-proof2 *{text-align:left !important}body.home .reex-proof2 dt{font-size:36px}body.home .reex-proof2 dd{font-size:13px;margin-top:8px}}
 body.home .reex-proof2 dd{min-height:2.8em}
+/* 3.8.1 numbers strip: alternating colours (chequerboard on phones) */
+body.home .reex-proof2 div:nth-child(odd){background:#EA562F}
+body.home .reex-proof2 div:nth-child(odd)::before{background:#000}
+body.home .reex-proof2 div:nth-child(odd) dt,body.home .reex-proof2 div:nth-child(odd) dd,body.home .reex-proof2 div:nth-child(odd) dt small{color:#000}
+@media (max-width:760px){
+  body.home .reex-proof2 div:nth-child(3){background:#000}
+  body.home .reex-proof2 div:nth-child(3)::before{background:#EA562F}
+  body.home .reex-proof2 div:nth-child(3) dt{color:#fff}body.home .reex-proof2 div:nth-child(3) dd{color:#d6d6d6}body.home .reex-proof2 div:nth-child(3) dt small{color:#FF7A55}
+  body.home .reex-proof2 div:nth-child(4){background:#EA562F}
+  body.home .reex-proof2 div:nth-child(4)::before{background:#000}
+  body.home .reex-proof2 div:nth-child(4) dt,body.home .reex-proof2 div:nth-child(4) dd{color:#000}
+}
