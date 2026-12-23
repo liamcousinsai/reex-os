@@ -760,7 +760,7 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 .reex-hello-h strong{display:block;font:700 15px Poppins,Arial,sans-serif}
 .reex-hello-h small{display:block;font-size:12px;color:#555}
 #reex-hello p{margin:0 0 14px;font-size:14px !important;background:#F4F3F1;border-radius:4px 14px 14px 14px;padding:12px 14px}
-#reex-hello a{display:block;text-align:center;background:#0E7A3E;color:#fff !important;font:600 15px Poppins,Arial,sans-serif;border-radius:999px;padding:13px 16px;text-decoration:none}
+#reex-hello a{display:block;text-align:center;background:#C8431F;color:#fff !important;font:600 15px Poppins,Arial,sans-serif;border-radius:999px;padding:13px 16px;text-decoration:none}
 .reex-hello-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;font-size:24px;line-height:1;color:#555;cursor:pointer}
 @media (max-width:760px){#reex-hello{right:12px;left:12px;width:auto;bottom:104px}}
 
