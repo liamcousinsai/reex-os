@@ -18,7 +18,7 @@ function reex_reasons_block($only = null, $heading = 'Why clients come back', $l
 }
 function reex_home_proof() {
   echo '<section class="reex-proof reex-proof2" aria-label="REEX in numbers"><dl>';
-  foreach ([['477', 'jobs completed since July 2024', ''], ['1 to 2', 'days to wrap a lift car', ''], ['9 in 10', 'jobs this year from returning customers', 'Nearly'], ['1,000+', 'film finishes to choose from', '']] as $x) echo '<div><dt>' . ($x[2] ? '<small>' . esc_html($x[2]) . '</small>' : '') . esc_html($x[0]) . '</dt><dd>' . esc_html($x[1]) . '</dd></div>';
+  foreach ([['477', 'jobs completed since July 2024', ''], ['1 to 2', 'days to wrap a lift car', ''], ['9 in 10', 'jobs this year are repeat business', 'Nearly'], ['1,000+', 'film finishes to choose from', '']] as $x) echo '<div><dt>' . ($x[2] ? '<small>' . esc_html($x[2]) . '</small>' : '') . esc_html($x[0]) . '</dt><dd>' . esc_html($x[1]) . '</dd></div>';
   echo '</dl></section>';
 }
 function reex_home_routes() {
