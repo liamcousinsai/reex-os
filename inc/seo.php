@@ -51,3 +51,13 @@ add_filter('robots_txt', function ($out, $public) {
 }, 20, 2);
 /* The theme serves /llms.txt itself, so the Hostinger Tools copy stays off */
 if (defined('HOSTINGER_PLUGIN_SETTINGS_OPTION')) add_filter('option_' . HOSTINGER_PLUGIN_SETTINGS_OPTION, function ($v) { if (is_array($v)) $v['enable_llms_txt'] = false; return $v; });
+
+/* WebSite data on the home page, and a described piece of work on each project page */
+add_action('wp_head', function () {
+  if (is_front_page()) echo '<script type="application/ld+json">' . wp_json_encode(['@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => 'REEX Group', 'alternateName' => 'REEX', 'url' => home_url('/'), 'inLanguage' => 'en-GB', 'potentialAction' => ['@type' => 'SearchAction', 'target' => home_url('/?s={search_term_string}'), 'query-input' => 'required name=search_term_string']]) . '</script>' . "\n";
+  if ($p = reex_current_project()) {
+    $imgs = [reex_img($p['image'])]; if (!empty($p['gallery']) && is_array($p['gallery'])) foreach (array_slice($p['gallery'], 0, 5) as $g) { $u = reex_img(is_array($g) ? ($g['src'] ?? reset($g)) : $g); if (!in_array($u, $imgs, true)) $imgs[] = $u; }
+    $ld = ['@context' => 'https://schema.org', '@type' => 'CreativeWork', 'name' => $p['title'], 'headline' => $p['title'], 'description' => reex_project_desc($p), 'url' => home_url('/projects/' . $p['id'] . '/'), 'image' => $imgs, 'genre' => $p['sector'] ?? '', 'inLanguage' => 'en-GB', 'creator' => ['@type' => 'Organization', 'name' => 'REEX Group', 'url' => home_url('/')]];
+    echo '<script type="application/ld+json">' . wp_json_encode($ld) . '</script>' . "\n";
+  }
+}, 3);
