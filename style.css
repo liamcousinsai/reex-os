@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.8.2
+Version: 2.8.3
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -654,3 +654,19 @@ body.home #partners-block{margin-bottom:0 !important}
 @media (max-width:760px){#reex-footer-social{display:flex !important;flex-wrap:nowrap;justify-content:center;gap:8px !important;width:auto !important}
   body.home #reex-where-block a.hv9{padding-top:26px !important}}
 @media (max-width:760px){body.home .reex-why-grid .reex-ic,body.home .reex-pcard .reex-ic{display:flex !important;margin:0 auto 12px !important}}
+
+/* 2.8.3 */
+.reex-clients-sub{font:400 16px/1.6 Poppins,Arial,sans-serif;color:#444;margin:0 0 28px}
+[data-sec="projects"] [data-carousel-prev],[data-sec="projects"] [data-carousel-next]{border-radius:50% !important;width:48px !important;height:48px !important}
+@media (max-width:860px){
+  body.home [data-sec="projects"] [data-carousel-prev],body.home [data-sec="projects"] [data-carousel-next]{display:none !important}
+  body.home [data-sec="projects"] [style*="justify-content:space-between"]{justify-content:center !important;gap:18px !important}
+  body.home [data-sec="projects"] [style*="justify-content:space-between"]>div{width:100%;justify-content:center !important}
+  body.home [data-sec="clients"] [style*="minmax(150px"]{grid-template-columns:1fr 1fr !important;gap:10px !important}
+  body.home [data-sec="clients"] [style*="minmax(150px"]>div{padding:16px 10px !important;border-radius:14px !important}
+  .reex-groups{display:flex !important;flex-wrap:wrap;justify-content:center;gap:10px !important}
+  .reex-groups details{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:0 18px}
+  .reex-groups summary{border:0 !important;padding:10px 0 !important;text-align:center}
+  .reex-groups details[open]{flex-basis:100%;border-radius:18px;padding:4px 18px 10px;text-align:center;border-color:#EA562F}
+  .reex-groups details[open] a{text-align:center}
+}
