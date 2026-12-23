@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.2
+Version: 3.9.3
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -824,3 +824,20 @@ body:not(.home) .reex-why .reex-ic{display:none !important}
 }
 [role="main"] a[style*="border-radius:4px"]:not([style*="padding:1"]),[role="main"] div[style*="border-radius:4px"]:not([style*="background:#EA562F"]):not([style*="background:#000000"]){border-radius:20px !important}
 [style*="grid-template-columns:clamp(54px"],[style*="grid-template-columns:clamp(54px"] *{text-align:left !important}
+/* 3.9.3 shorter contact page */
+.reex-bbwrap{background:#fff;padding:0 clamp(12px,5vw,60px)}
+.reex-bbwrap>summary{list-style:none;cursor:pointer;max-width:1280px;margin:0 auto;padding:18px 0;display:flex;justify-content:center}
+.reex-bbwrap>summary::-webkit-details-marker{display:none}
+.reex-bbwrap>summary span{font:600 15px Poppins,Arial,sans-serif;color:#000;border:1px solid #d9d7d2;border-radius:14px;padding:14px 22px;background:#F7F6F3}
+.reex-bbwrap>summary span::after{content:" +";color:#C8431F;font-weight:700}
+.reex-bbwrap[open]>summary span::after{content:" \2212"}
+.reex-bbwrap .reex-bb{padding-left:0;padding-right:0;padding-top:0}
+.reex-map{height:300px !important}
+@media (max-width:760px){
+  .reex-ccards{grid-template-columns:1fr 1fr !important;gap:10px !important}
+  .reex-ccards>a{padding:16px 14px !important;text-align:center}
+  .reex-ccards>a>div:nth-child(2){font-size:12px !important;letter-spacing:-.2px !important;overflow-wrap:anywhere}
+  .reex-ccards>a>div:nth-child(3){display:none}
+  #reex-cf>div:nth-of-type(2),#reex-cf>div:nth-of-type(4){display:grid !important;grid-template-columns:1fr 1fr !important;gap:12px !important;align-items:end}
+  .reex-map{height:220px !important}
+}
