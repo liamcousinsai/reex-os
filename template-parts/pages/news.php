@@ -22,6 +22,7 @@
       <p style="font-size:13.5px;line-height:1.55;color:#666;margin:0;">A new dedicated washroom &amp; bathroom team joins REEX to serve hotel groups nationwide.</p>
     </div>
   </div>
+  <?php reex_guides(); ?>
   <div class="reex-cta" style="background:#EA562F;padding:clamp(50px,8vw,70px) clamp(20px,5vw,60px);">
     <div style="max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;">
       <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-0.8px;color:#fff;margin:0;">Have a project in mind?</h2>

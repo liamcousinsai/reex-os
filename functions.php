@@ -75,12 +75,14 @@ function reex_current_project() {
 }
 add_filter('pre_get_document_title', function ($title) {
   if ($p = reex_current_project()) return !empty($p['seo_title']) ? $p['seo_title'] : $p['title'] . ' | REEX Group';
+  if (is_singular('post')) return reex_post_seo(0);
   $m = reex_data('meta'); $k = reex_page_key();
   return ($k && isset($m[$k][0])) ? $m[$k][0] : $title;
 });
 add_action('wp_head', function () {
   $desc = '';
   if ($p = reex_current_project()) $desc = reex_project_desc($p);
+  elseif (is_singular('post')) $desc = reex_post_seo(1);
   else { $m = reex_data('meta'); $k = reex_page_key(); if ($k && isset($m[$k][1])) $desc = $m[$k][1]; }
   if ($desc && strlen($desc) > 158) $desc = rtrim(preg_replace('/\s+\S*$/', '', substr($desc, 0, 156)), ' ,;:—-') . '…';
   if ($desc) echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
@@ -128,8 +130,8 @@ if(document.readyState!=='loading')run();else addEventListener('DOMContentLoaded
 add_action('wp_head', function () {
   $proj = reex_current_project(); $ps = reex_projects();
   $m = reex_data('meta'); $k = reex_page_key();
-  $title = $proj ? $proj['title'] . ' | REEX Group' : (($k && isset($m[$k][0])) ? $m[$k][0] : wp_get_document_title());
-  $desc = $proj ? reex_project_desc($proj) : (($k && isset($m[$k][1])) ? $m[$k][1] : '');
+  $title = $proj ? (!empty($proj['seo_title']) ? $proj['seo_title'] : $proj['title'] . ' | REEX Group') : (is_singular('post') ? reex_post_seo(0) : (($k && isset($m[$k][0])) ? $m[$k][0] : wp_get_document_title()));
+  $desc = $proj ? reex_project_desc($proj) : (is_singular('post') ? reex_post_seo(1) : (($k && isset($m[$k][1])) ? $m[$k][1] : ''));
   $url = is_front_page() ? home_url('/') : ($proj ? home_url('/projects/' . get_query_var('reex_project') . '/') : get_permalink());
   $img = $proj ? $proj['image'] : (!empty($ps[0]['image']) ? $ps[0]['image'] : 'assets/reex-mark-black.png');
   echo '<meta name="theme-color" content="#000000">' . "\n";
@@ -285,3 +287,23 @@ add_action('wp_head', function () {
   if (!is_front_page()) return;
   echo '<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="' . esc_url(get_theme_file_uri('assets/puttshack-escalator-640.webp')) . ' 640w, ' . esc_url(get_theme_file_uri('assets/puttshack-escalator-1024.webp')) . ' 1024w" imagesizes="100vw">' . "\n";
 }, 1);
+
+/* Guides (blog posts carried over from the previous reexgroup.com) */
+function reex_post_seo($i) {
+  $id = get_queried_object_id();
+  if ($i === 0) { $t = get_post_meta($id, '_reex_title', true); return $t ? $t : get_the_title($id) . ' | REEX Group'; }
+  $d = get_post_meta($id, '_reex_desc', true); return $d ? $d : wp_trim_words(wp_strip_all_tags(get_post_field('post_content', $id)), 24, '');
+}
+/* Old addresses from the previous site keep working */
+add_action('template_redirect', function () {
+  $p = trim((string) parse_url(isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH), '/');
+  $map = ['contact-us' => '/contact/', 'terms-conditions' => '/terms/', 'home' => '/', 'blog' => '/news/', 'sample-page' => '/'];
+  if (isset($map[$p])) { wp_safe_redirect(home_url($map[$p]), 301); exit; }
+}, 0);
+function reex_guides() {
+  $q = get_posts(['post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 12]);
+  if (!$q) return;
+  echo '<section class="reex-guides"><div class="reex-guides-in"><h2>Guides</h2><div class="reex-guides-grid">';
+  foreach ($q as $p) echo '<a href="' . esc_url(get_permalink($p)) . '"><strong>' . esc_html(get_the_title($p)) . '</strong><span>' . esc_html(wp_trim_words(wp_strip_all_tags($p->post_content), 22, '.')) . '</span><em>Read the guide</em></a>';
+  echo '</div></div></section>';
+}
