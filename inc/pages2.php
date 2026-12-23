@@ -55,9 +55,9 @@ function reex_sectors_page() {
 function reex_sector_sections() {
   $S = reex_d('sectors'); $id = function ($n) { return 'sector-' . sanitize_title($n); };
   $img = reex_sector_imgs();
-  echo '<section class="reex-dt" style="padding-bottom:0"><div class="reex-dt-in"><div class="reex-dt-body"><h2>Sector by sector: what we are asked for and how we plan it</h2><div class="reex-fq-tabs" role="group" aria-label="Sectors">';
-  foreach ($S as $s) echo '<a href="#' . esc_attr($id($s['name'])) . '">' . esc_html($s['name']) . '</a>';
-  echo '</div></div></div></section>';
+  echo '<section class="reex-secpick"><div class="reex-secpick-in"><div class="reex-secpick-head"><h2>Find your sector</h2><p>Pick your kind of building to see what we are asked for most and how we plan the work.</p></div><nav class="reex-secgrid" aria-label="Sectors">';
+  foreach ($S as $s) echo '<a href="#' . esc_attr($id($s['name'])) . '"><span>' . esc_html($s['name']) . '</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>';
+  echo '</nav></div></section>';
   foreach ($S as $s) {
     $m = $img[$s['name']] ?? ['', '', ''];
     echo '<section class="reex-sector' . ($m[0] ? '' : ' reex-sector-noimg') . '" id="' . esc_attr($id($s['name'])) . '"><div class="reex-sector-in">';

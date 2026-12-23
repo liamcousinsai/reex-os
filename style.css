@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.5
+Version: 3.9.6
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -890,4 +890,21 @@ body:not(.home) .reex-why .reex-ic{display:none !important}
   [role="main"] div[style*="minmax(180px,1fr)"][style*="gap:36px"] span:first-child{font-size:30px !important}
   [role="main"] div[style*="minmax(min(100%,230px),1fr)"][style*="grid-auto-rows"]{grid-template-columns:1fr 1fr !important;grid-auto-rows:150px !important;gap:8px !important}
   [role="main"] div[style*="minmax(min(100%,230px),1fr)"][style*="grid-auto-rows"]>div{grid-row:auto !important;min-height:0 !important}
+}
+/* 3.9.6 sector picker */
+.reex-secpick{background:#fff;padding:clamp(40px,6vw,80px) clamp(20px,5vw,60px) clamp(36px,5vw,64px)}
+.reex-secpick-in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,72px);align-items:start}
+.reex-secpick h2{font:700 clamp(28px,4.5vw,44px)/1.02 Poppins,Arial,sans-serif;letter-spacing:-.035em;color:#000;margin:0 0 14px}
+.reex-secpick p{font-size:17px;line-height:1.6;color:#2b2b2b;margin:0;max-width:26em}
+.reex-secgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.reex-secgrid a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;padding:12px 18px;border-radius:14px;background:#F4F3F0;border:1px solid transparent;font:600 15px/1.25 Poppins,Arial,sans-serif;color:#000 !important;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.reex-secgrid a svg{flex:none;color:#C8431F;transition:transform .15s,color .15s}
+.reex-secgrid a:hover,.reex-secgrid a:focus-visible{background:#000;color:#fff !important}
+.reex-secgrid a:hover svg,.reex-secgrid a:focus-visible svg{color:#FF7A55;transform:translateY(2px)}
+@media (max-width:1000px){.reex-secpick-in{grid-template-columns:1fr}.reex-secpick p{max-width:40em}}
+@media (max-width:760px){
+  .reex-secpick-head{text-align:center}.reex-secpick p{margin:0 auto;font-size:15.5px}
+  .reex-secgrid{grid-template-columns:1fr 1fr;gap:8px}
+  .reex-secgrid a{min-height:54px;padding:10px 12px;font-size:13px}
+  .reex-secgrid a svg{width:15px;height:15px}
 }
