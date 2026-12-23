@@ -95,6 +95,9 @@ add_action('wp_head', function () {
 
 /* Accessibility: every form control gets an accessible name (from its placeholder or field name) */
 function reex_a11y_html($html) {
+  $h2 = ['approach' => 'How a job runs', 'gallery' => 'All photos', 'news' => 'Latest news', 'projects' => 'All case studies', 'services' => 'All services'];
+  $k = function_exists('reex_page_key') ? reex_page_key() : '';
+  if (isset($h2[$k]) && !reex_current_project() && ($p = stripos($html, '</h1>')) !== false && ($q = stripos($html, '<h3', $p)) !== false && stripos(substr($html, $p, $q - $p), '<h2') === false) $html = substr($html, 0, $q) . '<h2 class="reex-sr">' . $h2[$k] . '</h2>' . substr($html, $q);
   return preg_replace_callback('/<(input|textarea|select)\b[^>]*>/i', function ($m) {
     $t = $m[0];
     if (preg_match('/type\s*=\s*["\'](hidden|submit|button|image|reset)["\']/i', $t) || preg_match('/aria-label(ledby)?\s*=/i', $t)) return $t;

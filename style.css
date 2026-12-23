@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.1.0
+Version: 3.1.1
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -705,3 +705,4 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 .reex-guides-grid strong{font:600 19px/1.25 Poppins,Arial,sans-serif}
 .reex-guides-grid span{font:400 15px/1.55 Poppins,Arial,sans-serif;color:#444}
 .reex-guides-grid em{font:600 14px Poppins,Arial,sans-serif;font-style:normal;color:#B93A17;border-bottom:2px solid #EA562F;justify-self:start;padding-bottom:2px}
+.reex-sr{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:-1px;padding:0;border:0}
