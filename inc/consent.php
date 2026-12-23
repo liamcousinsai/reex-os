@@ -24,3 +24,17 @@ add_action('wp_footer', function () { ?>
 </div>
 <script>(function(){var b=document.getElementById('reex-cookie');if(!b)return;var c=null;try{c=localStorage.getItem('reex_consent')}catch(e){}if(!c)b.hidden=false;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cookie-settings]');if(a){e.preventDefault();b.hidden=false}})})();</script>
 <?php }, 50);
+
+/* WhatsApp hello: a small chat card that greets each visitor once per visit and opens a WhatsApp chat with REEX */
+add_action('wp_footer', function () {
+  $wa = 'https://wa.me/447777187561?text=' . rawurlencode('Hello REEX, I am on your website and would like to ask about '); ?>
+<div id="reex-hello" role="dialog" aria-label="Chat with REEX on WhatsApp" hidden>
+  <button type="button" class="reex-hello-x" aria-label="Close">&times;</button>
+  <div class="reex-hello-h"><span aria-hidden="true">RE</span><div><strong>REEX Group</strong><small>We usually reply within one working day</small></div></div>
+  <p>Hello. Got a lift, door or room that needs renewing? Message us on WhatsApp and one of the team will pick it up.</p>
+  <a href="<?php echo esc_url($wa); ?>" target="_blank" rel="noopener">Start a WhatsApp chat</a>
+</div>
+<script>(function(){var h=document.getElementById('reex-hello');if(!h)return;var seen=null;try{seen=sessionStorage.getItem('reex_hello')}catch(e){}if(seen)return;
+function open(){var c=document.getElementById('reex-cookie'),q=document.getElementById('reex-quote');if((c&&!c.hidden)||(q&&q.style.display==='block')){setTimeout(open,4000);return}h.hidden=false;try{sessionStorage.setItem('reex_hello','1')}catch(e){}}
+setTimeout(open,7000);h.querySelector('.reex-hello-x').addEventListener('click',function(){h.hidden=true});h.querySelector('a').addEventListener('click',function(){h.hidden=true})})();</script>
+<?php }, 60);

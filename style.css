@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.6.0
+Version: 3.7.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -749,3 +749,17 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 .reex-qs-nav button{flex:1;min-height:50px;border-radius:999px;font:600 15px Poppins,Arial,sans-serif;cursor:pointer;border:1.5px solid #000;background:#fff;color:#000}
 .reex-qs-nav button.reex-qs-next{background:#000;color:#fff}
 .reex-qs-nav button[hidden]{display:none}
+
+/* 3.7 WhatsApp hello card */
+#reex-hello{position:fixed;right:16px;bottom:92px;z-index:9997;width:320px;max-width:calc(100vw - 24px);background:#fff;color:#000;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.28);padding:16px 18px 18px;font:400 14px/1.5 Poppins,Arial,sans-serif;animation:reexHello .35s ease}
+#reex-hello[hidden]{display:none}
+@keyframes reexHello{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#reex-hello{animation:none}}
+.reex-hello-h{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.reex-hello-h span{flex:0 0 42px;height:42px;border-radius:50%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font:700 14px Poppins,Arial,sans-serif}
+.reex-hello-h strong{display:block;font:700 15px Poppins,Arial,sans-serif}
+.reex-hello-h small{display:block;font-size:12px;color:#555}
+#reex-hello p{margin:0 0 14px;font-size:14px !important;background:#F4F3F1;border-radius:4px 14px 14px 14px;padding:12px 14px}
+#reex-hello a{display:block;text-align:center;background:#0E7A3E;color:#fff !important;font:600 15px Poppins,Arial,sans-serif;border-radius:999px;padding:13px 16px;text-decoration:none}
+.reex-hello-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;font-size:24px;line-height:1;color:#555;cursor:pointer}
+@media (max-width:760px){#reex-hello{right:12px;left:12px;width:auto;bottom:104px}}
