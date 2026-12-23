@@ -174,10 +174,11 @@ function reex_project_card($p, $carousel = false) {
 }
 function reex_projects_cards($carousel = false) { $all = reex_projects(); if ($carousel) $all = array_slice($all, 0, 10); foreach ($all as $p) reex_project_card($p, $carousel); }
 function reex_gallery_items() {
+  $GLOBALS['reex_gi'] = 0;
   $map = ['Lift Interiors' => 'Lifts', 'Hospitality' => 'Hotels', 'Residential' => 'Residential', 'Kitchens' => 'Kitchens'];
   foreach (reex_projects() as $p) foreach (array_unique($p['gallery']) as $img) {
     $s = isset($map[$p['sector']]) ? $map[$p['sector']] : 'Commercial';
-    echo '<div data-sector="' . esc_attr($s) . '"><div class="reex-shot" style="--shot:url(\'' . reex_img($img) . '\')"><img src="' . reex_img($img) . '" alt="' . esc_attr($p['title']) . '" loading="lazy" ></div>';
+    echo '<div data-sector="' . esc_attr($s) . '"><a class="reex-shot" href="' . esc_url(home_url('/projects/' . $p['id'] . '/')) . '" style="--shot:url(\'' . reex_img($img) . '\')"><img src="' . reex_img($img) . '" alt="' . esc_attr($p['title']) . '"' . (++$GLOBALS['reex_gi'] > 4 ? ' loading="lazy"' : ' fetchpriority="high"') . ' ></a>';
     echo '<div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:#EA562F;margin-bottom:6px;">' . esc_html($p['sector']) . '</div><h3 style="font-family:Poppins,Arial;font-weight:700;font-size:15.5px;letter-spacing:-0.3px;margin:0;">' . esc_html($p['title']) . '</h3></div>';
   }
 }
@@ -277,3 +278,9 @@ add_action('init', function () {
   flush_rewrite_rules(); update_option('reex_pages_v', '2.4.0');
 }, 99);
 add_filter('wp_sitemaps_add_provider', function ($p, $n) { return $n === 'users' ? false : $p; }, 10, 2);
+
+/* 2.7: preload the home hero image so the main content paints sooner */
+add_action('wp_head', function () {
+  if (!is_front_page()) return;
+  echo '<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="' . esc_url(get_theme_file_uri('assets/puttshack-escalator-640.webp')) . ' 640w, ' . esc_url(get_theme_file_uri('assets/puttshack-escalator-1024.webp')) . ' 1024w" imagesizes="100vw">' . "\n";
+}, 1);

@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.6.1
+Version: 2.7.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -281,7 +281,7 @@ input:not([type=checkbox]):not([type=file]),select,textarea{border-radius:12px !
 .reex-phero p{color:#4a4a4a !important}
 .reex-phero a[style*="color:#fff"]:not([style*="background:#EA562F"]){color:var(--ink) !important;border-color:rgba(0,0,0,.25) !important}
 .reex-phero a[style*="border-bottom:2px"]{border-bottom-color:var(--or) !important}
-.reex-phero div[style*="color:#EA562F"]{color:var(--or-d) !important}
+.reex-phero div[style*="color:#EA562F"]{color:#A83312 !important}
 .reex-phero>img{display:none}
 
 /* ticker: slim and quiet */
@@ -580,3 +580,9 @@ body:has(.reex-end) #reex-footer-band{display:none !important}
 @media (max-width:860px){.reex-tool-in{grid-template-columns:1fr}.reex-tool{margin:8px}.reex-tool *,.reex-thread *{text-align:left !important}.reex-routes-h{text-align:center}}
 a.reex-shot{display:block}
 @media (max-width:760px){.reex-filters{flex-wrap:wrap !important;overflow-x:visible !important;justify-content:center}}
+
+/* 2.7: contrast on dark step cards and the orange area card */
+[style*="background:#242424"] [style*="color:#EA562F"]{color:#FF7A55 !important}
+a.hv9[style*="#EA562F"] p,a.hv9[style*="#EA562F"] span,a.hv9[style*="#EA562F"] div{color:#000 !important}
+[data-sector]{content-visibility:auto;contain-intrinsic-size:auto 440px}
+[data-filter][aria-pressed="true"]{background:#C8431F !important;border-color:#C8431F !important;color:#fff !important}
