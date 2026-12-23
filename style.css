@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.3
+Version: 3.9.4
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -840,4 +840,46 @@ body:not(.home) .reex-why .reex-ic{display:none !important}
   .reex-ccards>a>div:nth-child(3){display:none}
   #reex-cf>div:nth-of-type(2),#reex-cf>div:nth-of-type(4){display:grid !important;grid-template-columns:1fr 1fr !important;gap:12px !important;align-items:end}
   .reex-map{height:220px !important}
+}
+/* 3.9.4 shorter, tidier phone layouts on inner pages */
+.reex-sd>summary{display:none}
+[role="main"] div[style*="letter-spacing:3px"]:empty{display:none}
+@media (max-width:760px){
+  .reex-sd{margin:0 0 16px;border-top:1px solid rgba(0,0,0,.12);border-bottom:1px solid rgba(0,0,0,.12)}
+  .reex-sd>summary{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:pointer;padding:13px 2px;font:600 14px Poppins,Arial,sans-serif;color:#000;text-align:left}
+  .reex-sd>summary::-webkit-details-marker{display:none}
+  .reex-sd>summary::after{content:"+";color:#C8431F;font-size:20px;font-weight:600;line-height:1}
+  .reex-sd[open]>summary::after{content:"\2212"}
+  .reex-sd dl{text-align:left;margin-bottom:12px !important}
+  .reex-sector .reex-shot{aspect-ratio:16/9 !important}
+  .reex-sector{padding-top:22px !important;padding-bottom:22px !important}
+  #sector-also{display:none !important}
+  .reex-sector-in>div{text-align:center}
+  .reex-sector-in>div>p{margin-left:auto !important;margin-right:auto !important}
+  .reex-sector .reex-end-btns{justify-content:center}
+  /* services index */
+  [role="main"] div[style*="minmax(260px,1fr)"]:has(>a[style*="aspect-ratio:4/5"]){grid-template-columns:1fr 1fr !important;gap:10px !important}
+  [role="main"] a[style*="aspect-ratio:4/5"]{aspect-ratio:1/1 !important;border-radius:16px}
+  [role="main"] a[style*="aspect-ratio:4/5"]>div:last-child{left:14px !important;right:14px !important;bottom:14px !important;font-size:14.5px !important}
+  [role="main"] div[style*="minmax(260px,1fr)"]:has(>.hv14){grid-template-columns:1fr 1fr !important;gap:10px !important}
+  .hv14,.hv14 *{text-align:left !important}
+  .hv14{padding:16px 14px !important}
+  .hv14>div:first-child{font-size:17px !important;margin-bottom:8px !important}
+  .hv14 h3{font-size:15px !important;margin:0 0 5px !important;margin-left:0 !important}
+  .hv14 p{font-size:12.5px !important;line-height:1.45 !important;margin-left:0 !important}
+  [role="main"] div[style*="gap:10px 20px"][style*="border-top"]>span[style*="color:#EA562F"],[role="main"] div[style*="gap:10px 20px"][style*="border-top"]>span:nth-child(even){display:none}
+  [role="main"] div[style*="gap:10px 20px"][style*="border-top"]{gap:8px 18px !important;text-align:center}
+  /* service pages: two-up cards and photos */
+  [role="main"] div[style*="minmax(min(100%,250px),1fr)"],[role="main"] div[style*="minmax(min(100%,220px),1fr)"]{grid-template-columns:1fr 1fr !important;gap:10px !important}
+  [role="main"] div[style*="minmax(min(100%,250px),1fr)"]>div,[role="main"] div[style*="minmax(min(100%,220px),1fr)"]>div{padding:16px 12px !important}
+  [role="main"] div[style*="minmax(min(100%,250px),1fr)"]>div h3,[role="main"] div[style*="minmax(min(100%,220px),1fr)"]>div h3{font-size:15px !important}
+  [role="main"] div[style*="minmax(min(100%,250px),1fr)"]>div p,[role="main"] div[style*="minmax(min(100%,220px),1fr)"]>div p{font-size:12.5px !important;line-height:1.45 !important}
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>a[style*="aspect-ratio:3/4"]){grid-template-columns:1fr 1fr !important;gap:10px !important}
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>a[style*="aspect-ratio:3/4"])>a:first-child{grid-column:1/-1;aspect-ratio:4/3 !important}
+  /* project cards two-up */
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card){grid-template-columns:1fr 1fr !important;gap:14px 10px !important}
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card) .reex-card h3{font-size:14px !important;line-height:1.25}
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card) .reex-card p{display:none}
+  [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card) .reex-card>div[style*="letter-spacing:1.8px"]{font-size:10.5px !important;letter-spacing:1px !important}
+  [role="main"] h2[style*="clamp(26px,4vw,38px)"]{font-size:22px !important;letter-spacing:-.6px !important;line-height:1.15 !important}
 }
