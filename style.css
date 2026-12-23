@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.7.0
+Version: 3.8.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -763,3 +763,17 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 #reex-hello a{display:block;text-align:center;background:#0E7A3E;color:#fff !important;font:600 15px Poppins,Arial,sans-serif;border-radius:999px;padding:13px 16px;text-decoration:none}
 .reex-hello-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;font-size:24px;line-height:1;color:#555;cursor:pointer}
 @media (max-width:760px){#reex-hello{right:12px;left:12px;width:auto;bottom:104px}}
+
+/* 3.8 bolder numbers strip */
+body.home .reex-proof2{padding:clamp(20px,3vw,40px) clamp(12px,5vw,60px)}
+body.home .reex-proof2 dl{gap:clamp(8px,1.2vw,16px)}
+body.home .reex-proof2 div,body.home .reex-proof2 div:first-child,body.home .reex-proof2 div:nth-child(odd){background:#000;border-radius:24px;padding:clamp(18px,2.4vw,34px) clamp(16px,2vw,30px);display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(150px,17vw,230px);position:relative;overflow:hidden}
+body.home .reex-proof2 div:first-child{background:#EA562F}
+body.home .reex-proof2 div::before{content:"";position:absolute;top:clamp(16px,2vw,26px);left:clamp(16px,2vw,30px);width:34px;height:4px;border-radius:4px;background:#EA562F}
+body.home .reex-proof2 div:first-child::before{background:#000}
+body.home .reex-proof2 dt{font:800 clamp(34px,5.2vw,76px)/.95 Poppins,Arial,sans-serif;letter-spacing:-.045em;color:#fff;white-space:nowrap}
+body.home .reex-proof2 dt small{display:block;font:600 clamp(12px,1.1vw,15px)/1.2 Poppins,Arial,sans-serif;letter-spacing:0;color:#FF7A55;margin-bottom:6px}
+body.home .reex-proof2 dd{margin:10px 0 0;font:500 clamp(13px,1.15vw,16px)/1.4 Poppins,Arial,sans-serif;color:#d6d6d6}
+body.home .reex-proof2 div:first-child dt,body.home .reex-proof2 div:first-child dd{color:#000}
+@media (max-width:760px){body.home .reex-proof2 dl{grid-template-columns:1fr 1fr}body.home .reex-proof2 div,body.home .reex-proof2 div:first-child,body.home .reex-proof2 div:nth-child(odd){border-radius:20px;min-height:148px;align-items:flex-start}body.home .reex-proof2 *{text-align:left !important}body.home .reex-proof2 dt{font-size:36px}body.home .reex-proof2 dd{font-size:13px;margin-top:8px}}
+body.home .reex-proof2 dd{min-height:2.8em}
