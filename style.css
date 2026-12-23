@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.7
+Version: 4.0.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -912,4 +912,28 @@ body:not(.home) .reex-why .reex-ic{display:none !important}
 @media (min-width:761px){
   .reex-sector:not(.reex-sector-noimg):nth-of-type(odd) .reex-sector-in{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
   .reex-sector:not(.reex-sector-noimg):nth-of-type(odd) .reex-shot{order:2}
+}
+/* 4.0 audit fixes A02 to A05 */
+@media (min-width:761px){
+  #reex-cookie{left:auto;right:92px;bottom:20px;max-width:380px}
+}
+@media (min-width:761px) and (max-height:840px){
+  .reex-frame.reex-hero h1{font-size:clamp(40px,5.2vw,62px) !important;margin-bottom:14px !important}
+  .reex-frame.reex-hero>div[style*="max-width:1280px"]{padding-top:130px !important;padding-bottom:36px !important}
+}
+.reex-bar-track{animation:none !important;width:100% !important;justify-content:center}
+.reex-bar-track>div+div{display:none !important}
+.reex-bar-track>div{justify-content:center;gap:0}
+.reex-bar-track>div>a{display:none !important;padding-right:0 !important;gap:0 !important}
+.reex-bar-track>div>a>span[aria-hidden]{display:none !important}
+.reex-bar-track>div>a:nth-child(2),.reex-bar-track>div>a:nth-child(3),.reex-bar-track>div>a:nth-child(4){display:inline-flex !important;padding:0 22px !important}
+.reex-bar-track>div>a:nth-child(3),.reex-bar-track>div>a:nth-child(4){border-left:1px solid rgba(255,255,255,.45)}
+.reex-bar-track>div>a:hover,.reex-bar-track>div>a:focus-visible{text-decoration:underline}
+@media (max-width:900px){.reex-bar-track>div>a:nth-child(3),.reex-bar-track>div>a:nth-child(4){display:none !important}}
+@media (max-width:760px){.reex-hero-cta{justify-content:center}}
+@media (max-width:760px){
+  #reex-cookie{padding:12px 14px !important;border-radius:16px}
+  #reex-cookie strong{display:none}
+  #reex-cookie p{font-size:12.5px !important;line-height:1.4 !important;margin:0 0 10px !important}
+  #reex-cookie button{min-height:40px !important;font-size:13px !important}
 }

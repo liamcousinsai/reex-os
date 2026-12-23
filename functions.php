@@ -175,7 +175,7 @@ add_action('after_switch_theme', function () {
 /* Project + gallery rendering */
 function reex_project_card($p, $carousel = false) {
   $w = $carousel ? 'flex:0 0 min(78vw,340px);scroll-snap-align:start;' : '';
-  echo '<a class="reex-card" data-sector="' . esc_attr($p['sector']) . '" href="' . esc_url(home_url('/projects/' . $p['id'] . '/')) . '" style="display:block;color:inherit;' . $w . '"><div class="reex-shot" style="--shot:url(\'' . reex_img($p['image']) . '\')"><img src="' . reex_img($p['image']) . '" alt="' . esc_attr($p['title']) . '" loading="lazy" ></div>';
+  echo '<a class="reex-card" aria-label="' . esc_attr('Project: ' . $p['title']) . '" data-sector="' . esc_attr($p['sector']) . '" href="' . esc_url(home_url('/projects/' . $p['id'] . '/')) . '" style="display:block;color:inherit;' . $w . '"><div class="reex-shot" style="--shot:url(\'' . reex_img($p['image']) . '\')"><img src="' . reex_img($p['image']) . '" alt="' . esc_attr($p['title']) . '" loading="lazy" ></div>';
   echo '<div style="font-family:Poppins,Arial;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:#EA562F;margin-bottom:6px;">' . esc_html($p['sector']) . '</div>';
   echo '<h3 style="font-family:Poppins,Arial;font-weight:700;font-size:17px;letter-spacing:-0.3px;margin:0 0 6px;color:#000;">' . esc_html($p['title']) . '</h3>';
   if (!$carousel) echo '<p style="font-size:14px;line-height:1.55;color:#444;margin:0;">' . esc_html($p['summary']) . '</p>';
