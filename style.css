@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.8.1
+Version: 2.8.2
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -628,3 +628,28 @@ body.home .reex-proof dt{font-size:clamp(22px,2.5vw,34px);white-space:nowrap}
 body.home [role="contentinfo"]{padding-top:clamp(40px,6vw,64px) !important}
 body.home [role="contentinfo"]{border-radius:0 !important;margin-top:0 !important;border-top:1px solid rgba(255,255,255,.12)}
 body.home #partners-block{margin-bottom:0 !important}
+/* 2.8.2 centred on phones, cleaner footer */
+#reex-footer-accred{display:flex !important;flex-wrap:wrap;justify-content:center;gap:8px 10px !important;font-size:11px !important;letter-spacing:1.2px !important;padding-bottom:28px !important;margin-bottom:28px !important}
+#reex-footer-accred span{border:1px solid rgba(255,255,255,.22) !important;border-radius:999px;padding:8px 14px !important}
+@media (max-width:760px){
+  body.home .reex-proof *{text-align:center !important}
+  body.home .reex-why-grid>div,body.home .reex-pcard{display:block;text-align:center;padding:22px 18px}
+  body.home .reex-why-grid>div *,body.home .reex-pcard *{text-align:center !important}
+  body.home .reex-why-grid .reex-ic,body.home .reex-pcard .reex-ic{margin:0 auto 12px}
+  body.home .reex-why-grid h3,body.home .reex-pcard h3{margin:0 0 6px !important}
+  body.home .reex-thread h2{text-align:center !important}
+  body.home .reex-thread .reex-end-btns{justify-content:center;flex-direction:column}
+  body.home #partners-block [style*="display:flex;flex-wrap:wrap;gap:14px"]{justify-content:center}
+  body.home #reex-where-block a.hv9,body.home #reex-where-block a.hv9 *{text-align:center !important}
+  body.home #reex-where-block a.hv9{align-items:center}
+  body.home #faq-block p{text-align:center !important;margin-left:auto !important;margin-right:auto !important}
+  [role="contentinfo"]{padding-left:22px !important;padding-right:22px !important;padding-bottom:120px !important}
+  #reex-footer-logo p{margin:16px auto 20px !important}
+  #reex-footer-bottom{flex-direction:column;gap:12px !important;padding-top:20px !important}
+  #reex-footer-bottom>div{justify-content:center}
+  #reex-company{margin:0 !important;font-size:11.5px !important;line-height:1.6 !important;max-width:34ch}
+  #reex-footer-bottom>span:last-child{display:none}
+}
+[role="contentinfo"],[role="contentinfo"] a,[role="contentinfo"] span,[role="contentinfo"] p{font-family:Poppins,-apple-system,Arial,sans-serif !important}
+@media (max-width:760px){#reex-footer-social{display:flex !important;flex-wrap:nowrap;justify-content:center;gap:8px !important;width:auto !important}
+  body.home #reex-where-block a.hv9{padding-top:26px !important}}
