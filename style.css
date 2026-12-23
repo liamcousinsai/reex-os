@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.4
+Version: 3.9.5
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -882,4 +882,12 @@ body:not(.home) .reex-why .reex-ic{display:none !important}
   [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card) .reex-card p{display:none}
   [role="main"] div[style*="minmax(min(100%,260px),1fr)"]:has(>.reex-card) .reex-card>div[style*="letter-spacing:1.8px"]{font-size:10.5px !important;letter-spacing:1px !important}
   [role="main"] h2[style*="clamp(26px,4vw,38px)"]{font-size:22px !important;letter-spacing:-.6px !important;line-height:1.15 !important}
+}
+/* 3.9.5 About and Sectors trimmed */
+@media (max-width:760px){
+  [role="main"] div[style*="minmax(180px,1fr)"][style*="gap:36px"]{grid-template-columns:1fr 1fr !important;gap:22px 12px !important;text-align:center}
+  [role="main"] div[style*="minmax(180px,1fr)"][style*="gap:36px"]>div{align-items:center}
+  [role="main"] div[style*="minmax(180px,1fr)"][style*="gap:36px"] span:first-child{font-size:30px !important}
+  [role="main"] div[style*="minmax(min(100%,230px),1fr)"][style*="grid-auto-rows"]{grid-template-columns:1fr 1fr !important;grid-auto-rows:150px !important;gap:8px !important}
+  [role="main"] div[style*="minmax(min(100%,230px),1fr)"][style*="grid-auto-rows"]>div{grid-row:auto !important;min-height:0 !important}
 }
