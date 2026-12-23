@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.9.1
+Version: 3.9.2
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -805,3 +805,22 @@ body.home [data-sec="projects"]>div,body.home [data-sec="clients"]{max-width:cal
   body.home #partners-block [style*="letter-spacing:4px"]>span{display:none !important}
   body.home [data-sec="projects"] [style*="justify-content:space-between"]>div:last-child>div{display:none !important}
 }
+/* 3.9.2 detail pass, every page */
+[role="main"] [style*="max-width:1280px"][style*="clamp(20px,5vw,60px)"]:not([style*="background"]){max-width:calc(1280px + 2*clamp(20px,5vw,60px)) !important}
+[role="main"] h2[style*="clamp(26px,4vw,40px)"],[role="main"] h2[style*="clamp(26px,4.2vw,40px)"],[role="main"] h2[style*="clamp(28px,4.5vw,46px)"],[role="main"] h2[style*="clamp(26px,4vw,44px)"],.reex-mw h2,.reex-guides h2,.reex-why h2{font-size:clamp(28px,4.5vw,44px) !important}
+.reex-frame:not(.reex-hero) h1{font-size:clamp(34px,5.6vw,68px) !important}
+body:not(.home) .reex-why .reex-ic{display:none !important}
+[style*="grid-template-columns:clamp(54px"] .reex-centre,[style*="grid-template-columns:clamp(54px"] .reex-centre *{text-align:left !important;margin-left:0 !important}
+@media (max-width:760px){
+  body{padding-bottom:0 !important}
+  .reex-phero>div,.reex-nh-in{text-align:center}
+  .reex-phero h1,.reex-phero p{margin-left:auto !important;margin-right:auto !important}
+  .reex-phero .reex-crumb,.reex-phero .reex-end-btns{justify-content:center}
+  [role="main"] div[style*="letter-spacing:4px"]:has(+ h1),[role="main"] div[style*="letter-spacing:4px"]:has(+ h2),[role="main"] div[style*="letter-spacing:4px"]:has(+ div h2),[role="main"] div[style*="letter-spacing:4px"]:has(+ div[style*="flex-wrap:wrap"]),[role="main"] div[style*="letter-spacing:4px"]:has(+ div[style*="display:grid"]){text-align:center !important;justify-content:center !important}
+  [role="main"] div[style*="letter-spacing:4px"]+div[style*="flex-wrap:wrap"]{justify-content:center !important}
+  [role="main"] h2[style]+p,[role="main"] h2[style]+p+p{text-align:center !important;margin-left:auto !important;margin-right:auto !important}
+  [role="main"] div[style*="display:flex"]:has(>a[style*="padding"][style*="border-radius"]){justify-content:center !important}
+  body.privacy-policy [role="main"] h2,body.privacy-policy [role="main"] h2+p,body.privacy-policy [role="main"] h2+p+p{text-align:left !important;margin-left:0 !important}
+}
+[role="main"] a[style*="border-radius:4px"]:not([style*="padding:1"]),[role="main"] div[style*="border-radius:4px"]:not([style*="background:#EA562F"]):not([style*="background:#000000"]){border-radius:20px !important}
+[style*="grid-template-columns:clamp(54px"],[style*="grid-template-columns:clamp(54px"] *{text-align:left !important}

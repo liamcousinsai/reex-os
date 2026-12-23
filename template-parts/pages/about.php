@@ -128,7 +128,7 @@
   <div style="background:#F1F0EE;padding:clamp(60px,10vw,100px) clamp(20px,5vw,60px);">
     <div style="max-width:1280px;margin:0 auto;">
       <div style="font-family:Poppins,Arial;font-weight:600;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#EA562F;margin-bottom:12px;">Our Values &amp; Our Legacy</div>
-      <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.1;letter-spacing:-1.2px;margin:0 0 44px;max-width:26ch;">A family business, run like one, built for the next</h2>
+      <h2 style="font-family:Poppins,Arial;font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.1;letter-spacing:-1.2px;margin:0 0 44px;max-width:26ch;">A family business, run like one, built for the next generation</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:clamp(40px,6vw,64px);">
         <div style="display:flex;flex-direction:column;gap:28px;">
           <div><div style="font-family:Poppins,Arial;font-weight:800;font-size:22px;color:#EA562F;letter-spacing:-1px;margin-bottom:10px;">01</div><h3 style="font-family:Poppins,Arial;font-weight:600;font-size:17px;letter-spacing:-0.4px;margin:0 0 6px;">Clear communication</h3><p style="font-size:13.5px;line-height:1.55;color:#444;margin:0;">You always know where your project stands. No jargon, no silence, no surprises.</p></div>
