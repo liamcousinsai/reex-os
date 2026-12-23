@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.8.1
+Version: 3.9.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -789,3 +789,7 @@ body.home .reex-proof2 div:nth-child(odd) dt,body.home .reex-proof2 div:nth-chil
   body.home .reex-proof2 div:nth-child(4)::before{background:#000}
   body.home .reex-proof2 div:nth-child(4) dt,body.home .reex-proof2 div:nth-child(4) dd{color:#000}
 }
+/* 3.9 one button shape: rounded rectangle, matching the numbers cards */
+a[style*="border-radius:6px"][style*="padding"],a[style*="border-radius:2px"][style*="padding"],button[type="submit"],.reex-btn,.reex-bb-go,.reex-qopts a,.reex-qs-nav button,#reex-cookie button,#reex-hello a,#reex-mobile a[data-open-quote],.reex-more,.reex-tool label span,.reex-fq-search input{border-radius:14px !important}
+.reex-filters button,.reex-bb-opts button,.reex-fq-tabs a,#reex-footer-accred span,.reex-ba em{border-radius:10px !important}
+@media (max-width:860px){.reex-groups details{border-radius:12px}}
