@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.8.3
+Version: 2.9.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -662,11 +662,31 @@ body.home #partners-block{margin-bottom:0 !important}
   body.home [data-sec="projects"] [data-carousel-prev],body.home [data-sec="projects"] [data-carousel-next]{display:none !important}
   body.home [data-sec="projects"] [style*="justify-content:space-between"]{justify-content:center !important;gap:18px !important}
   body.home [data-sec="projects"] [style*="justify-content:space-between"]>div{width:100%;justify-content:center !important}
-  body.home [data-sec="clients"] [style*="minmax(150px"]{grid-template-columns:1fr 1fr !important;gap:10px !important}
-  body.home [data-sec="clients"] [style*="minmax(150px"]>div{padding:16px 10px !important;border-radius:14px !important}
   .reex-groups{display:flex !important;flex-wrap:wrap;justify-content:center;gap:10px !important}
   .reex-groups details{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:0 18px}
   .reex-groups summary{border:0 !important;padding:10px 0 !important;text-align:center}
   .reex-groups details[open]{flex-basis:100%;border-radius:18px;padding:4px 18px 10px;text-align:center;border-color:#EA562F}
   .reex-groups details[open] a{text-align:center}
 }
+
+/* 2.9 home flow: about first, alternating bands, one section rhythm */
+body.home [data-sec="clients"]{background:#F4F3F1;box-shadow:0 0 0 100vmax #F4F3F1;clip-path:inset(0 -100vmax)}
+body.home .reex-why{background:#fff}
+body.home .reex-why-grid>div{background:#F4F3F1}
+body.home [data-sec="about"],body.home [data-sec="sectors"],body.home [data-sec="clients"],body.home [data-sec="projects"],body.home [data-sec="services"],body.home #reex-where-block,body.home #faq-block,body.home #partners-block,body.home .reex-why,body.home .reex-thread{padding-top:clamp(52px,7vw,96px) !important;padding-bottom:clamp(52px,7vw,96px) !important}
+body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
+@media (min-width:761px) and (max-width:1100px){
+  body.home .reex-proof dl{grid-template-columns:repeat(4,1fr)}
+  body.home .reex-proof dt{font-size:22px;white-space:normal}
+  body.home .reex-why-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body.home [data-sec="clients"] [style*="minmax(150px"]{grid-template-columns:1fr 1fr !important;gap:10px !important}
+  body.home [data-sec="clients"] [style*="minmax(150px"]>div{padding:16px 10px !important;border-radius:14px !important}
+}
+@media (min-width:761px){
+  body.home #partners-block [style*="minmax(min(100%,240px)"],body.home #reex-where-block [style*="minmax(min(100%,300px)"]{grid-template-columns:repeat(3,1fr) !important}
+  body.home [data-sec="clients"] [style*="minmax(150px"]{grid-template-columns:repeat(4,1fr) !important}
+  #reex-footer-social{grid-template-columns:repeat(3,44px) !important}
+}
+@media (min-width:761px) and (max-width:1100px){body.home #reex-where-block a.hv9{min-height:300px !important;padding:20px !important}body.home #reex-where-block a.hv9 h3{font-size:20px !important}}
