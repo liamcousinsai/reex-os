@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 2.7.0
+Version: 2.8.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -586,3 +586,42 @@ a.reex-shot{display:block}
 a.hv9[style*="#EA562F"] p,a.hv9[style*="#EA562F"] span,a.hv9[style*="#EA562F"] div{color:#000 !important}
 [data-sector]{content-visibility:auto;contain-intrinsic-size:auto 440px}
 [data-filter][aria-pressed="true"]{background:#C8431F !important;border-color:#C8431F !important;color:#fff !important}
+
+/* 2.8 calmer home page: one type scale, one card style, icons */
+.reex-ic{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:rgba(234,86,47,.12);color:#C8431F;margin:0 0 14px}
+#partners-block .reex-ic{background:rgba(255,122,85,.16);color:#FF7A55}
+.reex-pcard{background:#141414;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px}
+body.home .reex-why-grid{gap:14px}
+body.home .reex-why-grid>div{background:#fff;border:0;border-radius:18px;padding:22px}
+body.home .reex-proof dl{gap:12px}
+body.home .reex-proof div,body.home .reex-proof div:first-child,body.home .reex-proof div:nth-child(odd){background:#F4F3F1;border:0;border-radius:18px;padding:18px 20px}
+body.home [role="main"] h2{font-size:clamp(28px,4.2vw,46px) !important;line-height:1.06 !important;letter-spacing:-.03em !important}
+body.home [role="main"] h3{letter-spacing:-.01em !important}
+body.home [role="main"] [style*="letter-spacing:4px"]{letter-spacing:2px !important;font-size:12px !important}
+body.home [data-sec] p,body.home .reex-why p{font-size:16px !important;line-height:1.6 !important}
+body.home #partners-block [style*="minmax(min(100%,240px)"]{gap:14px !important}
+@media (max-width:700px){
+  body.home #reex-sectors-grid{grid-auto-rows:118px !important}
+  body.home [data-sec="sectors"],body.home #partners-block,body.home #faq-block,body.home #reex-where-block{padding-top:52px !important;padding-bottom:52px !important}
+  body.home [data-sec="sectors"] p{margin-bottom:22px !important}
+  body.home [data-sec="about"]{gap:26px !important;padding-top:52px !important;padding-bottom:52px !important}
+  body.home [data-sec="about"] [style*="aspect-ratio:4/5"]{aspect-ratio:3/2 !important}
+  body.home #reex-where-block a.hv9{min-height:0 !important;padding:20px !important;border-radius:18px !important}
+  body.home .reex-why-grid>div,body.home .reex-pcard{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start;padding:18px}
+  body.home .reex-why-grid .reex-ic,body.home .reex-pcard .reex-ic{grid-row:1/3;margin:0}
+  body.home .reex-why-grid h3,body.home .reex-pcard h3{margin:0 0 4px !important}
+}
+@media (max-width:760px){
+  body.home .reex-proof dt{font-size:22px}
+  body.home .reex-proof dd{font-size:14px;margin-top:4px}
+  body.home .reex-routes a{aspect-ratio:16/8}
+  body.home .reex-why-grid p,body.home .reex-pcard p{font-size:15px !important}
+}
+body.home .reex-proof dt{font-size:clamp(22px,2.5vw,34px);white-space:nowrap}
+@media (max-width:760px){
+  body.home .reex-proof div,body.home .reex-proof div:first-child,body.home .reex-proof div:nth-child(odd){padding:16px 14px}
+  body.home .reex-proof dt{font-size:19px}
+  body.home .reex-routes a::after{background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,.86) 100%)}
+  body.home #reex-sectors-grid a>div:last-child{left:16px !important;right:14px !important;bottom:14px !important}
+  body.home #reex-sectors-grid a>div:last-child>div:last-child,body.home #reex-sectors-grid a>div:last-child>span{display:none !important}
+}

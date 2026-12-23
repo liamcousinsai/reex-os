@@ -12,7 +12,8 @@ function reex_reasons() { return [
 function reex_reasons_block($only = null, $heading = 'Why clients come back', $link = true) {
   $r = reex_reasons(); if ($only) $r = array_values(array_filter($r, function ($x) use ($only) { return in_array($x[0], $only, true); }));
   echo '<section class="reex-why" id="reasons"><div class="reex-why-in"><h2>' . esc_html($heading) . '</h2><div class="reex-why-grid">';
-  foreach ($r as $x) echo '<div><h3>' . esc_html($x[0]) . '</h3><p>' . esc_html($x[1]) . '</p></div>';
+  $ic = ['Days, not weeks' => '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.500V12l3 2"/>', 'Every trade, one team' => '<circle cx="8" cy="9" r="3"/><circle cx="16.500" cy="9.500" r="2.500"/><path d="M2.500 19c0-3 2.400-5 5.500-5s5.500 2 5.500 5"/><path d="M15 14.200c3.200-.3 6 1.500 6 4.800"/>', 'Paperwork before we arrive' => '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.500h6M8.500 10.500h7M8.500 14h7M8.500 17.500h4"/>', 'We put things right' => '<path d="M12 3l7.500 3v5.500c0 4.500-3 8-7.500 9.500-4.500-1.500-7.500-5-7.500-9.500V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>'];
+  foreach ($r as $x) echo '<div>' . (isset($ic[$x[0]]) ? '<span class="reex-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' . $ic[$x[0]] . '</svg></span>' : '') . '<h3>' . esc_html($x[0]) . '</h3><p>' . esc_html($x[1]) . '</p></div>';
   echo '</div>'; if ($link) echo '<a class="reex-tlink" href="' . esc_url(home_url('/about/#reasons')) . '">See all eight reasons</a>'; echo '</div></section>';
 }
 function reex_home_proof() {
