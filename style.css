@@ -3,7 +3,7 @@ Theme Name: REEX Group
 Theme URI: https://reex.co
 Author: REEX Group
 Description: Custom theme for REEX Group, converted from the approved design. Bringing together Refurbishment & Excellence.
-Version: 3.4.1
+Version: 3.5.0
 Requires at least: 6.0
 Requires PHP: 7.4
 Text Domain: reex
@@ -716,3 +716,14 @@ body.home .reex-routes{padding-bottom:clamp(40px,5vw,72px)}
 .reex-mw-grid img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){.reex-mw h2{text-align:center}.reex-mw-grid{grid-template-columns:1fr 1fr;gap:8px}.reex-mw-grid figure{border-radius:14px;aspect-ratio:1/1}}
 .reex-mw-grid picture{display:block;width:100%;height:100%}
+
+/* 3.5 cookie choice */
+#reex-cookie{position:fixed;left:16px;bottom:16px;z-index:9998;max-width:420px;background:#fff;color:#000;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.25);padding:18px 20px;font:400 14px/1.5 Poppins,Arial,sans-serif}
+#reex-cookie[hidden]{display:none}
+#reex-cookie p{margin:0 0 14px;font-size:14px !important}
+#reex-cookie strong{display:block;font-weight:700;font-size:16px;margin-bottom:4px}
+#reex-cookie a{color:#000;text-decoration:underline}
+#reex-cookie div{display:flex;gap:10px}
+#reex-cookie button{flex:1;min-height:46px;border-radius:999px;border:1.5px solid #000;background:#fff;color:#000;font:600 14px Poppins,Arial,sans-serif;cursor:pointer}
+#reex-cookie button:last-child{background:#000;color:#fff}
+@media (max-width:760px){#reex-cookie{left:12px;right:12px;bottom:104px;max-width:none}}
