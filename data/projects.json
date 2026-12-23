@@ -22,7 +22,9 @@
   "result": "A clean, contemporary car interior.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Interior Refurbishment for ANSA Elevators | REEX",
+  "seo_desc": "Passenger lift car refurbished for ANSA: bronze-grey wall finish, mirror, handrail, wood-effect flooring and new downlights, completed as one package."
  },
  {
   "id": "deltron-lift-refurbishment",
@@ -49,7 +51,9 @@
   "result": "A bright, warm car interior with hard-wearing finishes.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Interior Refurbishment for Deltron | REEX Group",
+  "seo_desc": "Passenger lift car refurbished for Deltron: wood-effect panels, stainless steel, mirror, handrail, new flooring and downlights, done as one package."
  },
  {
   "id": "pace-chequerplate-reline",
@@ -74,7 +78,8 @@
   "result": "A hard-wearing interior suited to goods traffic.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Goods Lift Chequer Plate Reline, Pace Group | REEX"
  },
  {
   "id": "cabin-refit",
@@ -126,7 +131,8 @@
   "result": "A fully rebuilt, heavy-duty lift interior finished to a durable, modern standard.",
   "hasCompare": true,
   "before": "assets/service-disabled-lift-1.jpg",
-  "after": "assets/service-disabled-lift-before.jpg"
+  "after": "assets/service-disabled-lift-before.jpg",
+  "seo_title": "Service & Disabled Lift Modernisation | REEX Group"
  },
  {
   "id": "vermont-hotel-lvt",
@@ -178,7 +184,8 @@
   "result": "A fully refreshed lift interior delivered on-site in Cambridge.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Cambridge Lift Interior Refurbishment | REEX Group"
  },
  {
   "id": "dunelm-reline",
@@ -234,7 +241,8 @@
   "result": "A safer, better-lit shaft built to support ongoing maintenance operations.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Shaft Lighting & Pit Switch Installation | REEX"
  },
  {
   "id": "mands-chequerplate",
@@ -310,7 +318,8 @@
   "hasCompare": true,
   "before": "assets/fulham-broadway-before.jpg",
   "after": "assets/fulham-broadway-1.jpg",
-  "seo_title": "Fulham Broadway Lift Refurbishment | REEX Group"
+  "seo_title": "Fulham Broadway Lift Refurbishment | REEX Group",
+  "seo_desc": "Shopping centre lift stripped out and rebuilt with Target Lifts: back-painted glass, LVT flooring, mirror, handrail, steel skirting and LED ceiling."
  },
  {
   "id": "whotels-door-wrapping",
@@ -386,7 +395,8 @@
   "result": "A like-new bathroom finish delivered at a fraction of the cost and downtime of full replacement.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Hotel Bathroom Refurbishment Case Study | REEX Group"
  },
  {
   "id": "reception-desk",
@@ -410,7 +420,8 @@
   "result": "A reception that looks newly fitted out, delivered over two nights with the building open as normal the next morning.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Reception Desk Wrapping Case Study | REEX Group"
  },
  {
   "id": "conference-floor",
@@ -506,7 +517,8 @@
   "result": "Both lifts back in service with just 6 hours of downtime combined.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "The O2 London: Twin Goods Lift Reline | REEX Group"
  },
  {
   "id": "wemaintain-refresh",
@@ -533,7 +545,8 @@
   "result": "A fully modernised cabin interior delivered for WeMaintain with a clean, contemporary finish.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Full Lift Interior Refresh for WeMaintain | REEX Group"
  },
  {
   "id": "hart-lifts-scotland",
@@ -559,7 +572,8 @@
   "result": "A modernised cabin interior finished to a clean, contemporary standard, built to withstand daily commercial use.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Refurbishment in Scotland for Hart Lifts | REEX"
  },
  {
   "id": "weekend-flooring",
@@ -583,7 +597,8 @@
   "result": "Both lifts back in service Monday morning with a durable new floor finish.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Flooring Replaced Over a Weekend | REEX Group"
  },
  {
   "id": "sheridan-swing-doors",
@@ -608,7 +623,9 @@
   "result": "A clean, modern-looking door delivered at a fraction of the cost and lead time of full replacement.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift Swing Door Wrapping for Sheridan Lifts | REEX",
+  "seo_desc": "Tired lift swing doors wrapped on site for Sheridan Lifts in a grey finish with metal-effect frames. A modern look with no door replacement needed."
  },
  {
   "id": "murray-cop",
@@ -633,7 +650,8 @@
   "result": "A fully functioning, modern control panel installed and tested in a single visit.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Lift COP Installation for Murray Lift Group | REEX"
  },
  {
   "id": "hotel-doors-refresh",
@@ -657,7 +675,9 @@
   "result": "A refreshed, modern corridor finish delivered within the week, and a set of doors saved from landfill.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Hotel Guest Room Doors Resurfaced in a Week | REEX",
+  "seo_desc": "Hotel guest room doors resurfaced on site instead of replaced. Original frames and hardware kept, a modern finish, and the job completed within the week."
  },
  {
   "id": "rubber-stud-flooring",
@@ -682,7 +702,8 @@
   "result": "A hard-wearing, slip-resistant floor finish ready for sustained high-traffic use.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Rubber Stud Lift Flooring Installation | REEX Group"
  },
  {
   "id": "faithdean-barriers",
@@ -737,7 +758,8 @@
   "hasCompare": false,
   "before": "",
   "after": "",
-  "seo_title": "Bronze-Effect Lift Refurbishment | REEX Group"
+  "seo_title": "Bronze-Effect Lift Refurbishment | REEX Group",
+  "seo_desc": "Two matching lift cars renewed for Murray Lift Group: bronze-effect walls, LED lighting, new ceilings, handrails, skirtings and a mirror."
  },
  {
   "id": "murray-3day-transform",
@@ -765,7 +787,8 @@
   "hasCompare": false,
   "before": "",
   "after": "",
-  "seo_title": "Two Lift Interiors Refurbished in 3 Days | REEX Group"
+  "seo_title": "Two Lift Interiors Refurbished in 3 Days | REEX Group",
+  "seo_desc": "Two lift cars refurbished in three days for Murray Lift Group: new ceilings, mirrors, handrails, skirtings and wood-effect wall finish."
  },
  {
   "id": "oxford-lift-refurb",
@@ -791,7 +814,9 @@
   "result": "A fresh, modern finish across all three lifts, a cost-effective alternative to full replacement.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Three Lift Interiors Refurbished in Oxford | REEX Group",
+  "seo_desc": "Three lift interiors in Oxford wrapped in a wood-effect finish with durable new flooring. A consistent, modern look without full replacement."
  },
  {
   "id": "retail-lift-refurb",
@@ -814,6 +839,7 @@
   "result": "A clean, modern lift interior finished to withstand daily retail footfall.",
   "hasCompare": false,
   "before": "",
-  "after": ""
+  "after": "",
+  "seo_title": "Retail Lift Interior Refurbishment | REEX Group"
  }
 ]

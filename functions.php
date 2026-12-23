@@ -231,6 +231,7 @@ add_action('init', function () {
 
 /* SEO: give short project summaries a full meta description */
 function reex_project_desc($p) {
+  if (!empty($p['seo_desc'])) return $p['seo_desc'];
   $d = rtrim($p['summary'], '. ') . '.';
   return strlen($d) >= 70 ? $d : $d . ' ' . $p['title'] . ' by REEX Group, lift and interior refurbishment specialists. Call 020 3371 7685.';
 }
