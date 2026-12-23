@@ -1,0 +1,194 @@
+{
+ "hotels": [
+  [
+   "54056673514",
+   "Hotel bedroom with refinished wall panels and furniture"
+  ],
+  [
+   "54330263507",
+   "Hotel lobby seating area with wood-effect wall panelling"
+  ],
+  [
+   "54331390829",
+   "Hotel reception with resurfaced desk and feature wall"
+  ],
+  [
+   "54076521788",
+   "Hotel corridor with new wood-effect flooring"
+  ],
+  [
+   "54056349996",
+   "Hotel washroom vanity with illuminated mirrors"
+  ],
+  [
+   "54056565688",
+   "Hotel room door in a wood-effect finish"
+  ]
+ ],
+ "kitchens": [
+  [
+   "54055471397",
+   "Kitchen with dark resurfaced units and a white island"
+  ],
+  [
+   "54055467962",
+   "Kitchen units resurfaced in dark blue"
+  ],
+  [
+   "54055467872",
+   "Kitchen with navy resurfaced cabinet doors"
+  ],
+  [
+   "54056787135",
+   "Tall kitchen units resurfaced in a light finish"
+  ],
+  [
+   "54056658749",
+   "Kitchen with dark resurfaced doors and oven housing"
+  ],
+  [
+   "54056580308",
+   "Kitchen resurfaced in a pale grey finish"
+  ]
+ ],
+ "washrooms": [
+  [
+   "54330266262",
+   "Washroom with dark cubicle doors and new ceiling"
+  ],
+  [
+   "54331172326",
+   "Row of full-height washroom cubicle doors"
+  ],
+  [
+   "54330266272",
+   "Washroom with dark panels and urinals"
+  ],
+  [
+   "54056349996",
+   "Washroom vanity with illuminated mirrors"
+  ]
+ ],
+ "doors": [
+  [
+   "54056565688",
+   "Room door resurfaced in a wood-effect finish"
+  ],
+  [
+   "54398784845",
+   "Bathroom door resurfaced in a dark finish"
+  ],
+  [
+   "55654607561",
+   "Close-up of a resurfaced door and handle"
+  ],
+  [
+   "54110004366",
+   "Office door in a wood-effect finish"
+  ],
+  [
+   "54056803535",
+   "Double doors in a dark wood-effect finish"
+  ],
+  [
+   "54056670099",
+   "Cupboard doors resurfaced in dark blue"
+  ]
+ ],
+ "lifts": [
+  [
+   "54056568038",
+   "Lift lobby with a row of finished lift entrances"
+  ],
+  [
+   "54056675514",
+   "Lift car with herringbone floor and steel handrails"
+  ],
+  [
+   "54076721210",
+   "Lift car interior with mirror and downlights"
+  ],
+  [
+   "54963217655",
+   "Lift car with pale wall panels and new ceiling lights"
+  ],
+  [
+   "54963220355",
+   "Lift car with wood-effect walls and lit ceiling edge"
+  ],
+  [
+   "55343088614",
+   "Lift car with wood-effect panels and steel trims"
+  ]
+ ],
+ "entrances": [
+  [
+   "54075390237",
+   "Lift entrance door with a decorative peacock design"
+  ],
+  [
+   "54075390272",
+   "Lift entrance doors with a patterned finish"
+  ],
+  [
+   "54076267391",
+   "Three matching decorated lift entrances in a lobby"
+  ],
+  [
+   "54056329961",
+   "Lift entrances in a dark wall finish"
+  ],
+  [
+   "54963095103",
+   "Lift entrance with wood-effect surround"
+  ],
+  [
+   "54963231210",
+   "Lift entrance resurfaced in a wood-effect finish"
+  ]
+ ],
+ "flooring": [
+  [
+   "54963165434",
+   "Lift car with new dark stone-effect flooring"
+  ],
+  [
+   "54076519883",
+   "Lift car with new pale flooring"
+  ],
+  [
+   "54076521788",
+   "Corridor with new wood-effect flooring"
+  ],
+  [
+   "54076589184",
+   "Dining area with wood-effect and patterned flooring"
+  ]
+ ],
+ "wrapping": [
+  [
+   "54055477442",
+   "Bar front wrapped in a dark green finish"
+  ],
+  [
+   "54331169521",
+   "Feature wall panel in a textured finish"
+  ],
+  [
+   "54056346951",
+   "Storage wall wrapped in dark blue film"
+  ],
+  [
+   "54055467962",
+   "Kitchen units wrapped in dark blue film"
+  ],
+  [
+   "54076593659",
+   "Escalator sides wrapped in orange film"
+  ],
+  [
+   "54398425871",
+   "Curved wall wrapped in a wood-effect film"
+  ]
+ ]
+}

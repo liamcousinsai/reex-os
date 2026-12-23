@@ -137,11 +137,14 @@ add_action('wp_head', function () {
   $desc = $proj ? reex_project_desc($proj) : (is_singular('post') ? reex_post_seo(1) : (($k && isset($m[$k][1])) ? $m[$k][1] : ''));
   $url = is_front_page() ? home_url('/') : ($proj ? home_url('/projects/' . get_query_var('reex_project') . '/') : get_permalink());
   $img = $proj ? $proj['image'] : (!empty($ps[0]['image']) ? $ps[0]['image'] : 'assets/reex-mark-black.png');
+  if (is_front_page()) { $img = 'assets/og-home.jpg'; $title = 'REEX Group | Bringing Together Refurbishment & Excellence'; $desc = 'One team for every trade, nationwide. Lifts, hotels and commercial interiors renewed on site, usually in days. Send photos, call or email for a quote.'; }
   echo '<meta name="theme-color" content="#000000">' . "\n";
   echo '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">' . "\n";
   echo '<meta property="og:type" content="' . ($proj ? 'article' : 'website') . '"><meta property="og:site_name" content="REEX Group"><meta property="og:locale" content="en_GB">' . "\n";
   echo '<meta property="og:title" content="' . esc_attr($title) . '"><meta property="og:url" content="' . esc_url($url) . '"><meta property="og:image" content="' . reex_img($img) . '">' . "\n";
   if ($desc) echo '<meta property="og:description" content="' . esc_attr($desc) . '">' . "\n";
+  if ($desc) echo '<meta name="twitter:description" content="' . esc_attr($desc) . '">' . "\n";
+  if (is_front_page()) echo '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Escalator wrapped in orange film by REEX Group">' . "\n";
   echo '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="' . esc_attr($title) . '"><meta name="twitter:image" content="' . reex_img($img) . '">' . "\n";
   if (!is_front_page() && ($proj || is_page())) {
     $crumbs = [['Home', home_url('/')]];

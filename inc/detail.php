@@ -50,6 +50,7 @@ function reex_detail($slug, $with_intro_p = false) {
   echo '</div></div></section>';
 }
 function reex_faq($slug, $heading = 'Questions and answers') {
+  reex_more_work($slug);
   $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
   $qa = array_merge($p['faq'], $p['oldfaq'] ?? []); if (!$qa) return;
   echo '<section class="reex-qa" id="' . esc_attr($slug) . '-faq"><div class="reex-qa-in"><h2>' . esc_html($heading) . '</h2><div>';
@@ -73,4 +74,14 @@ function reex_page($slug, $btn = 'Get a quote') {
   $p = reex_d('pages')[$slug] ?? null; if (!$p) return;
   $intro = $p['secs'][0]['items'][0]['p'] ?? '';
   echo '<div role="main">'; reex_head($p['name'], $p['h1'], $intro, $btn); reex_detail($slug); reex_faq($slug); reex_related($slug); reex_cta(); echo '</div>';
+}
+
+/* Extra photos of finished work on the matching service page (photos from the REEX Flickr albums) */
+function reex_more_work($slug) {
+  static $done = []; if (isset($done[$slug])) return; $done[$slug] = 1;
+  $f = get_theme_file_path('data/morework.json'); if (!is_readable($f)) return;
+  $m = json_decode(file_get_contents($f), true); if (empty($m[$slug])) return;
+  $up = wp_get_upload_dir(); $out = '';
+  foreach ($m[$slug] as $x) { if (!file_exists($up['basedir'] . '/reex-flickr/' . $x[0] . '.jpg')) continue; $out .= '<figure><img src="' . esc_url($up['baseurl'] . '/reex-flickr/' . $x[0] . '.jpg') . '" alt="' . esc_attr($x[1]) . '" loading="lazy" decoding="async"></figure>'; }
+  if ($out) echo '<section class="reex-mw"><div class="reex-mw-in"><h2>More of our work</h2><div class="reex-mw-grid">' . $out . '</div></div></section>';
 }
