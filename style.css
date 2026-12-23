@@ -653,3 +653,4 @@ body.home #partners-block{margin-bottom:0 !important}
 [role="contentinfo"],[role="contentinfo"] a,[role="contentinfo"] span,[role="contentinfo"] p{font-family:Poppins,-apple-system,Arial,sans-serif !important}
 @media (max-width:760px){#reex-footer-social{display:flex !important;flex-wrap:nowrap;justify-content:center;gap:8px !important;width:auto !important}
   body.home #reex-where-block a.hv9{padding-top:26px !important}}
+@media (max-width:760px){body.home .reex-why-grid .reex-ic,body.home .reex-pcard .reex-ic{display:flex !important;margin:0 auto 12px !important}}
